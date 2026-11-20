@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, before, describe, test } from "node:test";
@@ -305,6 +305,142 @@ describe("cli: sequence listings", () => {
     ]);
     await assert.rejects(readFile(join(out, "ipg050104/US6838439B2-SEQLST-1.xml.gz")), {
       code: "ENOENT",
+    });
+  });
+});
+
+describe("cli: header-only members", () => {
+  /** @type {string} */
+  let dir;
+  /** @type {Buffer} */
+  let fixture;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "cli-header-test-"));
+    fixture = await readFile(
+      join(import.meta.dirname, "fixtures/aps/pftaps19760106_wk01-excerpt.txt"),
+    );
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  /**
+   * @param {string} out
+   * @returns {Promise<{ member: string, headerLength?: number, index?: number }[]>}
+   */
+  const manifest = async (out) =>
+    (await readFile(join(out, "manifest.jsonl"), "utf8"))
+      .trimEnd()
+      .split("\n")
+      .map((line) => JSON.parse(line))
+      .map(({ member, headerLength, index }) => ({ member, headerLength, index }));
+
+  test("a member with only a header gets its header line", async () => {
+    const zip = join(dir, "only.zip");
+    await writeFile(
+      zip,
+      await zipBytes({ entries: [{ name: "pftaps_a.txt", data: fixture.subarray(0, 42) }] }),
+    );
+    const out = join(dir, "only-out");
+    const { code, stdout, stderr } = await cli(zip, "--out", out);
+    assert.equal(stderr, "");
+    assert.equal(code, 0);
+    assert.equal(stdout, `0 documents from 0 members to ${out}\n`);
+    assert.deepEqual(await manifest(out), [
+      { member: "pftaps_a.txt", headerLength: 42, index: undefined },
+    ]);
+  });
+
+  test("lines follow member order around an empty member", async () => {
+    const zip = join(dir, "three.zip");
+    const doc = fixture.subarray(0, 24110);
+    await writeFile(
+      zip,
+      await zipBytes({
+        entries: [
+          { name: "pftaps_a.txt", data: doc },
+          { name: "pftaps_b.txt", data: fixture.subarray(0, 42) },
+          { name: "pftaps_c.txt", data: doc },
+          { name: "pftaps_d.txt", data: fixture.subarray(0, 42) },
+        ],
+      }),
+    );
+    const out = join(dir, "three-out");
+    const { code, stdout } = await cli(zip, "--out", out);
+    assert.equal(code, 0);
+    assert.equal(stdout, `2 documents from 2 members to ${out}\n`);
+    assert.deepEqual(await manifest(out), [
+      { member: "pftaps_a.txt", headerLength: 42, index: undefined },
+      { member: "pftaps_a.txt", headerLength: undefined, index: 0 },
+      { member: "pftaps_b.txt", headerLength: 42, index: undefined },
+      { member: "pftaps_c.txt", headerLength: 42, index: undefined },
+      { member: "pftaps_c.txt", headerLength: undefined, index: 0 },
+      { member: "pftaps_d.txt", headerLength: 42, index: undefined },
+    ]);
+  });
+});
+
+describe("cli: --out must be empty", () => {
+  /** @type {string} */
+  let dir;
+  /** @type {string} */
+  let zip;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "cli-out-test-"));
+    const fixture = await readFile(
+      join(import.meta.dirname, "fixtures/aps/pftaps19760106_wk01-excerpt.txt"),
+    );
+    zip = join(dir, "week.zip");
+    await writeFile(
+      zip,
+      await zipBytes({ entries: [{ name: "pftaps_a.txt", data: fixture.subarray(0, 24110) }] }),
+    );
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  test("a non-empty directory fails and is left alone", async () => {
+    const out = join(dir, "full");
+    await mkdir(out);
+    await writeFile(join(out, "old.txt"), "old");
+    assert.deepEqual(await cli(zip, "--out", out), {
+      code: 1,
+      stdout: "",
+      stderr: `patent-splitter: --out: ${out} is not empty; pass --force to write into it\n`,
+    });
+    assert.deepEqual(await readdir(out), ["old.txt"]);
+  });
+
+  test("--force writes into a non-empty directory", async () => {
+    const out = join(dir, "forced");
+    await mkdir(out);
+    await writeFile(join(out, "old.txt"), "old");
+    const { code, stdout } = await cli(zip, "--out", out, "--force");
+    assert.equal(code, 0);
+    assert.equal(stdout, `1 documents from 1 members to ${out}\n`);
+    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "old.txt", "pftaps_a"]);
+  });
+
+  test("an empty directory is fine", async () => {
+    const out = join(dir, "empty");
+    await mkdir(out);
+    const { code } = await cli(zip, "--out", out);
+    assert.equal(code, 0);
+    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "pftaps_a"]);
+  });
+
+  test("a file fails", async () => {
+    const out = join(dir, "file");
+    await writeFile(out, "x");
+    assert.deepEqual(await cli(zip, "--out", out), {
+      code: 1,
+      stdout: "",
+      stderr: `patent-splitter: --out: ${out} is not a directory\n`,
     });
   });
 });

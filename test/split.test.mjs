@@ -178,6 +178,10 @@ describe("split", () => {
     await assert.rejects(split({ source: await fileSource(zip) }).next(), {
       name: "IdentityError",
       message: "pftaps19760106_wk01.txt: document 0 at offset 42 has no id (WKU missing)",
+      member: "pftaps19760106_wk01.txt",
+      index: 0,
+      offset: 42,
+      warnings: ["WKU missing"],
     });
   });
 

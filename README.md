@@ -33,7 +33,8 @@ patent-splitter pftaps19760106_wk01.zip --out split/
 This writes one gzipped document per file, `split/<member>/<id>.<ext>.gz`, plus
 `split/manifest.jsonl`. A repeated `id` within a run gets `-<index>` appended. A document with no
 readable number stops the run with an error. `--skip-sequences` writes no files for sequence
-listings; the manifest still lists them, with a `null` `path`.
+listings; the manifest still lists them, with a `null` `path`. `--out` must be empty or absent;
+`--force` writes into a non-empty one (old files stay, the manifest is rewritten).
 
 ## Library
 
@@ -77,8 +78,9 @@ One JSON line per document (examples from the 1976 week above, except `kind`):
   for a sequence listing skipped with `--skip-sequences`.
 - `warnings`: `["WKU check digit: expected &, got 1"]`. Only present when there are any.
 
-A member with bytes before its first document (the APS header line) also gets one line with
-`source`, `sourceSha256`, `member`, and `headerLength`, so the member can be rebuilt exactly.
+A member with bytes before its first document (the APS header line), or with a header and no
+documents at all, also gets one line with `source`, `sourceSha256`, `member`, and `headerLength`,
+so the member can be rebuilt exactly. Lines follow member order.
 
 ## Development
 

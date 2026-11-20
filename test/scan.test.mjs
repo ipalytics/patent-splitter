@@ -1,0 +1,229 @@
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { after, before, describe, test } from "node:test";
+import { promisify } from "node:util";
+
+import { scanZip } from "../scripts/scan.mjs";
+import { zipBytes } from "./zips.mjs";
+
+const run = promisify(execFile);
+const SCRIPT = join(import.meta.dirname, "../scripts/scan.mjs");
+
+const HEADER = "HHHHHT        APS1        ISSUE - 760106\r\n";
+const MEMBER = "pftaps19760106_wk01.txt";
+
+/**
+ * @param {string} wku
+ * @returns {string} a minimal APS document
+ */
+const doc = (wku) => `PATN\r\nWKU  ${wku}\r\nISD  19760106\r\n`;
+
+describe("scanZip", () => {
+  /** @type {string} */
+  let dir;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "scan-test-"));
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  /**
+   * @param {string} name
+   * @param {{ name: string, data: string }[]} entries
+   * @returns {Promise<{ lines: import("../scripts/scan.mjs").ReportLine[] }>}
+   */
+  const scan = async (name, entries) => {
+    const path = join(dir, name);
+    await writeFile(path, await zipBytes({ entries }));
+
+    return scanZip({ path, zip: name });
+  };
+
+  test("a clean zip has counts, formats, and no gaps", async () => {
+    const data = HEADER + doc("RE0286710") + doc("RE0286729");
+    const { lines } = await scan("clean.zip", [{ name: MEMBER, data }]);
+
+    assert.deepEqual(
+      lines.map((line) => ({ ...line, seconds: 0 })),
+      [
+        {
+          kind: "zip",
+          zip: "clean.zip",
+          formats: ["aps"],
+          members: 1,
+          documents: 2,
+          sequences: 0,
+          warned: 0,
+          duplicateIds: 0,
+          emptyMembers: 0,
+          gaps: [],
+          bytes: data.length - HEADER.length,
+          seconds: 0,
+          error: null,
+          unscanned: false,
+        },
+      ],
+    );
+  });
+
+  test("a document with a warning gets a warning line", async () => {
+    const { lines } = await scan("warn.zip", [
+      { name: MEMBER, data: HEADER + doc("RE0286729") + doc("RE0286711") },
+    ]);
+
+    assert.deepEqual(lines[0], {
+      kind: "warning",
+      zip: "warn.zip",
+      member: MEMBER,
+      index: 1,
+      offset: 42 + doc("RE0286710").length,
+      id: "USRE28671",
+      sourceNumber: "RE0286711",
+      warnings: ["WKU check digit: expected 0, got 1"],
+    });
+    assert.equal(lines[1]?.kind, "zip");
+    assert.equal(lines[1]?.kind === "zip" && lines[1].warned, 1);
+  });
+
+  test("a duplicate id gets a duplicate line", async () => {
+    const { lines } = await scan("dup.zip", [
+      { name: MEMBER, data: HEADER + doc("RE0286710") + doc("RE0286710") },
+    ]);
+
+    assert.deepEqual(lines[0], {
+      kind: "duplicate",
+      zip: "dup.zip",
+      member: MEMBER,
+      index: 1,
+      offset: 42 + doc("RE0286710").length,
+      id: "USRE28671",
+    });
+    assert.equal(lines[1]?.kind === "zip" && lines[1].duplicateIds, 1);
+  });
+
+  test("an identity error mid-zip is recorded and the zip is marked unscanned", async () => {
+    const { lines } = await scan("identity.zip", [
+      { name: MEMBER, data: `${HEADER}${doc("RE0286710")}PATN\r\nISD  19760106\r\n` },
+    ]);
+    const [found, last] = lines;
+
+    assert.equal(lines.length, 2);
+    assert.deepEqual(found, {
+      kind: "identity-error",
+      zip: "identity.zip",
+      member: MEMBER,
+      index: 1,
+      offset: 42 + doc("RE0286710").length,
+      warnings: ["WKU missing"],
+      message: `${MEMBER}: document 1 at offset ${42 + doc("RE0286710").length} has no id (WKU missing)`,
+    });
+    assert.equal(last?.kind, "zip");
+    assert.equal(last?.kind === "zip" && last.error?.startsWith("IdentityError: "), true);
+    assert.equal(last?.kind === "zip" && last.unscanned, true);
+    assert.equal(last?.kind === "zip" && last.documents, 1);
+  });
+
+  test("a member with an unknown name is a UsageError in the zip line", async () => {
+    const { lines } = await scan("unknown.zip", [{ name: "other.dat", data: "x" }]);
+    const [last] = lines;
+
+    assert.equal(lines.length, 1);
+    assert.equal(last?.kind === "zip" && last.error?.startsWith("UsageError: "), true);
+    assert.equal(last?.kind === "zip" && last.unscanned, true);
+  });
+
+  test("a damaged zip never throws", async () => {
+    const path = join(dir, "bad.zip");
+    await writeFile(path, "not a zip");
+    const { lines } = await scanZip({ path, zip: "bad.zip" });
+
+    assert.equal(lines.length, 1);
+    assert.equal(lines[0]?.kind === "zip" && lines[0].error?.startsWith("ZipError: "), true);
+  });
+});
+
+describe("scan CLI", () => {
+  /** @type {string} */
+  let dir;
+  /** @type {string} */
+  let report;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "scan-cli-test-"));
+    report = join(dir, "out", "report.jsonl");
+    const data = HEADER + doc("RE0286710");
+    await writeFile(join(dir, "a.zip"), await zipBytes({ entries: [{ name: MEMBER, data }] }));
+    await writeFile(join(dir, "b.zip"), await zipBytes({ entries: [{ name: MEMBER, data }] }));
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  /**
+   * @param {string[]} args
+   * @returns {Promise<{ stdout: string, stderr: string, code: number }>}
+   */
+  const scan = async (args) => {
+    try {
+      const { stdout, stderr } = await run(process.execPath, [SCRIPT, ...args]);
+
+      return { stdout, stderr, code: 0 };
+    } catch (err) {
+      const { stdout = "", stderr = "", code = 1 } = /** @type {any} */ (err);
+
+      return { stdout, stderr, code };
+    }
+  };
+
+  /** @returns {Promise<string[]>} the zips in the report's zip lines */
+  const reported = async () =>
+    (await readFile(report, "utf8"))
+      .split("\n")
+      .filter(Boolean)
+      .map((line) => JSON.parse(line))
+      .filter((line) => line.kind === "zip")
+      .map((line) => line.zip);
+
+  test("scans every zip, then skips them on a rerun", async () => {
+    const first = await scan(["--root", dir, "--report", report]);
+
+    assert.equal(first.code, 0);
+    assert.match(first.stdout, /^\[1\/2\] a\.zip 1 docs [\d.]+s\n\[2\/2\] b\.zip 1 docs /);
+    assert.match(first.stdout, /scanned 2 zips, 2 documents, 0 zips with errors\n$/);
+    assert.deepEqual(await reported(), ["a.zip", "b.zip"]);
+
+    const second = await scan(["--root", dir, "--report", report]);
+
+    assert.equal(second.stdout, "scanned 0 zips, 0 documents, 0 zips with errors\n");
+    assert.deepEqual(await reported(), ["a.zip", "b.zip"]);
+  });
+
+  test("--shard 2/2 picks the second zip", async () => {
+    const shardReport = join(dir, "shard.jsonl");
+    const { stdout, code } = await scan(["--root", dir, "--report", shardReport, "--shard", "2/2"]);
+
+    assert.equal(code, 0);
+    assert.match(stdout, /^\[1\/1\] b\.zip /);
+    assert.deepEqual(
+      (await readFile(shardReport, "utf8"))
+        .split("\n")
+        .filter(Boolean)
+        .map((line) => JSON.parse(line).zip),
+      ["b.zip"],
+    );
+  });
+
+  test("--shard 3/2 is a usage error", async () => {
+    const { stderr, code } = await scan(["--root", dir, "--report", report, "--shard", "3/2"]);
+
+    assert.equal(code, 1);
+    assert.equal(stderr, "scan: --shard: expected K/N with 1 <= K <= N, got 3/2\n");
+  });
+});
