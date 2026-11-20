@@ -297,7 +297,7 @@ describe("cli: sequence listings", () => {
     const out = join(dir, "skip");
     const { code, stdout } = await cli(zip, "--out", out, "--skip-sequences");
     assert.equal(code, 0);
-    assert.equal(stdout, `3 documents from 1 members to ${out}, 1 sequence listings skipped\n`);
+    assert.equal(stdout, `2 documents from 1 members to ${out}, 1 sequence listings skipped\n`);
     assert.deepEqual(await manifest(out), [
       { id: "USD500561S1", part: "patent", path: "ipg050104/USD500561S1.xml.gz" },
       { id: "USD500566S1", part: "patent", path: "ipg050104/USD500566S1.xml.gz" },

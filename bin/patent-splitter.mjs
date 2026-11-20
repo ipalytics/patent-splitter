@@ -127,7 +127,10 @@ const run = async ({ zip, out, format, skipSequences = false }) => {
       };
       await writeLine({ stream: manifest, line: JSON.stringify(line) });
 
-      documents++;
+      if (path !== null) {
+        documents++;
+      }
+
       if (doc.warnings.length > 0) {
         warned++;
       }
