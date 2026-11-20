@@ -1,10 +1,16 @@
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
+import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { describe, test } from "node:test";
+import { after, before, describe, test } from "node:test";
 import { promisify } from "node:util";
+import { gunzip } from "node:zlib";
+
+import { zipBytes } from "./zips.mjs";
 
 const run = promisify(execFile);
+const gunzipAsync = promisify(gunzip);
 
 const BIN = join(import.meta.dirname, "../bin/patent-splitter.mjs");
 
@@ -46,6 +52,196 @@ describe("cli: help and usage", () => {
     const { code, stdout, stderr } = await cli("--nope");
     assert.equal(code, 1);
     assert.equal(stdout, "");
-    assert.equal(stderr, "patent-splitter: Unknown option '--nope'\n");
+    assert.equal(
+      stderr,
+      `patent-splitter: Unknown option '--nope'. To specify a positional argument starting with a '-', place it at the end of the command after '--', as in '-- "--nope"\n`,
+    );
+  });
+});
+
+describe("cli: split", () => {
+  /** @type {string} */
+  let dir;
+  /** @type {Buffer} */
+  let fixture;
+  /** @type {string} */
+  let zip;
+  /** @type {string} */
+  let dupZip;
+
+  const ZIP_SHA = "c5cd8f79b78a14d3991cbb0c7b7176f1be0fbb7470a9c905c8a692bb737002bd";
+  const DUP_SHA = "dbc608ea41bd7058472d743ef72028fc7121522949341febb357d27266684fa1";
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "cli-test-"));
+    fixture = await readFile(
+      join(import.meta.dirname, "fixtures/aps/pftaps19760106_wk01-excerpt.txt"),
+    );
+    // Stored (method 0), so the zip's bytes, and so its sha256, are the same on every Node.
+    zip = join(dir, "week.zip");
+    await writeFile(
+      zip,
+      await zipBytes({
+        entries: [{ name: "./PGPUBprod/pftaps19760106_wk01.txt", data: fixture }],
+      }),
+    );
+    // The first document, twice.
+    dupZip = join(dir, "dup.zip");
+    await writeFile(
+      dupZip,
+      await zipBytes({
+        entries: [
+          {
+            name: "pftaps_dup.txt",
+            data: Buffer.concat([fixture.subarray(0, 24110), fixture.subarray(42, 24110)]),
+          },
+        ],
+      }),
+    );
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  test("writes gzipped documents and a manifest", async () => {
+    const out = join(dir, "out");
+    const { code, stdout, stderr } = await cli(zip, "--out", out);
+    assert.equal(stderr, "");
+    assert.equal(code, 0);
+    assert.equal(stdout, `3 documents from 1 members to ${out}\n`);
+
+    const doc = (/** @type {number} */ index) => ({
+      source: zip,
+      sourceSha256: ZIP_SHA,
+      member: "./PGPUBprod/pftaps19760106_wk01.txt",
+      index,
+      type: "grant",
+      kind: null,
+      date: "1976-01-06",
+    });
+    const lines = (await readFile(join(out, "manifest.jsonl"), "utf8")).trimEnd().split("\n");
+    assert.deepEqual(
+      lines.map((line) => JSON.parse(line)),
+      [
+        {
+          source: zip,
+          sourceSha256: ZIP_SHA,
+          member: "./PGPUBprod/pftaps19760106_wk01.txt",
+          headerLength: 42,
+        },
+        {
+          ...doc(0),
+          offset: 42,
+          length: 24068,
+          sha256: "aea29b2bdd2364fa45940f630538cc4ca54e7613959aa4dc352acc0845a3e9d9",
+          number: "RE28671",
+          sourceNumber: "RE0286710",
+          id: "USRE28671",
+          path: "pftaps19760106_wk01/USRE28671.txt.gz",
+        },
+        {
+          ...doc(1),
+          offset: 24110,
+          length: 44260,
+          sha256: "d007b9cd97f5a9b3934d282b0c844ef4cb857ff6b016a7a1bf4a380169f0efa2",
+          number: "RE28672",
+          sourceNumber: "RE0286729",
+          id: "USRE28672",
+          path: "pftaps19760106_wk01/USRE28672.txt.gz",
+        },
+        {
+          ...doc(2),
+          offset: 68370,
+          length: 11434,
+          sha256: "d1dcff69377ff2be17449853130d4468d5e49fbc922e982ea78e3211752fa42e",
+          number: "RE28673",
+          sourceNumber: "RE0286737",
+          id: "USRE28673",
+          path: "pftaps19760106_wk01/USRE28673.txt.gz",
+        },
+      ],
+    );
+    assert.deepEqual(Object.keys(JSON.parse(lines[1] ?? "")), [
+      "source",
+      "sourceSha256",
+      "member",
+      "index",
+      "offset",
+      "length",
+      "sha256",
+      "type",
+      "number",
+      "sourceNumber",
+      "kind",
+      "date",
+      "id",
+      "path",
+    ]);
+
+    /** @type {[string, Buffer][]} */
+    const slices = [
+      ["USRE28671", fixture.subarray(42, 24110)],
+      ["USRE28672", fixture.subarray(24110, 68370)],
+      ["USRE28673", fixture.subarray(68370)],
+    ];
+    for (const [id, bytes] of slices) {
+      const gz = await readFile(join(out, `pftaps19760106_wk01/${id}.txt.gz`));
+      assert.ok(bytes.equals(await gunzipAsync(gz)));
+    }
+  });
+
+  test("a repeated id gets -<index> and nothing is overwritten", async () => {
+    const out = join(dir, "dup-out");
+    const { code, stdout } = await cli(dupZip, "--out", out, "--format", "aps");
+    assert.equal(code, 0);
+    assert.equal(stdout, `2 documents from 1 members to ${out}\n`);
+
+    const lines = (await readFile(join(out, "manifest.jsonl"), "utf8")).trimEnd().split("\n");
+    const entries = lines.map((line) => JSON.parse(line));
+    assert.deepEqual(
+      entries.map(({ sourceSha256, id, path, index }) => ({ sourceSha256, id, path, index })),
+      [
+        { sourceSha256: DUP_SHA, id: undefined, path: undefined, index: undefined },
+        { sourceSha256: DUP_SHA, id: "USRE28671", path: "pftaps_dup/USRE28671.txt.gz", index: 0 },
+        { sourceSha256: DUP_SHA, id: "USRE28671", path: "pftaps_dup/USRE28671-1.txt.gz", index: 1 },
+      ],
+    );
+
+    const first = await gunzipAsync(await readFile(join(out, "pftaps_dup/USRE28671.txt.gz")));
+    const second = await gunzipAsync(await readFile(join(out, "pftaps_dup/USRE28671-1.txt.gz")));
+    assert.ok(first.equals(fixture.subarray(42, 24110)));
+    assert.ok(second.equals(fixture.subarray(42, 24110)));
+  });
+
+  test("usage errors are one line", async () => {
+    const out = join(dir, "never");
+    assert.deepEqual(await cli(zip), {
+      code: 1,
+      stdout: "",
+      stderr: "patent-splitter: --out: required\n",
+    });
+    assert.deepEqual(await cli("--out", out), {
+      code: 1,
+      stdout: "",
+      stderr: "patent-splitter: <zip>: required\n",
+    });
+    assert.deepEqual(await cli(zip, zip, "--out", out), {
+      code: 1,
+      stdout: "",
+      stderr: "patent-splitter: <zip>: expected one file, got 2\n",
+    });
+    assert.deepEqual(await cli(zip, "--out", out, "--format", "nope"), {
+      code: 1,
+      stdout: "",
+      stderr: "patent-splitter: --format: unknown format nope (known: aps)\n",
+    });
+  });
+
+  test("a missing zip is an unexpected error", async () => {
+    const { code, stdout, stderr } = await cli(join(dir, "none.zip"), "--out", join(dir, "o2"));
+    assert.equal(code, 1);
+    assert.equal(stdout, "");
+    assert.match(stderr, /^patent-splitter: unexpected error: ENOENT/);
   });
 });

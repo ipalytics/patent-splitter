@@ -1,0 +1,455 @@
+HHHHHT        APS1        ISSUE - 850115
+PATN
+WKU  D02771586
+SRC  6
+APN  3911470
+APT  4
+ART  292
+APD  19820623
+TTL  Utility cushion
+ISD  19850115
+NCL  1
+ECL  1
+EXA  Pfeffer; Terry
+EXP  Ansher; Bernard
+NDR  2
+NFG  3
+TRM  14
+INVT
+NAM  Baylor; Charles R.
+STR  2808 Billy B. St.
+CTY  Arlington
+STA  TX
+ZIP  76010
+INVT
+NAM  Cannon; Curtis
+STR  3041 Walnut Hill La. Apt. 1226
+CTY  Irving
+STA  TX
+ZIP  75062
+CLAS
+OCL  D 6596
+FSC  D 6
+FSS  200;201
+FSC  D24
+FSS  99
+FSC    5
+FSS  437;441;465
+UREF
+PNO  4394783
+ISD  19830700
+NAM  Simmons
+OCL    5437
+FREF
+PNO  199301
+ISD  19080600
+CNT  DEX
+OCL    5441
+DRWD
+PAL  FIG. 1 is a front elevation of a utility cushion showing my new design;
+PAL  FIG. 2 is a side elevation thereof;
+PAL  FIG. 3 is a rear elevation thereof.
+DCLM
+PAR  The ornamental design for a utility cushion, as shown.
+PATN
+WKU  RE0317993
+SRC  6
+APN  5792568
+APT  2
+PBL  E
+ART  333
+APD  19840213
+TTL  Frame hanger
+ISD  19850115
+NCL  10
+ECL  1
+EXA  Contreras; Wenceslao J.
+EXP  Mancene; Gene
+NDR  1
+NFG  5
+INVT
+NAM  Paskerian; Wayne H.
+CTY  West Somerville
+STA  MA
+ASSG
+NAM  M. W. Carr & Co., Inc.
+CTY  West Somerville
+STA  MA
+COD  02
+REIS
+COD  50
+APN  554400
+APD  19750303
+PNO  03965600
+ISD  19760629
+CLAS
+OCL   401521
+XCL  248489
+XCL  248496
+XCL   40617
+EDF  3
+ICL  G09F  112
+FSC   40
+FSS  152;152.1;128;155
+FSC  248
+FSS  497;496
+UREF
+PNO  1739057
+ISD  19291200
+NAM  Bock
+OCL   40617
+UREF
+PNO  2075588
+ISD  19370300
+NAM  Meyers
+OCL   40152
+UREF
+PNO  3218747
+ISD  19651100
+NAM  Cornfield
+OCL   40152.1
+UREF
+PNO  3552708
+ISD  19760600
+NAM  Hillstrom
+OCL   40152.1
+FREF
+PNO  92504
+ISD  19591000
+CNT  NLX
+OCL   40152.1
+ABST
+PAL  Picture frame assembly comprising a frame element having inwardly facing,
+      opposed, generally U-shaped grooves in its opposite sides and a similar
+      groove in one end, and a rigid back plate slidably receivable within the
+      grooves, and an integral hanging clip having a U-shaped retaining portion
+      slideably positioned between one of the grooves and one of the edges of
+      the back plate, a spacing portion and a hanging portion extending inwardly
+      from the frame element, offset from the exterior of the back plate, for
+      receiving an external hanging device.
+BSUM
+PAC  BACKGROUND OF THE INVENTION
+PAR  This invention relates to an improved picture hanger. More particularly, it
+      relates to an assembly which may be either integral with or attached to a
+      frame during its manufacture to provide both a laterally adjustable,
+      rugged hanger and a decorative backing for the frame. An example of a
+      picture hanger which is somewhat related to the invention herein disclosed
+      may be found in U.S. Pat. No. 2,875,542 to J. R. Peach.
+PAC  SUMMARY OF THE INVENTION
+PAR  Picture hangers embodying this invention may be attached to a frame by a
+      consumer or may be adapted for incorporation into the frame by the frame
+      manufacturer. When the frame and hanger are purchased as a unit, a hanger
+      is provided which may be either hung on a screw or nail or suspended from
+      a wire, may be adapted for either vertical or horizontal hanging of
+      picture frames and may be easily adjusted to compensate for unbalanced
+      weight distribution in the frame or its contents, all without the use of
+      tools. By a simple procedure, likewise requiring no tools, a frame hung
+      vertically may be removed from the wall, have its contents replaced, and
+      be rehung horizontally. Additionally, the invention provides an improved
+      frame appearance in that the hanger is designed to remain out of sight
+      behind the picture on even the most narrow frame designs, and a decorative
+      backing is provided. A frame manufacturer may easily utilize the invention
+      with frames of various sizes and weights to provide durable and strong
+      assemblies which are simple and inexpensive to manufacture.
+PAR  In general, the invention is directed to a picture frame assembly and
+      hanging clip therefor. The frame assembly comprises a frame element having
+      inwardly facing, opposed recesses, preferably in the form of generally
+      U-shaped grooves, in its opposite sides, with a similar groove in one end,
+      all grooves being in a common plane, and a rigid back plate having front
+      and rear faces, with its side edges and one end edge being slideably
+      receivable within the grooves of the frame element through its open end.
+      The integral hanging clip has a U-shaped retaining portion slideably
+      retained between one of the grooves and one of the plate edges, an offset
+      spacing portion extending away from the frame element and a hanging
+      portion spaced from the exterior face of the back plate for receiving an
+      external hanging device between the clip and the back plate to support the
+      assembly from a wall or the like. In preferred embodiments, the frame
+      element may be rigidly secured to the rear face of a frame or may be an
+      integral part of the frame; the hanging portion of the clip may have a
+      notch, slot or hole on its lower edge for receiving a nail; and the
+      retaining portion of the clip may have gripping means for engaging the
+      back plate.
+PAR  Other advantages and features of the invention will be apparent from the
+      description and drawings herein of a preferred embodiment thereof.
+DRWD
+PAC  BRIEF DESCRIPTION OF THE DRAWINGS
+PAR  FIG. 1 is an exploded perspective view of a picture frame including the
+      assembly and clip of the present invention;
+PAR  FIG. 2 is a perspective view of the assembled frame of FIG. 1 ready for
+      hanging;
+PAR  FIG. 3 is a perspective detailed view of the hanging clip of the invention;
+PAR  FIG. 4 is a section taken along lines 4--4 of FIG. 3; and
+PAR  FIG. 5 is a section of the assembly of the invention taken along line 5--5
+      of FIG. 2.
+DETD
+PAC  DESCRIPTION OF THE PREFERRED EMBODIMENT
+PAR  Referring to the drawings, a three-sided frame element 14 defining inwardly
+      facing opposed grooves 40, 42 and end groove 44 is rigidly secured to the
+      rear face 10 of a frame 12 of wood, metal, plastic or the like. As seen in
+      FIG. 5, one of the sides 16 of grooves 40, 42 and 44 may taper inwardly to
+      improve its frictional engagement with the back plate. Frame element 14 is
+      manufactured by extruding a resilient plastic material to form a
+      continuous grooved strip. The strip is then cut to fit the desired frame
+      lengths, mitered to form corners, and rigidly attached by stapling,
+      gluing, tacking, or the like to provide said inwardly facing, opposed,
+      generally U-shaped grooves 40, 42 and 44. The dimensions and strength of
+      the strip will vary depending on the weight of frame 12 and on the width
+      of its rear face 10. Alternatively, the frame may be directly grooved,
+      without utilizing an auxiliary plastic strip, or auxiliary strips of wood
+      or metal may be utilized, with the desired frictional engagement being
+      accomplished by adding layers of sheet filler material 39, such as
+      cardboard, between the front glass and back plate of the frame.
+PAR  Back plate 20 comprises a rigid, flat piece of cardboard or the like with a
+      decorative covering on its exterior face 19. Its thickness may be slightly
+      greater than the distance between the inside edges of sides 16 which
+      define grooves 40, 42 and 44 to aid its frictional engagement or
+      intermediate layers of sheet filler material 39 may be used for this
+      purpose as noted above. The length and width of back plate 20 are chosen
+      to slide snugly within frame element 14.
+PAR  Hanging clip 22 is formed from an integral, single piece of thin, resilient
+      sheet metal or plastic and comprises a U-shaped retaining portion 24
+      having spaced parallel legs, inner leg 23 and outer leg 25 with connecting
+      semi-circular loop 29, a spacing portion 26 at the terminal end of outer
+      leg 25 extending away from inner leg 23, and an inwardly directed hanging
+      portion 28 extending from spacing portion 26 in the same direction as
+      inner leg 23 and parallel thereto and offset from outer leg 25. The inner
+      leg 23 of retaining portion 24 fits between back plate 20 and the inner
+      side of groove 40, 42 or 44, its semicircular connecting loop 29 over the
+      edge 21 of back plate 20; and its outer leg 25 fits between back plate 20
+      and the outer side of groove 40, 42, or 44 of frame element 14. Retaining
+      portion 24 inner leg 23 has an extension 30 having a sharp-edged,
+      crescent-shaped cutout 32 bent slightly toward outer leg 25 and hanging
+      portion 28 providing a gripping element. Spacing portion 26 serves to
+      position the upper part of frame 12 offset a short distance from the wall
+      upon the frame is to be hung and provides a lip 27 for receiving a
+      suspension wire. Hanging portion 28 at its free end has a notch 34 on its
+      lower edge 36 for receiving a nail or screw 43 affixed to the hanging
+      site.
+PAR  In operation, the picture, mirror, or the like 38 is placed on ledge 18 of
+      frame 12. If necessary, a layer of filler material 39, such as corregated
+      cardboard, is placed over the back of the picture so that, when back plate
+      20 is inserted, the contents of the frame will be frictionally held in
+      position. After clip 22 is placed on the desired edge of back plate 20
+      (FIG. 1), the plate is slid through open end 13 into opposing grooves 40,
+      42 until it enters end groove 44. The frame is then hung by resting notch
+      34 on a nail, screw or the like or be resting spacing portion 26 on a
+      wire. If the frame hangs at an angle, the clip 22 may be adjusted (FIG. 2)
+      by laterally sliding it along frame element 14 and backing plate edge 21
+      to insure balanced weight distribution. The weight of the frame and its
+      contents is supported by the clip through the firmly affixed frame element
+      14. The back plate is held in place by the friction hold of the sides 16
+      of grooves 40, 42 and 44 or by filler material 39. When the clip is to be
+      mounted on end groove 44, gripping cutout 32 is pressed into the interior
+      surface of back plate 22 (FIG. 5) before being inserted in the frame
+      element. This grip, combined with the aforementioned frictional hold,
+      prevents plate 20 from falling out through the open end 13 of frame 12.
+PAR  Other embodiments are within the following claims.
+CLMS
+STM  What is claimed is:
+NUM  1.
+PAR  1. A picture frame assembly comprising:
+PA1  a frame element having inwardly facing, opposed, recesses in opposite sides
+      thereof in a common plane;
+PA1  a rigid back plate having front and rear faces with its side edges and one
+      edge receivable within said recesses; and
+PA1  an integral hanging clip having:
+PA1  a U-shaped retaining portion positioned between one of said recesses and
+      one of said edges and retained thereby for sliding movement therealong;
+      .[.and.].
+PA1  an offset hanging portion extending inwardly from said frame element and
+      being outwardly spaced from the exterior face of said back plate for
+      receiving an external hanging device between said clip and said back plate
+      to support said frame assembly from a wall or the like.Iadd.; and,
+PA1  a spacing portion intermediate and connected to said retaining portion and
+      said offset hanging portion and extending generally transversely of said
+      clip. .Iaddend.
+NUM  2.
+PAR  2. A picture frame assembly comprising:
+PA1  a frame element having inwardly facing, opposed, generally U-shaped grooves
+      in opposite sides thereof and a similar groove in one end thereof, all in
+      a common plane, the other end of said frame element being open in said
+      plane;
+PA1  a rigid back plate having front and rear faces with its side edges and one
+      end edge slideably receivable within said grooves through the open end of
+      said frame element; and
+PA1  an integral hanging clip having:
+PA1  a U-shaped retaining portion positioned between one of said grooves and one
+      of said edges and retained thereby for sliding movement therealong;
+      .[.and.].
+PA1  an offset hanging portion extending inwardly from said frame element and
+      being outwardly spaced from the exterior face of said back plate for
+      receiving an external hanging device between said clip and said back plate
+      to support said frame assembly from a wall or the like.Iadd.; and
+PA1  a spacing portion intermediate and connected to said retaining portion and
+      said offset hanging portion and extending generally transversely of said
+      clip. .Iaddend.
+NUM  3.
+PAR  3. The assembly of claim 2 wherein said hanging portion of said clip has a
+      notch on its lower edge for receiving a hanging device to support said
+      assembly from a wall or the like.
+NUM  4.
+PAR  4. The assembly of claim 2 wherein said retaining portion of said clip has
+      gripping means for engaging said back plate.
+NUM  5.
+PAR  5. A picture frame assembly comprising:
+PA1  a frame element having inwardly facing, opposed, generally U-shaped grooves
+      in opposite sides thereof and a similar groove in one end thereof, all in
+      a common plane, the other end of said frame element being open in said
+      plane;
+PA1  a rigid back plate having front and rear faces with its side edges and one
+      end edge slideably receivable within said grooves through the open end of
+      said frame element, said back plate being frictionally held when received
+      by said element, and
+PA1  an integral hanging clip having
+PA1  a U-shaped retaining portion positioned between one of said grooves and one
+      of said edges and retained thereby for sliding movement therealong;
+      .[.and.].
+PA1  an offset hanging portion extending inwardly from said frame element and
+      being outwardly spaced from the exterior face of said back plate and
+      having a notch on its lower edge for receiving an external hanging device
+      between said clip and said back plate to support said frame assembly from
+      a wall or the like, said retaining portion of said clip having gripping
+      means for supporting said back plate.Iadd., and
+PA1  a spacing portion intermediate and connected to said retaining portion and
+      said offset hanging portion and extending generally transversely of said
+      clip. .Iaddend.
+NUM  6.
+PAR  6. The assembly of claim 5 wherein said frame element is made of resilient
+      material and the width of said U-shaped grooves at their inner edges is
+      slightly less than the thickness of said back plate, whereby, said back
+      plate is pinched and frictionally held when received by said element.
+NUM  7.
+PAR  7. For use with a picture frame assembly having:
+PA1  a frame element having inwardly facing, opposed, generally U-shaped grooves
+      in opposite sides thereof and a similar groove in one end thereof, all in
+      a common plane the other end of said frame element being open in said
+      plane; and
+PA1  a rigid back plate having front and rear faces with its side edges and one
+      end edge slideably receivable within said grooves through the open end of
+      said frame element,
+PA1  an integral hanging clip comprising
+PA1  a U-shaped retaining portion having an outer leg and a spaced parallel
+      inner leg adapted to be positioned between one of said grooves and one of
+      said edges and retained thereby for sliding movement therealong;
+PA1  a spacing portion at the terminal end of said outer leg extending away from
+      said inner leg and
+PA1  a hanging portion extending from said spacing portion in the same direction
+      as said inner leg and parallel thereto, offset from said retaining portion
+      and adapted to extend inwardly from said frame element to be outwardly
+      spaced from the exterior face of said back plate, said hanging portion
+      having hanging means in its edge remote from said spacing portion for
+      receiving an external hanging device between said clip and said back plate
+      to support said frame assembly from a wall or the like. .Iadd.8. The
+      assembly of claim 1 wherein said U-shaped retaining portion has an outer
+      leg and a spaced parallel inner leg, and said spacing portion is connected
+      to the end of said outer leg and extends generally away from said inner
+      leg. .Iaddend. .Iadd.9. The assembly of claim 8 wherein said inner and
+      outer legs of said U-shaped retaining portion are connected by a spacing
+      portion extending transversely of said clip generally parallel to said
+      spacing portion intermediate said outer leg and second hanging portion.
+      .Iaddend. .Iadd.10. The assembly of claim 8 wherein said hanging portion
+      extends from said spacing portion in the same direction as inner leg and
+      generally parallel thereto. .Iaddend.
+PATN
+WKU  044932855
+SRC  6
+APN  4568575
+APT  1
+ART  315
+APD  19830216
+TTL  Adjustable expandable slip-on canoe back rest
+ISD  19850115
+NCL  1
+ECL  1
+EXA  Sotelo; Jesus D.
+EXP  Blix; Trygve. M.
+NDR  1
+NFG  3
+INVT
+NAM  Williams; Donald F.
+STR  53 E. Lakewood Dr.
+CTY  Fenton
+STA  MO
+ZIP  63026
+CLAS
+OCL  114363
+XCL  297350
+EDF  3
+ICL  B63B 1700
+FSC  114
+FSS  363;343
+FSC  297
+FSS  350;249;284;16;17;38;57;130;233;452
+UREF
+PNO  966891
+ISD  19100800
+NAM  Dudley
+OCL  297350
+UREF
+PNO  3909061
+ISD  19750900
+NAM  Johnson
+OCL  297 17
+UREF
+PNO  4045834
+ISD  19770900
+NAM  Mason
+OCL  297350
+ABST
+PAL  Adjustable and expandable, slip-on canoe seat back rest. Features provide
+      for mounting without the use of tools to the widest possible range of
+      different canoe and boat seats.
+BSUM
+PAR  This invention relates to a new and improved back rest device for canoes of
+      various brands. The primary feature of the present invention is to provide
+      a back rest that will easily slip on and off of various canoes without the
+      use of tools.
+PAR  A further feature of the present invention is to provide adjustments so
+      that it will attach to various canoe seat configurations.
+DRWD
+PAR  Other features and advantages reside in the details of construction and
+      operation as more fully hereinafter described and claimed, reference being
+      had to the accompanying drawings forming part hereof, wherein like
+      numerals refer to like parts throughout and in which:
+PAR  FIG. 1 is an isometric view of a canoe seat with an adjustable slip-on back
+      rest attached.
+PAR  FIG. 2 is a plan view of a canoe seat with attached back rest.
+PAR  FIG. 3 is an end view of a canoe seat with attached back rest.
+DETD
+PAR  The item 1 represents any canoe seat of sufficient design to accept this
+      device.
+PAR  According to the invention, back rest 2 is secured to the seat by tubings 3
+      and 4. Tubings 3 attach to back rest 2 by slipping into a tubular cylinder
+      molded as part of back rest. Tubings 3 also slip into tubings 4 providing
+      adjustment to seat size and are held in place with bolt and nut. Tubing 4
+      has a slot for the slip adjustment.
+PAR  Further back rest 2 is expandable by use of an overlap two piece
+      construction and secured to each other at top and bottom with two nuts and
+      bolts.
+PAR  The back rest 2 is produced from molded plastic. Size and shape may vary
+      with different manufacturers.
+PAR  Tubings 3 and 4 are produced from steel or plastic tubing formed to
+      configurations shown.
+CLMS
+STM  What is claimed is:
+NUM  1.
+PAR  1. An improvement in a canoe seat backrest which is a unique combination of
+      three adjustments which, when taken all together only, provide for
+      mounting this backrest to the seats of any number of different type
+      canoes, regardless of the confines of the canoe or type seat, and which
+      adjustments are:
+PA1  A. a two-piece backrest wherein one piece has horizontal adjustment slots
+      at top and bottom and the opposite overlapping piece has a corresponding
+      hole at top and bottom, both pieces are then held together and adjustment
+      in width is provided by means of bolts passing through both top and bottom
+      holes and slots of overlapping two-piece backrest from front with nuts at
+      back;
+PA1  B. two tubular L-shaped supports of which upright leg of "L" of each
+      support is mounted within a socket at each side of a complete backrest,
+      thereby providing free rotation adjustment of each tubular support for
+      mounting backrest within the angular confines of a canoe's aft seat;
+PA1  C. two tubular hook-shaped arms, one for each side of a complete backrest,
+      having opposite end of hook sized to slide inside the lower leg of the
+      L-shaped tubing supports, thereby providing adjustment as the hook end of
+      arms together with the lower part of backrest clamping engage the canoe
+      seat.

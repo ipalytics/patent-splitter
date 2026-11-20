@@ -39,7 +39,8 @@
     "check:fix": "npm run lint:fix && npm run format:fix",
     "dep:check": "npx npm-check-updates",
     "check:types": "tsc",
-    "test": "node --test test/"
+    "test": "node --test test/",
+    "test:real": "PATENT_DATA=../patent-data node --test test/real.test.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

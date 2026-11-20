@@ -1,0 +1,167 @@
+HHHHHT        APS1        ISSUE - 010102 20010102                               
+PATN                                                                            
+WKU  D04357132                                                                  
+SRC  D                                                                          
+APN  1132474                                                                    
+APT  4                                                                          
+ART  291                                                                        
+APD  19991102                                                                   
+TTL  Lamb bone shaped dog treat                                                 
+ISD  20010102                                                                   
+NCL  1                                                                          
+ECL  1                                                                          
+EXA  Brooks; Linda                                                              
+EXP  Douglas; Alan P.                                                           
+NDR  1                                                                          
+NFG  2                                                                          
+TRM  14                                                                         
+INVT                                                                            
+NAM  Speck; Donald Roland                                                       
+STR  570 Meyerwood Rd.                                                          
+CTY  Festus                                                                     
+STA  MO                                                                         
+ZIP  63028                                                                      
+CLAS                                                                            
+OCL  D 1106                                                                     
+EDF  7                                                                          
+ICL  0101                                                                       
+FSC  D 1                                                                        
+FSS  100;106-110;128;129;199                                                    
+FSC  426                                                                        
+FSS  104;105;272;282;574;641;414;513;802;805                                    
+FSC  D30                                                                        
+FSS  160                                                                        
+UREF                                                                            
+PNO  D254336                                                                    
+ISD  19800300                                                                   
+NAM  Miller et al.                                                              
+UREF                                                                            
+PNO  D254337                                                                    
+ISD  19800300                                                                   
+NAM  Miller et al.                                                              
+UREF                                                                            
+PNO  D254338                                                                    
+ISD  19800300                                                                   
+NAM  Miller et al.                                                              
+OCL  D 1199                                                                     
+UREF                                                                            
+PNO  D254339                                                                    
+ISD  19800300                                                                   
+NAM  Miller et al.                                                              
+UREF                                                                            
+PNO  D305950                                                                    
+ISD  19900200                                                                   
+NAM  Spiel et al.                                                               
+OCL  D 1106                                                                     
+UREF                                                                            
+PNO  1533648                                                                    
+ISD  19250400                                                                   
+NAM  Hawkinson                                                                  
+OCL  426315                                                                     
+UREF                                                                            
+PNO  4544560                                                                    
+ISD  19851000                                                                   
+NAM  O'Connell                                                                  
+OCL  426104                                                                     
+UREF                                                                            
+PNO  5344660                                                                    
+ISD  19940900                                                                   
+NAM  Stevison et al.                                                            
+OCL  426104                                                                     
+OREF                                                                            
+PAL  Rombauer, Irma and Becker, Marion Rombauer, Joy of Cooking, Bobbs-Merrill  
+      Company, Inc., New York, beef illustrated on pp. 446, 452, 454-456, May   
+      1975.*                                                                    
+LREP                                                                            
+FRM  Armstrong Teasdale LLP                                                     
+DRWD                                                                            
+PAL  FIG. 1 is a top plan view of a lamb bone shaped dog treat showing my new   
+      design, the bottom plan view being a mirror image; and, FIG. 2 is a side  
+      perspective view of FIG. 1, the opposite side being substantially the     
+      same, the only differences being the dimensions and contours of the       
+      simulated meat and fat, which follow the dimensions and contours thereof  
+      shown in FIG. 1.                                                          
+DCLM                                                                            
+PAL  The ornamental design for a lamb bone shaped dog treat, as shown and       
+      described.                                                                
+PATN                                                                            
+WKU  D04357140                                                                  
+SRC  D                                                                          
+APN  1200429                                                                    
+APT  4                                                                          
+ART  294                                                                        
+APD  20000313                                                                   
+TTL  Shoe                                                                       
+ISD  20010102                                                                   
+NCL  1                                                                          
+ECL  1                                                                          
+EXA  Andoll; Gregory                                                            
+EXP  Zarfas; Louis S.                                                           
+NDR  5                                                                          
+NFG  5                                                                          
+TRM  14                                                                         
+INVT                                                                            
+NAM  Lenas; Mary                                                                
+CTY  New York                                                                   
+STA  NY                                                                         
+ASSG                                                                            
+NAM  Jack Schwartz Shoes, Inc.                                                  
+CTY  New York                                                                   
+STA  NY                                                                         
+COD  02                                                                         
+CLAS                                                                            
+OCL  D 2911                                                                     
+XCL   D2910                                                                     
+XCL   D2909                                                                     
+EDF  7                                                                          
+ICL  0204                                                                       
+FSC  D 2                                                                        
+FSS  902-912;923;924;969;970                                                    
+FSC   36                                                                        
+FSS  113-117.1;126-131;8.1-8.4;11;45                                            
+UREF                                                                            
+PNO  D117637                                                                    
+ISD  19391100                                                                   
+NAM  Limmer                                                                     
+OCL  D 2904                                                                     
+UREF                                                                            
+PNO  D248512                                                                    
+ISD  19780700                                                                   
+NAM  Nova et al.                                                                
+OCL  D 2912                                                                     
+UREF                                                                            
+PNO  D381798                                                                    
+ISD  19970800                                                                   
+NAM  Cyr                                                                        
+OCL  D 2970                                                                     
+UREF                                                                            
+PNO  D403148                                                                    
+ISD  19981200                                                                   
+NAM  Kelchak                                                                    
+OCL  D 2970                                                                     
+UREF                                                                            
+PNO  D410326                                                                    
+ISD  19990600                                                                   
+NAM  Duclos                                                                     
+OCL  D 2970                                                                     
+UREF                                                                            
+PNO  6079125                                                                    
+ISD  20000600                                                                   
+NAM  Quellais et al.                                                            
+OCL   36114                                                                     
+OREF                                                                            
+PAL  Rack Room Shoes, ad. flyer, no page #, Bush Hiker, Aug. 1995.              
+PAL  Johnson & Murphy Catalog, p. 46, The Vardell, Sep. 1998.                   
+PAL  Cabela's Master Catalog, p. 246, Grand Mesa Hiker, Aug. 1995.*             
+LREP                                                                            
+FRM  St.Onge Steward Johnston & Reens LLC                                       
+DRWD                                                                            
+PAL  FIG. 1 is a left side view of a shoe showing my new design; FIG. 2 is a    
+      right side view of the shoe shown in FIG. 1; FIG. 3 is a top plan view of 
+      the shoe shown in FIGS. 1-2; FIG. 4 is a frontal view of the shoe shown in
+      FIGS. 1-3; and, FIG. 5 is a rear view of the shoe shown in FIGS. 1-4. The 
+      surfaces of the shoe that are not shown in the drawings, or described in  
+      the specification, form no part of the claimed design.                    
+DCLM                                                                            
+PAL  I claim the ornamental design for a shoe, substantially as shown and       
+      described.                                                                

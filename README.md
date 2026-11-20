@@ -6,7 +6,73 @@ A USPTO weekly full-text zip holds one large file with thousands of patents in i
 `patent-splitter` streams it and emits each document exactly as it appears in the source, byte for
 byte, using memory bounded by the largest document.
 
-**Status:** skeleton. Nothing is split yet.
+## Formats
+
+The format comes from the member name inside the zip, or `--format`.
+
+| Bulk product, years | Member in the zip  | Format | Output file (CLI)                      | Status  |
+| ------------------- | ------------------ | ------ | -------------------------------------- | ------- |
+| `ptgraps` 1976-2001 | `pftaps*_wkNN.txt` | `aps`  | `pftaps19760106_wk01/USRE28671.txt.gz` | Done    |
+| `ptgrxml` 2002-04   | `pg*.xml`          | `pg`   | `pg020101/USD452599S1.xml.gz`          | Planned |
+| `ptgrxml` 2005-     | `ipg*.xml`         | `ipg`  | `ipg251230/USD1107373S1.xml.gz`        | Planned |
+| `appxml` 2001-04    | `pa*.xml`          | `pa`   | `pa010315/US20010000001A1.xml.gz`      | Planned |
+| `appxml` 2005-      | `ipa*.xml`         | `ipa`  | `ipa251225/US20250386756A1.xml.gz`     | Planned |
+
+`.sgm` members are skipped: the `.xml` in the same zip has the same documents in a later DTD.
+
+## CLI
+
+```sh
+patent-splitter pftaps19760106_wk01.zip --out split/
+# 1379 documents from 1 members to split/
+```
+
+This writes one gzipped document per file, `split/<member>/<id>.<ext>.gz`, plus
+`split/manifest.jsonl`. A repeated `id` within a run gets `-<index>` appended. A document with no
+readable number stops the run with an error.
+
+## Library
+
+```js
+import { fileSource, split } from "patent-splitter";
+
+const source = await fileSource("pftaps19760106_wk01.zip");
+
+for await (const doc of split({ source })) {
+  // doc.bytes is a Buffer of the exact document bytes.
+  console.log(doc.id, doc.date, doc.bytes.length); // USRE28671 1976-01-06 24068
+}
+```
+
+`split` streams: it holds one document at a time, not the zip's contents.
+
+## Manifest
+
+One JSON line per document (examples from the 1976 week above, except `kind`):
+
+- `source`: `pftaps19760106_wk01.zip`. The zip path as given.
+- `sourceSha256`: `8581fea5…`. SHA-256 of the zip. Taken from patent-fetch's `.zip.json` sidecar
+  when present.
+- `member`: `pftaps19760106_wk01.txt`. The file inside the zip.
+- `index`: `0`. The document's position in its member, from 0.
+- `offset`: `42`. Where the document starts in the unzipped member, in bytes.
+- `length`: `24068`. The document's size in bytes.
+- `sha256`: `aea29b2b…`. SHA-256 of the document bytes.
+- `type`: `grant`. `grant` or `application`.
+- `number`: `RE28671`. The canonical USPTO number: type prefix (`D`, `PP`, `RE`, `H`, `T`, or none)
+  plus digits without leading zeros. Applications use the 11-digit publication number.
+- `sourceNumber`: `RE0286710`. The number field as written in the source (APS `WKU`, with its
+  check digit).
+- `kind`: `B2`, `A1`, …. The USPTO kind code. Always `null` for APS, which doesn't record one.
+- `date`: `1976-01-06`. Issue or publication date.
+- `id`: `USRE28671`. `US` + `number` + `kind`. This is the common search form (Google Patents and
+  Espacenet write `USD452599S1`), but it isn't an official registry ID. APS ids have no kind, so
+  they read `US3930275`, not `US3930275A`.
+- `path`: `pftaps19760106_wk01/USRE28671.txt.gz`. The output file, relative to `--out`.
+- `warnings`: `["WKU check digit: expected &, got 1"]`. Only present when there are any.
+
+A member with bytes before its first document (the APS header line) also gets one line with
+`source`, `sourceSha256`, `member`, and `headerLength`, so the member can be rebuilt exactly.
 
 ## Development
 
@@ -14,6 +80,7 @@ byte, using memory bounded by the largest document.
 nvm use
 npm install
 npm run check
+npm run test:real  # opt-in: splits a real 1976 week from ../patent-data
 ```
 
 [AGENTS.md](AGENTS.md) has the code rules and the full command list.
