@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v43-2012-12-04.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.3 2012-12-04" file="US20130015278A1-20130117.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20130106" date-publ="20130117">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20130015278</doc-number>
+<kind>A1</kind>
+<date>20130117</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>13433060</doc-number>
+<date>20120611</date>
+</document-id>
+</application-reference>
+<us-application-series-code>13</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>47</class>
+<subclass>J</subclass>
+<main-group>42</main-group>
+<subgroup>40</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20130117</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>241 69</main-classification>
+</classification-national>
+<invention-title id="d0e43">Tobacco Grinder</invention-title>
+<us-related-documents>
+<us-provisional-application>
+<document-id>
+<country>US</country>
+<doc-number>61465922</doc-number>
+<date>20110328</date>
+</document-id>
+</us-provisional-application>
+</us-related-documents>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Edwards</last-name>
+<first-name>Mark E.</first-name>
+<address>
+<city>Los Gatos</city>
+<state>CA</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>Edwards</last-name>
+<first-name>Mark E.</first-name>
+<address>
+<city>Los Gatos</city>
+<state>CA</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The Santa Cruz Shredder incorporates a custom radial angular cutting tooth design. With this design the cutting and grinding of herbs creates a very fine grind. This tooth design allows for bidirectional cutting and grinding. The placement of the multiple cutting teeth on the Santa Cruz Shredder grinders has been strategically positioned for maximum grind efficiency.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="167.98mm" wi="249.94mm" file="US20130015278A1-20130117-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="263.14mm" wi="217.42mm" orientation="landscape" file="US20130015278A1-20130117-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="249.77mm" wi="176.28mm" orientation="landscape" file="US20130015278A1-20130117-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="248.58mm" wi="195.50mm" orientation="landscape" file="US20130015278A1-20130117-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="249.09mm" wi="187.20mm" orientation="landscape" file="US20130015278A1-20130117-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00005" num="00005">
+<img id="EMI-D00005" he="251.21mm" wi="182.37mm" orientation="landscape" file="US20130015278A1-20130117-D00005.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00006" num="00006">
+<img id="EMI-D00006" he="245.11mm" wi="173.91mm" orientation="landscape" file="US20130015278A1-20130117-D00006.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00007" num="00007">
+<img id="EMI-D00007" he="170.01mm" wi="257.64mm" orientation="landscape" file="US20130015278A1-20130117-D00007.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="p-0002" num="0001">The Santa Cruz Shredder incorporates a custom radial angular cutting tooth design (See <figref idref="DRAWINGS">FIG. 1</figref>). With this design the cutting and grinding of herbs creates a very fine grind. This tooth design allows for bidirectional cutting and grinding. The multiple cutting teeth placement on the Santa Cruz Shredder grinders have been strategically positioned for maximum grind efficiency.</p>
+<heading id="h-0001" level="1">PRODUCTION PROCEDURE</heading>
+<p id="p-0003" num="0002">Step 1&#x2014;Obtain Round 60-61 Aluminum Bar Stock.</p>
+<p id="p-0004" num="0003">Step 2&#x2014;Cut into 4 foot bars.</p>
+<p id="p-0005" num="0004">Step 3&#x2014;Place bar stock on bar loader of CNC Turning Centre.</p>
+<p id="p-0006" num="0005">Step 4&#x2014;Lathe process on all pieces</p>
+<p id="p-0007" num="0006">Step 5&#x2014;Parts that require teeth are sent to Milling Centre to have the teeth cut.</p>
+<p id="p-0008" num="0007">Step 6&#x2014;The aluminum pieces are polished, cleansed, disinfected in preparation for anodizing.</p>
+<p id="p-0009" num="0008">Step 7&#x2014;Magnets and screens are pressed in.</p>
+<p id="p-0010" num="0009">Step 8&#x2014;Laser engraved</p>
+<p id="p-0011" num="0010">Step 9&#x2014;Assemble the components for finished product</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0002" level="1">FIGURE DESCRIPTIONS</heading>
+<p id="p-0012" num="0011">FIG. <b>1</b>A&#x2014;Large and medium size tooth profile</p>
+<p id="p-0013" num="0012">FIG. <b>1</b>B&#x2014;Small size tooth profile</p>
+<p id="p-0014" num="0013">FIG. <b>2</b>&#x2014;Small 2 Part Assembly Sheet</p>
+<p id="p-0015" num="0014">FIG. <b>3</b>&#x2014;Medium 2 Part Assembly Sheet</p>
+<p id="p-0016" num="0015">FIG. <b>4</b>&#x2014;Large 2 Part Assembly Sheet</p>
+<p id="p-0017" num="0016">FIG. <b>5</b>&#x2014;Small 4 Part Assembly Sheet</p>
+<p id="p-0018" num="0017">FIG. <b>6</b>&#x2014;Medium 4 Part Assembly Sheet</p>
+<p id="p-0019" num="0018">FIG. <b>7</b>&#x2014;Large 4 Part Assembly Sheet</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. The Santa Cruz Shredder incorporates a custom radial angular cutting tooth design. With this design the cutting and grinding of herbs creates a very fine grind. This tooth design allows for bidirectional cutting and grinding. The multiple cutting teeth placement on the Santa Cruz Shredder grinders have been strategically positioned for maximum grind efficiency.
+<claim-text>There is a 2 piece grinder design for just grinding and there is a 4 piece design for grinding that also has a mesh 100 screen that over a period of use will collect the finest grind (Keef). This 4 piece model consists of:</claim-text>
+</claim-text>
+<claim-text>1: Top piece with custom teeth and a magnet.</claim-text>
+<claim-text>2: An upper mid piece with a magnet, custom teeth and windows for the grind to fall through.</claim-text>
+<claim-text>3: A lower mid piece is threaded on to the upper mid piece and has a screen pressed into it. It catches the course grind and the fine grind.</claim-text>
+<claim-text>4: Keef falls through to the bottom piece which is a threaded catch basin.
+<claim-text>There are 3 sizes produced.
+<claim-text>1&#x215d; Small: The 1&#x215d; top includes 11 strategically positioned custom teeth with delrin ring, magnet and 8 tooth bottom with magnet.</claim-text>
+</claim-text>
+<claim-text>2&#x215b; Medium: The 2&#x215b; top includes 15 strategically positioned custom teeth with delrin ring, magnet and 12 tooth bottom with magnet.</claim-text>
+<claim-text>2&#xbe; Large: The 2&#xbe; top includes 20 strategically positioned custom teeth top with delrin ring, magnet and 16 tooth bottom with magnet.</claim-text>
+</claim-text>
+</claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v43-2012-12-04.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.3 2012-12-04" file="US20130015688A1-20130117.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20130106" date-publ="20130117">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20130015688</doc-number>
+<kind>A1</kind>
+<date>20130117</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>13546677</doc-number>
+<date>20120711</date>
+</document-id>
+</application-reference>
+<us-application-series-code>13</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>B</section>
+<class>62</class>
+<subclass>J</subclass>
+<main-group>1</main-group>
+<subgroup>20</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20130117</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>29721911</main-classification>
+</classification-national>
+<invention-title id="d0e43">MOTORCYCLE SEAT COVER</invention-title>
+<us-related-documents>
+<us-provisional-application>
+<document-id>
+<country>US</country>
+<doc-number>61506259</doc-number>
+<date>20110711</date>
+</document-id>
+</us-provisional-application>
+</us-related-documents>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>IBARRA</last-name>
+<first-name>Ismael</first-name>
+<address>
+<city>Chaparral</city>
+<state>NM</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>IBARRA</last-name>
+<first-name>Ismael</first-name>
+<address>
+<city>Chaparral</city>
+<state>NM</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">A motorcycle seat shield comprising: an oval shaped body; a loop enclosure; and a drawstring, where the drawstring travels through the loop enclosure. The oval shaped body may be made of an aluminum foil. Further, the oval shaped body provides a waterproof and heat resistant shield for the motorcycle seat.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="146.56mm" wi="104.90mm" file="US20130015688A1-20130117-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="198.46mm" wi="155.87mm" file="US20130015688A1-20130117-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="173.48mm" wi="116.16mm" file="US20130015688A1-20130117-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?cross-reference-to-related-applications description="Cross Reference To Related Applications" end="lead"?>
+<heading id="h-0001" level="1">CROSS REFERENCE TO OTHER APPLICATIONS</heading>
+<p id="p-0002" num="0001">This application claims priority to U.S. Provisional Application Ser. No. 61/506,259 filed on Jul. 11, 2012.</p>
+<?cross-reference-to-related-applications description="Cross Reference To Related Applications" end="tail"?>
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading id="h-0002" level="1">BACKGROUND OF THE INVENTION</heading>
+<p id="p-0003" num="0002">1. Field of Invention</p>
+<p id="p-0004" num="0003">The present invention relates to a motorcycle seat cover that conveniently covers and seals the seat from environmental conditions such as sun, water and dust.</p>
+<p id="p-0005" num="0004">2. Description of Related Art</p>
+<p id="p-0006" num="0005">Motorcycle riders must sit on a seat throughout the operation of a motorcycle. Motorcycle seats come in various sizes and shapes to provide a comfortable seat for various drivers. One of the problems associated with motorcycle seats relate to exposure to sun and rain that may cause damage to the appearance and comfort of the seat over a period of time. Most of the time many motorcyclists leave their motorcycle parked outdoors and therefore the seat is exposed to various weather conditions. Exposure to the sun and rain can cause the seat to crack and diminish the life of the seat. Consequently it would be advantageous to have a cover or shield to place over the seat when the seat is not in use by the driver. A special shield could protect the seat from the sun, rain and dust conditions while it's parked.</p>
+<heading id="h-0003" level="1">SUMMARY OF THE INVENTION</heading>
+<p id="p-0007" num="0006">The present invention relates to a motorcycle seat shield comprising: an oval shaped body; a loop enclosure; and a drawstring, where the drawstring travels through the loop enclosure. The oval shaped body may be made of an aluminum foil. Further, the oval shaped body provides a waterproof and heat resistant shield for the motorcycle seat.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<heading id="h-0004" level="1">BRIEF DESCRIPTION OF DRAWINGS</heading>
+<p id="p-0008" num="0007"><figref idref="DRAWINGS">FIG. 1</figref> depicts a motorcycle with a motorcycle shield cover in accordance with present invention.</p>
+<p id="p-0009" num="0008"><figref idref="DRAWINGS">FIG. 2</figref> depicts a perspective view of the motorcycle shield cover in accordance with the present invention.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0005" level="1">DETAILED DESCRIPTION</heading>
+<p id="p-0010" num="0009">The present invention relates to a motorcycle shield cover that is easily installed over a motorcycle seat to protect the seat from environmental conditions. The seat cover in accordance with the present invention includes a foil material that is both waterproof and heat resistant to protect the seat from the sun and rain. The seat shield cover includes a drawstring that allows the user to secure the shield over the seat and firmly place the shield in place. Because of the flexibility of drawstring and oval shape of the shield a user may easily place the shield over various shapes and sizes of motorcycle seats.</p>
+<p id="p-0011" num="0010">In reference to <figref idref="DRAWINGS">FIG. 1</figref>, a motorcycle <b>100</b> is depicted. The motorcycle <b>100</b> includes a seat <b>30</b> where a shield cover <b>25</b> is placed over the surface thereof. The shield cover <b>25</b> is secured through the use of the drawstring with a first end <b>20</b> and a second end <b>22</b>. A user may simply place and secure the shield over the seat and tighten the drawstring to tie the shield in place to cover the motorcycle seat.</p>
+<p id="p-0012" num="0011"><figref idref="DRAWINGS">FIG. 2</figref> depicts a perspective view of the motorcycle shield cover <b>25</b> in accordance with the present invention. The motorcycle shield cover <b>25</b> as shown includes a foil shield surface with a loop enclosure <b>27</b> surrounding the perimeter of the shield cover <b>25</b>. The loop enclosure <b>27</b> encloses a drawstring that includes a first end <b>20</b> and a second end <b>22</b>. As stated a user simply places the shield over a motorcycle seat and then tightens the drawstring to secure the shield in place to protect the seat from exposure to the environmental conditions.</p>
+<p id="p-0013" num="0012">In the preferred embodiment, the shield cover is oval in shape to provide the most flexibility and use over various motorcycle seat shapes. Further the shield is comprised of an aluminum foil that is waterproof and heat resistant. Use of the shield cover in accordance with the present invention should assist the user in protecting and preserving the seat of a motorcycle. Use of the shield cover prevents the user from having to endure any overheated seats due to sun exposure or having to deal with an extremely soaked seat from a rainfall. The instant invention has been shown and described in what it considers to be the most practical and preferred embodiments. It is recognized, however, that departures may be made there from within the scope of the invention and that obvious modifications will occur to a person skilled in the art.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<us-claim-statement>What is claimed is:</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. A motorcycle seat shield comprising:
+<claim-text>a. an oval shaped body;</claim-text>
+<claim-text>b. a loop enclosure; and</claim-text>
+<claim-text>c. a drawstring, where the drawstring travels through the loop enclosure.</claim-text>
+</claim-text>
+</claim>
+<claim id="CLM-00002" num="00002">
+<claim-text><b>2</b>. The motorcycle according to <claim-ref idref="CLM-00001">claim 1</claim-ref>, where the oval shaped body is made of an aluminum foil.</claim-text>
+</claim>
+<claim id="CLM-00003" num="00003">
+<claim-text><b>3</b>. The motorcycle according to <claim-ref idref="CLM-00001">claim 1</claim-ref>, where the oval shaped body is waterproof and heat resistant.</claim-text>
+</claim>
+</claims>
+</us-patent-application>

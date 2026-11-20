@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v47-2022-02-17.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.7 2022-02-17" file="USD0956601-20220705.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20220614" date-publ="20220705">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0956601</doc-number>
+<kind>S1</kind>
+<date>20220705</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>35511372</doc-number>
+<date>20201118</date>
+</document-id>
+</application-reference>
+<us-application-series-code>35</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>15</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>13</edition>
+<main-classification>1005</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D1010695</main-classification>
+</classification-national>
+<invention-title id="d2e53">Keypad for burglar alarms</invention-title>
+<us-references-cited>
+<us-citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D539295</doc-number>
+<kind>S</kind>
+<name>Ladouceur</name>
+<date>20070300</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D14455</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D652837</doc-number>
+<kind>S</kind>
+<name>Kawasaki</name>
+<date>20120100</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D14455</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00003">
+<document-id>
+<country>US</country>
+<doc-number>D877157</doc-number>
+<kind>S</kind>
+<name>Tang</name>
+<date>20200300</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D14455</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00004">
+<document-id>
+<country>US</country>
+<doc-number>D916610</doc-number>
+<kind>S</kind>
+<name>Konotopskyi</name>
+<date>20210400</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D1010695</main-classification></classification-national>
+</us-citation>
+</us-references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D1010695</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D14399</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D14455</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D13177</main-classification>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>6</number-of-drawing-sheets>
+<number-of-figures>6</number-of-figures>
+</figures>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="001" app-type="applicant" designation="us-only">
+<addressbook>
+<orgname>AJAX SYSTEMS CYPRUS HOLDINGS LTD</orgname>
+<address>
+<city>Nicosia</city>
+<country>CY</country>
+</address>
+</addressbook>
+<residence>
+<country>CY</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="001" designation="us-only">
+<addressbook>
+<last-name>Konotopskyi</last-name>
+<first-name>Oleksandr</first-name>
+<address>
+<city>Kyiv</city>
+<country>UA</country>
+</address>
+</addressbook>
+</inventor>
+<inventor sequence="002" designation="us-only">
+<addressbook>
+<last-name>Garipov</last-name>
+<first-name>Ilshat</first-name>
+<address>
+<city>Haapsalu</city>
+<country>EE</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+<examiners>
+<primary-examiner>
+<last-name>Kirschbaum</last-name>
+<first-name>George D.</first-name>
+<department>2922</department>
+</primary-examiner>
+</examiners>
+<hague-agreement-data>
+<international-filing-date><date>20201118</date></international-filing-date>
+<international-registration-publication-date><date>20210212</date></international-registration-publication-date>
+<international-registration-number>DM/212508</international-registration-number>
+<international-registration-date><date>20201118</date></international-registration-date>
+</hague-agreement-data>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="100.50mm" wi="158.75mm" file="USD0956601-20220705-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="138.60mm" wi="185.00mm" file="USD0956601-20220705-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="138.77mm" wi="184.83mm" file="USD0956601-20220705-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="98.55mm" wi="183.39mm" file="USD0956601-20220705-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="99.91mm" wi="192.96mm" file="USD0956601-20220705-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00005" num="00005">
+<img id="EMI-D00005" he="142.16mm" wi="162.56mm" file="USD0956601-20220705-D00005.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00006" num="00006">
+<img id="EMI-D00006" he="142.32mm" wi="156.29mm" file="USD0956601-20220705-D00006.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001">1. Keypad for burglar alarms</p>
+<p id="p-0002" num="0002"><figref idref="DRAWINGS">1.1 </figref>: Front</p>
+<p id="p-0003" num="0003"><figref idref="DRAWINGS">1.2 </figref>: Back</p>
+<p id="p-0004" num="0004"><figref idref="DRAWINGS">1.3 </figref>: Top</p>
+<p id="p-0005" num="0005"><figref idref="DRAWINGS">1.4 </figref>: Bottom</p>
+<p id="p-0006" num="0006"><figref idref="DRAWINGS">1.5 </figref>: Right</p>
+<p id="p-0007" num="0007"><figref idref="DRAWINGS">1.6 </figref>: Left</p>
+<p id="p-0008" num="0008">Reproduction <figref idref="DRAWINGS">1.1 </figref>is a front view; reproduction <figref idref="DRAWINGS">1.2 </figref>is a back view; reproduction <figref idref="DRAWINGS">1.3 </figref>is a top view; reproduction <figref idref="DRAWINGS">1.4 </figref>is a bottom view; reproduction <figref idref="DRAWINGS">1.5 </figref>is a right view; reproduction <figref idref="DRAWINGS">1.6 </figref>is a left view.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a keypad for burglar alarms, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v47-2022-02-17.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.7 2022-02-17" file="USD0956935-20220705.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20220614" date-publ="20220705">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0956935</doc-number>
+<kind>S1</kind>
+<date>20220705</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29759198</doc-number>
+<date>20201120</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>15</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>13</edition>
+<main-classification>2301</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D23255</main-classification>
+</classification-national>
+<invention-title id="d2e53">Faucet spout</invention-title>
+<us-references-cited>
+<us-citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D881353</doc-number>
+<kind>S</kind>
+<name>Lazarini</name>
+<date>20200400</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23255</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D933170</doc-number>
+<kind>S</kind>
+<name>Para</name>
+<date>20211000</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23255</main-classification></classification-national>
+</us-citation>
+</us-references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D23241-243</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23255</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23257</main-classification>
+</classification-national>
+<classification-cpc-combination-text>E03C 1/04</classification-cpc-combination-text>
+<classification-cpc-combination-text>E03C 1/0404</classification-cpc-combination-text>
+<classification-cpc-combination-text>Y10T 137/6014</classification-cpc-combination-text>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>4</number-of-drawing-sheets>
+<number-of-figures>7</number-of-figures>
+</figures>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="001" app-type="applicant" designation="us-only" applicant-authority-category="assignee">
+<addressbook>
+<orgname>DELTA FAUCET COMPANY</orgname>
+<address>
+<city>Indianapolis</city>
+<state>IN</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="001" designation="us-only">
+<addressbook>
+<last-name>Elser</last-name>
+<first-name>Simon</first-name>
+<address>
+<city>Indianapolis</city>
+<state>IN</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<last-name>Parikh</last-name>
+<first-name>Nirav D.</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+<agent sequence="02" rep-type="attorney">
+<addressbook>
+<last-name>Zarins</last-name>
+<first-name>Edgar A.</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</us-parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>DELTA FAUCET COMPANY</orgname>
+<role>02</role>
+<address>
+<city>Indianapolis</city>
+<state>IN</state>
+<country>US</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Delehanty</last-name>
+<first-name>Robert A</first-name>
+<department>2925</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="79.50mm" wi="68.16mm" file="USD0956935-20220705-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="198.88mm" wi="140.12mm" orientation="landscape" file="USD0956935-20220705-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="188.64mm" wi="134.37mm" orientation="landscape" file="USD0956935-20220705-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="192.62mm" wi="134.37mm" orientation="landscape" file="USD0956935-20220705-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="27.26mm" wi="114.05mm" orientation="landscape" file="USD0956935-20220705-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001"><figref idref="DRAWINGS">FIG. 1</figref> is a front perspective view of a faucet spout showing my new design;</p>
+<p id="p-0002" num="0002"><figref idref="DRAWINGS">FIG. 2</figref> is a rear perspective view thereof;</p>
+<p id="p-0003" num="0003"><figref idref="DRAWINGS">FIG. 3</figref> is a front elevational view thereof;</p>
+<p id="p-0004" num="0004"><figref idref="DRAWINGS">FIG. 4</figref> is a left side view thereof;</p>
+<p id="p-0005" num="0005"><figref idref="DRAWINGS">FIG. 5</figref> is a rear view thereof;</p>
+<p id="p-0006" num="0006"><figref idref="DRAWINGS">FIG. 6</figref> is a right side view thereof; and,</p>
+<p id="p-0007" num="0007"><figref idref="DRAWINGS">FIG. 7</figref> is a top plan view thereof.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a faucet spout, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>

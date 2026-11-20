@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v46-2021-08-30.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.6 2021-08-30" file="USD0940058-20220104.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20211215" date-publ="20220104">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0940058</doc-number>
+<kind>S1</kind>
+<date>20220104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29729700</doc-number>
+<date>20200330</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>15</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>13</edition>
+<main-classification>1215</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D12535</main-classification>
+</classification-national>
+<invention-title id="d2e53">Tire</invention-title>
+<us-references-cited>
+<us-citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D696624</doc-number>
+<kind>S</kind>
+<name>Nakagawa</name>
+<date>20131200</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D12534</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D754057</doc-number>
+<kind>S</kind>
+<name>Pisarzewicz</name>
+<date>20160400</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D12536</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00003">
+<document-id>
+<country>US</country>
+<doc-number>D894100</doc-number>
+<kind>S</kind>
+<name>Kuhlmann</name>
+<date>20200800</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D12535</main-classification></classification-national>
+</us-citation>
+</us-references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D12534-536</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>5</number-of-drawing-sheets>
+<number-of-figures>5</number-of-figures>
+</figures>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="001" app-type="applicant" designation="us-only" applicant-authority-category="assignee">
+<addressbook>
+<orgname>Apollo Tyres Global R&#x26;D B.V.</orgname>
+<address>
+<city>Enschede</city>
+<country>NL</country>
+</address>
+</addressbook>
+<residence>
+<country>NL</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="001" designation="us-only">
+<addressbook>
+<last-name>Prithviraj</last-name>
+<first-name>Peedikakkandy</first-name>
+<address>
+<city>Kerala</city>
+<country>IN</country>
+</address>
+</addressbook>
+</inventor>
+<inventor sequence="002" designation="us-only">
+<addressbook>
+<last-name>Vijayaraj</last-name>
+<first-name>Elangovan</first-name>
+<address>
+<city>Tamil Nadu</city>
+<country>IN</country>
+</address>
+</addressbook>
+</inventor>
+<inventor sequence="003" designation="us-only">
+<addressbook>
+<last-name>Vikas</last-name>
+<first-name>Lawrence Paranilam</first-name>
+<address>
+<city>Kerala</city>
+<country>IN</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<orgname>Renner, Otto, Boisselle &#x26; Sklar, LLP</orgname>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</us-parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>Apollo Tyres Global R&#x26;D B.V.</orgname>
+<role>03</role>
+<address>
+<city>Enschede</city>
+<country>NL</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Kirschbaum</last-name>
+<first-name>George D.</first-name>
+<department>2922</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="153.50mm" wi="153.33mm" file="USD0940058-20220104-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="169.25mm" wi="43.77mm" file="USD0940058-20220104-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="169.25mm" wi="155.45mm" file="USD0940058-20220104-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="169.25mm" wi="155.45mm" file="USD0940058-20220104-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="169.25mm" wi="93.05mm" file="USD0940058-20220104-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00005" num="00005">
+<img id="EMI-D00005" he="228.09mm" wi="68.16mm" file="USD0940058-20220104-D00005.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001"><figref idref="DRAWINGS">FIG. 1</figref> is a front elevation view of a tire showing our new design, the rear elevation view being identical thereto;</p>
+<p id="p-0002" num="0002"><figref idref="DRAWINGS">FIG. 2</figref> is a left side elevation view thereof;</p>
+<p id="p-0003" num="0003"><figref idref="DRAWINGS">FIG. 3</figref> is a right side elevation view thereof;</p>
+<p id="p-0004" num="0004"><figref idref="DRAWINGS">FIG. 4</figref> is a front, right perspective view thereof; and,</p>
+<p id="p-0005" num="0005"><figref idref="DRAWINGS">FIG. 5</figref> is an enlarged partial front elevation view thereof.</p>
+<p id="p-0006" num="0006">The broken line showing is for the purpose of illustrating unclaimed portions of the tire and forms no part of the claimed design.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a tire, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v46-2021-08-30.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.6 2021-08-30" file="USD0940280-20220104.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20211215" date-publ="20220104">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0940280</doc-number>
+<kind>S1</kind>
+<date>20220104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29709325</doc-number>
+<date>20191014</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>15</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>13</edition>
+<main-classification>2301</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D23252</main-classification>
+</classification-national>
+<invention-title id="d2e53">Faucet handle</invention-title>
+<us-references-cited>
+<us-citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D583911</doc-number>
+<kind>S</kind>
+<name>Eilmus</name>
+<date>20081200</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23252</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D907745</doc-number>
+<kind>S</kind>
+<name>Stoler</name>
+<date>20210100</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23252</main-classification></classification-national>
+</us-citation>
+<us-citation>
+<patcit num="00003">
+<document-id>
+<country>US</country>
+<doc-number>D923146</doc-number>
+<kind>S</kind>
+<name>Yang</name>
+<date>20210600</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23238</main-classification></classification-national>
+</us-citation>
+</us-references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D23238-243</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23250</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23252</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23254</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D 8307-308</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-cpc-combination-text>E03C 1/055</classification-cpc-combination-text>
+<classification-cpc-combination-text>E03C 1/042</classification-cpc-combination-text>
+<classification-cpc-combination-text>E03C 1/0412</classification-cpc-combination-text>
+<classification-cpc-combination-text>E03C 1/0408</classification-cpc-combination-text>
+<classification-cpc-combination-text>Y10T 137/9464</classification-cpc-combination-text>
+<classification-cpc-combination-text>F16K 31/607</classification-cpc-combination-text>
+<classification-cpc-combination-text>F16K 31/602</classification-cpc-combination-text>
+<classification-cpc-combination-text>F16K 31/60</classification-cpc-combination-text>
+<classification-cpc-combination-text>F16K 31/605</classification-cpc-combination-text>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>5</number-of-drawing-sheets>
+<number-of-figures>7</number-of-figures>
+</figures>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="001" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>Liang</last-name>
+<first-name>Shufeng</first-name>
+<address>
+<city>Guangzhou</city>
+<country>CN</country>
+</address>
+</addressbook>
+<residence>
+<country>CN</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="001" designation="us-only">
+<addressbook>
+<last-name>Liang</last-name>
+<first-name>Shufeng</first-name>
+<address>
+<city>Guangzhou</city>
+<country>CN</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<last-name>Kanakia</last-name>
+<first-name>Rumit Ranjit</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</us-parties>
+<examiners>
+<primary-examiner>
+<last-name>Delehanty</last-name>
+<first-name>Robert A</first-name>
+<department>2925</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="86.19mm" wi="152.40mm" file="USD0940280-20220104-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="115.57mm" wi="154.43mm" file="USD0940280-20220104-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="197.27mm" wi="71.80mm" file="USD0940280-20220104-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="103.46mm" wi="149.18mm" file="USD0940280-20220104-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="103.46mm" wi="149.10mm" file="USD0940280-20220104-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00005" num="00005">
+<img id="EMI-D00005" he="207.52mm" wi="149.35mm" file="USD0940280-20220104-D00005.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001"><figref idref="DRAWINGS">FIG. 1</figref> is a Perspective view of a faucet handle showing my new design;</p>
+<p id="p-0002" num="0002"><figref idref="DRAWINGS">FIG. 2</figref> is a Front view thereof;</p>
+<p id="p-0003" num="0003"><figref idref="DRAWINGS">FIG. 3</figref> is a Back view thereof;</p>
+<p id="p-0004" num="0004"><figref idref="DRAWINGS">FIG. 4</figref> is a Right-side view thereof;</p>
+<p id="p-0005" num="0005"><figref idref="DRAWINGS">FIG. 5</figref> is a Left-side view thereof;</p>
+<p id="p-0006" num="0006"><figref idref="DRAWINGS">FIG. 6</figref> is a Top view thereof; and,</p>
+<p id="p-0007" num="0007"><figref idref="DRAWINGS">FIG. 7</figref> is a Bottom view thereof.</p>
+<p id="p-0008" num="0008">The broken lines are only for environmental purposes and form no part of the claimed design.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>I claim the ornamental design for a faucet handle, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>

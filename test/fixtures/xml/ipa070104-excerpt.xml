@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v42-2006-08-23.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.2 2006-08-23" file="US20070000795A1-20070104.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20061221" date-publ="20070104">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20070000795</doc-number>
+<kind>A1</kind>
+<date>20070104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>11048666</doc-number>
+<date>20050623</date>
+</document-id>
+</application-reference>
+<us-application-series-code>11</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>B</section>
+<class>65</class>
+<subclass>D</subclass>
+<main-group>85</main-group>
+<subgroup>18</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20070104</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>206278000</main-classification>
+</classification-national>
+<invention-title id="d0e102">T &#x26; E's purse and things</invention-title>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Chastant</last-name>
+<first-name>Evelyn</first-name>
+<middle-name>Elaine</middle-name>
+<address>
+<city>Gulfport</city>
+<state>MS</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+<applicant sequence="01" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Binder</last-name>
+<first-name>Tiffaney</first-name>
+<middle-name>Renne</middle-name>
+<address>
+<city>Gulfport</city>
+<state>MS</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>Evelyn Elaine Chastant</name>
+<address>
+<address-1>12357 Simpson Rd.</address-1>
+<city>Gulfport</city>
+<state>MS</state>
+<postcode>39503</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">My unit can safely store anything from small items such as wallets and purses to larger items such as laptops and briefcases. This idea came about due to lack of storage space, and needing a way to keep things orderly. It is a way of keeping the appearance of the items in good clean condition. The materials can be made of many different textures and there can be an array of color combinations. The compartments of the unit are in different sizes with the smaller ones at the top and working the way down to the larger ones at the bottom. </p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="figure-D00000" num="00000">
+<img id="EMI-D00000" he="167.01mm" wi="94.42mm" file="US20070000795A1-20070104-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="figure-D00001" num="00001">
+<img id="EMI-D00001" he="223.10mm" wi="125.98mm" file="US20070000795A1-20070104-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="p-0002" num="0001"> I have a product that stores purses and accessories so they will be safe from natural and un-natural elements. This helps the items stay safely stored and organized. The items will be enclosed inside compartments of various sizes, so they will retain their quality, shape, and colors. The product can be hung inside a closet or on the back of a door. It will have 3 hooks on the top, 2 that can be hung on the door, and 1 that turns in the middle so it can be hung in the closet. It can be made of several different materials, and in a multitude of colors. I will have the smaller compartments at the top for ( ex: wallets, evening bags, clutches), with the larger ones toward the bottom for ( ex: larger purses, laptops, briefcases ). Each compartment will contain a closure such as a snap, zipper, or Velcro to ensure the safety of the items. It may also be possible to incorporate a light into the top of the unit in order to see the stored items. My product would measure 48&#x2033; to 72&#x2033; long, by 30&#x2033; to 32&#x2033; wide. A felt covered plastic material can also be placed inside of the unit for added strength and to help hold it's shape. </p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading level="2" id="h-0001">SUMMARY </heading>
+<p id="p-0003" num="0002"> T &#x26; E's Purse and Things is a practical, convenient storage for purses, laptops, etc. It can protect stored items from elements that could possibly damage them. The materials are in various textures and can be made in a multitude of colors. This item is something that could be used in every home. My item was conceived due to lack of storage: and purses losing their shape and color. </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-0000I" num="0000I">
+<claim-text>I claim that T&#x26;E's purse and things will protect purses and items from damage. Such damage as dust, dirt, and other things that can damage the purse or other items enclosed. It helps to retain shape and color, will organize space for such items as purses, laptops, and etc. It also helps the stored items to maintain their original quality such as shape, color, and etc. It can range in various sizes, materials, and prices. 
+<claim-text>This item can be made of plastic, canvas, leather, and the enclosures can be made of snaps, zippers, and Velcro. How to use T&#x26;E's purse and things, first one can hang the item on the back of the door or inside a closet. Then the flap closures can be unsnapped or unzipped, and the item or items of choice can then be put inside of the compartment, and then be re closed.</claim-text>
+</claim-text>
+ </claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v42-2006-08-23.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.2 2006-08-23" file="US20070001824A1-20070104.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20061221" date-publ="20070104">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20070001824</doc-number>
+<kind>A1</kind>
+<date>20070104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>11472340</doc-number>
+<date>20060622</date>
+</document-id>
+</application-reference>
+<us-application-series-code>11</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>G</section>
+<class>08</class>
+<subclass>B</subclass>
+<main-group>3</main-group>
+<subgroup>10</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20070104</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>340384700</main-classification>
+</classification-national>
+<invention-title id="d0e102">Personalized vehicle alarm</invention-title>
+<us-related-documents>
+<us-provisional-application>
+<document-id>
+<country>US</country>
+<doc-number>60693065</doc-number>
+<date>20050623</date>
+</document-id>
+</us-provisional-application>
+</us-related-documents>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Fell</last-name>
+<first-name>Donna</first-name>
+<middle-name>Lee</middle-name>
+<address>
+<city>Kingstowne</city>
+<state>VA</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>DONNA LEE FELL;BLUE SKIES VISIONS</name>
+<address>
+<address-1>UNIT E</address-1>
+<address-3>6101 WIGMORE LANE</address-3>
+<city>KINGSTOWNE</city>
+<state>VA</state>
+<postcode>22315</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">A vehicle alarm system that can sound in any variety of tones, sounds, sequences, songs, melodies, tunes and/or any other prerecorded or individually created and/or determined phrases, statements, songs, tunes, tones, etc. </p>
+</abstract>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading level="2" id="h-0001">CROSS-REFERENCE TO RELATED APPLICATIONS </heading>
+<p id="p-0002" num="0001"> Provisional Patent No. 60/693,065, filed 23 Jun. 2005. </p>
+<heading level="2" id="h-0002">STATEMENT REGARDING FEDERALLY SPONSORED RESEARCH OR DEVELOPMENT </heading>
+<p id="p-0003" num="0002"> Not Applicable </p>
+<heading level="2" id="h-0003">BACKGROUND OF THE INVENTION </heading>
+<p id="p-0004" num="0003"> This invention is to personalize vehicle alarms so that when a vehicle alarm sounds, the owner of a vehicle can easily recognize whether or not it is his/her vehicle that is in distress. </p>
+<p id="p-0005" num="0004"> Presently, whenever a car alarm sounds, there isn't any way to determine which vehicle's alarm is sounding without being within eyesight where you can see the lights flashing on the vehicle. This creates quite a problem as car alarms regularly sound while vehicles are in parking lots and the owner is shopping, or at work, or in their home, etc. Oftentimes, the alarm can be heard in these locations and those within earshot run out to see if it is their vehicle in distress and/or needing attention. Vehicle alarms sound for any number of reasons, from tampering, to road vibration and the problem has gotten to be monumental and annoying. </p>
+<p id="p-0006" num="0005"> This invention, the personalized vehicle alarm, effectively and efficiently resolves the problem of not being able to recognize the source of the alarm. This innovative device will allow the owner of a vehicle to personalize his/her alarm to sound in any variety of preprogrammed tones, sounds, songs, melodies, or tunes. In addition, the device can be personalized where the alarm will sound in any phrase, statement, name, etc., as determined by the owner. This will allow the owner of a vehicle to easily recognize when this/her vehicle needs attention.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading level="2" id="h-0004">BRIEF SUMMARY OF THE INVENTION </heading>
+<p id="p-0007" num="0006"> The personalized vehicle alarm is an alarm that can be programmed to sound in any number of sounds that will allow for a vehicle owner to easily identify that it is his/her vehicle that needs attention. </p>
+<p id="p-0008" num="0007"> This alarm can be programmed or manufactured to emit any variety of sounds. </p>
+<p id="p-0009" num="0008"> The alarm can be produced as a fully operating car alarm system or existing systems can be fitted with a device allowing these alarms to function in the &#x201c;personalized&#x201d; mode. </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<us-claim-statement>What I claim as my invention is: </us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. Vehicle alarm system, part, program and/or function </claim-text>
+ </claim>
+<claim id="CLM-00002" num="00002">
+<claim-text><b>2</b>. The vehicle alarm system of <claim-ref idref="CLM-00001">claim 1</claim-ref> whereby alarm is personalized </claim-text>
+ </claim>
+<claim id="CLM-00003" num="00003">
+<claim-text><b>3</b>. A vehicle alarm system, part, program and/or function of <claim-ref idref="CLM-00001">claim 1</claim-ref> whereby the alarm sounds in any variety of preprogrammed and/or individually created/determined tones, sounds, sequences, songs, melodies, tunes or any other prerecorded or personally recorded/determined phrases, statements, songs, tones, tunes, etc.</claim-text>
+ </claim>
+</claims>
+</us-patent-application>

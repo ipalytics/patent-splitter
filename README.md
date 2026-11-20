@@ -10,13 +10,16 @@ byte, using memory bounded by the largest document.
 
 The format comes from the member name inside the zip, or `--format`.
 
-| Bulk product, years | Member in the zip  | Format | Output file (CLI)                      | Status  |
-| ------------------- | ------------------ | ------ | -------------------------------------- | ------- |
-| `ptgraps` 1976-2001 | `pftaps*_wkNN.txt` | `aps`  | `pftaps19760106_wk01/USRE28671.txt.gz` | Done    |
-| `ptgrxml` 2002-04   | `pg*.xml`          | `pg`   | `pg020101/USD452599S1.xml.gz`          | Planned |
-| `ptgrxml` 2005-     | `ipg*.xml`         | `ipg`  | `ipg251230/USD1107373S1.xml.gz`        | Planned |
-| `appxml` 2001-04    | `pa*.xml`          | `pa`   | `pa010315/US20010000001A1.xml.gz`      | Planned |
-| `appxml` 2005-      | `ipa*.xml`         | `ipa`  | `ipa251225/US20250386756A1.xml.gz`     | Planned |
+| Bulk product, years | Member in the zip  | Format | Output file (CLI)                      |
+| ------------------- | ------------------ | ------ | -------------------------------------- |
+| `ptgraps` 1976-2001 | `pftaps*_wkNN.txt` | `aps`  | `pftaps19760106_wk01/USRE28671.txt.gz` |
+| `ptgrxml` 2002-04   | `pg*.xml`          | `pg`   | `pg020101/USD452599S1.xml.gz`          |
+| `ptgrxml` 2005-     | `ipg*.xml`         | `ipg`  | `ipg251230/USD1107373S1.xml.gz`        |
+| `appxml` 2001-04    | `pa*.xml`          | `pa`   | `pa010315/US20010000001A1.xml.gz`      |
+| `appxml` 2005-      | `ipa*.xml`         | `ipa`  | `ipa251225/US20250386756A1.xml.gz`     |
+
+`ipg` and `ipa` members also hold sequence listings (`sequence-cwu`) as separate documents, with ids
+like `US6838079B2-SEQLST-1` and `part: "sequence"`.
 
 `.sgm` members are skipped: the `.xml` in the same zip has the same documents in a later DTD.
 
@@ -29,7 +32,8 @@ patent-splitter pftaps19760106_wk01.zip --out split/
 
 This writes one gzipped document per file, `split/<member>/<id>.<ext>.gz`, plus
 `split/manifest.jsonl`. A repeated `id` within a run gets `-<index>` appended. A document with no
-readable number stops the run with an error.
+readable number stops the run with an error. `--skip-sequences` writes no files for sequence
+listings; the manifest still lists them, with a `null` `path`.
 
 ## Library
 
@@ -68,7 +72,9 @@ One JSON line per document (examples from the 1976 week above, except `kind`):
 - `id`: `USRE28671`. `US` + `number` + `kind`. This is the common search form (Google Patents and
   Espacenet write `USD452599S1`), but it isn't an official registry ID. APS ids have no kind, so
   they read `US3930275`, not `US3930275A`.
-- `path`: `pftaps19760106_wk01/USRE28671.txt.gz`. The output file, relative to `--out`.
+- `part`: `patent`, or `sequence` for a sequence listing.
+- `path`: `pftaps19760106_wk01/USRE28671.txt.gz`. The output file, relative to `--out`. `null`
+  for a sequence listing skipped with `--skip-sequences`.
 - `warnings`: `["WKU check digit: expected &, got 1"]`. Only present when there are any.
 
 A member with bytes before its first document (the APS header line) also gets one line with
@@ -80,7 +86,7 @@ A member with bytes before its first document (the APS header line) also gets on
 nvm use
 npm install
 npm run check
-npm run test:real  # opt-in: splits a real 1976 week from ../patent-data
+npm run test:real  # opt-in: splits one real week per format from ../patent-data
 ```
 
 [AGENTS.md](AGENTS.md) has the code rules and the full command list.

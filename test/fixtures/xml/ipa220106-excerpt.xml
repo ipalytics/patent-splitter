@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v45-2021-08-30.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.5 2021-08-30" file="US20220000126A1-20220106.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20211222" date-publ="20220106">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20220000126</doc-number>
+<kind>A1</kind>
+<date>20220106</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>15929692</doc-number>
+<date>20200702</date>
+</document-id>
+</application-reference>
+<us-application-series-code>15</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>21</class>
+<subclass>D</subclass>
+<main-group>13</main-group>
+<subgroup>38</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>21</class>
+<subclass>D</subclass>
+<main-group>13</main-group>
+<subgroup>31</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>23</class>
+<subclass>L</subclass>
+<main-group>19</main-group>
+<subgroup>10</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20170101</date></cpc-version-indicator>
+<section>A</section>
+<class>21</class>
+<subclass>D</subclass>
+<main-group>13</main-group>
+<subgroup>38</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+<further-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>A</section>
+<class>23</class>
+<subclass>V</subclass>
+<main-group>2002</main-group>
+<subgroup>00</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>A</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20160801</date></cpc-version-indicator>
+<section>A</section>
+<class>23</class>
+<subclass>L</subclass>
+<main-group>19</main-group>
+<subgroup>105</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20170101</date></cpc-version-indicator>
+<section>A</section>
+<class>21</class>
+<subclass>D</subclass>
+<main-group>13</main-group>
+<subgroup>31</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</further-cpc>
+</classifications-cpc>
+<invention-title id="d2e43">Kayla's Delicious Pies</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>Richardson</last-name>
+<first-name>Louise</first-name>
+<address>
+<city>Cheektowaga</city>
+<state>NY</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>Richardson</last-name>
+<first-name>Louise</first-name>
+<address>
+<city>Cheektowaga</city>
+<state>NY</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The invention is a sweet potato pie infused with fresh fruit. I've never been a baker, but my faith is deep, and so I took a leap into the unknown. I was lead to use leftover fresh fruit and leftover sweet potatoes and infuse them together in order to create a new version of the sweet potato pie. I discovered that I can use all kinds of fruit to make my fruit infused sweet potato pies.</p>
+<p id="p-0002" num="0000">The ingredients of our pies are sweet potato, various fresh fruits, butter, eggs, vanilla extract, sugar, and flour, which are mixed together and poured into a 9-inch pie pan and baked in the oven at 350 degrees for approximately one hour.</p>
+<p id="p-0003" num="0000">I believe my pies will be sought after by many. I believe that my pies will be very successful because there isn't anything in the food industry like it currently. I want my pies to be known and liked by many throughout the world.</p>
+</abstract>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading id="h-0001" level="1">CROSS-REFERENCE TO RELATED APPLICATIONS</heading>
+<p id="p-0004" num="0001">Not Applicable</p>
+<heading id="h-0002" level="1">STATEMENT REGARDING FEDERALLY SPONSORED RESEARCH OR DEVELOPMENT</heading>
+<p id="p-0005" num="0002">Not Applicable</p>
+<heading id="h-0003" level="1">REFERENCE TO SEQUENCE LISTING, A TABLE, OR A COMPUTER PROGRAM LISTING COMPACT DISC APPENDIX</heading>
+<p id="p-0006" num="0003">Not Applicable</p>
+<heading id="h-0004" level="1">BACKGROUND OF THE INVENTION</heading>
+<p id="p-0007" num="0004">My invention was given to me through a vision from God.</p>
+<heading id="h-0005" level="1">BRIEF SUMMARY OF THE INVENTION</heading>
+<p id="p-0008" num="0005">The invention is a sweet potato pie infused with fresh fruit. I've never been a baker, but my faith is deep, and so I took a leap into the unknown. I was lead to use leftover fresh fruit and leftover sweet potatoes and infuse them together in order to create a new version of the sweet potato pie. I discovered that I can use all kinds of fruit to make my fruit infused sweet potato pies.</p>
+<heading id="h-0006" level="1">BRIEF DESCRIPTION OF THE SEVERAL VIEWS OF THE DRAWING</heading>
+<p id="p-0009" num="0006">The drawing shows some of the ingredients that are used to create our pies.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0007" level="1">DETAILED DESCRIPTION OF THE INVENTION</heading>
+<p id="p-0010" num="0007">The ingredients of our pies are sweet potato, various fresh fruits, butter, eggs, vanilla extract, sugar, and flour, which are mixed together and poured into a 9-inch pie pan and baked in the oven at 350 degrees for approximately one hour.</p>
+<p id="p-0011" num="0008">I believe my pies will be sought after by many. I believe that my pies will be very successful because there isn't anything in the food industry like it currently. I want my pies to be known and liked by many throughout the world.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. I claim that my sweet potato fruit infused pies are unique. They have never been created before.
+<claim-text>The ingredients of our pies are sweet potato, various fresh fruits, butter, eggs, vanilla extract, sugar, and flour, which are mixed together and poured into a 9-inch pie pan and baked in the oven at 350 degrees for approximately one hour.</claim-text>
+<claim-text>I believe my pies will be sought after by many. I believe that my pies will be very successful because there isn't anything in the food industry like it currently. I want my pies to be known and liked by many throughout the world.</claim-text>
+</claim-text>
+</claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v45-2021-08-30.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.5 2021-08-30" file="US20220006413A1-20220106.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20211222" date-publ="20220106">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20220006413</doc-number>
+<kind>A1</kind>
+<date>20220106</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>16920171</doc-number>
+<date>20200702</date>
+</document-id>
+</application-reference>
+<us-application-series-code>16</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>H</section>
+<class>02</class>
+<subclass>P</subclass>
+<main-group>27</main-group>
+<subgroup>08</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>H</section>
+<class>02</class>
+<subclass>P</subclass>
+<main-group>27</main-group>
+<subgroup>085</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220106</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+</classifications-cpc>
+<invention-title id="d2e43">Three Phase Motor Control with Variable RPM and Variable Synchronized PWM</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>Tservil</last-name>
+<first-name>Yefim</first-name>
+<address>
+<city>Scarsdale</city>
+<state>NY</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>Tservil</last-name>
+<first-name>Yefim</first-name>
+<address>
+<city>Scarsdale</city>
+<state>NY</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The three phase motor control with variable RPM and variable synchronized PWM is a new concept or method to drive a DC/AC invertor is a triggering pulse revolving circuit having a variable speed of revolving output triggering pulses to rotate commutating and duty cycling circuits to enable/disable power mosfets and to rotate current directions in three phase induction motor stator coils. The RPM control and PWM control are simplified using this method. All interconnections between circuits are conventional, not traditional.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="191.77mm" wi="146.13mm" file="US20220006413A1-20220106-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="197.87mm" wi="148.00mm" file="US20220006413A1-20220106-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="167.30mm" wi="161.97mm" file="US20220006413A1-20220106-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="77.47mm" wi="146.39mm" file="US20220006413A1-20220106-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading id="h-0001" level="1">BACKGROUND OF THE INVENTION</heading>
+<p id="p-0002" num="0001">Given insight composite work comprises well-known product descriptions from a few United States companies. These incorporate basic electronic postulates in electrical DC to AC conversion. Simplification in this process of induction motor drives from a DC source is the reason for this declaration.</p>
+<heading id="h-0002" level="1">DETAILED DESCRIPTION OF THE INVENTION</heading>
+<p id="p-0003" num="0002">The work is a representation of an assembly from different existing axioms, and in the end it is a new concept or a method to control induction motors, using components which were produced a few decades ago, such as timers, opto-couplers, diodes, DC to AC inverters and digital potentiometers.</p>
+<p id="p-0004" num="0003">The new concept or method to drive a DC to AC inverter is a pulse revolving circuit having variable speed of output pulses to rotate commutating and duty cycling circuits to enable/disable power switching elements and to rotate current directions in three phase induction motor stator coils. All interconnections between circuits are in basic analogue sequence format.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<heading id="h-0003" level="1">BRIEF DESCRIPTION OF THE SEVERAL VIEWS OF THE DRAWING</heading>
+<p id="p-0005" num="0004"><figref idref="DRAWINGS">FIG. 1</figref> is a schematic of circuits for variable speed and current density control of the three phase induction motor. Some references have been minimized as follows:</p>
+<p id="p-0006" num="0005">A<b>1</b> refers to the Variable Reluctance Magnetic Pick Up;</p>
+<p id="p-0007" num="0006">A<b>2</b> refers to Discharge; A<b>3</b> refers to Threshold;</p>
+<p id="p-0008" num="0007">A<b>4</b> refers to Modulation Input;</p>
+<p id="p-0009" num="0008">A<b>5</b> refers to Output, and A<b>6</b> refers to Trigger.</p>
+<p id="p-0010" num="0009"><figref idref="DRAWINGS">FIG. 2</figref> is a system concept for variable speed and current density control of the three phase induction motor.</p>
+<p id="p-0011" num="0010"><figref idref="DRAWINGS">FIG. 3</figref> is a voltage boost circuit comprised of three voltage doublers for charging energy to a storage collector.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0004" level="1">DETAILED DESCRIPTION OF THE INVENTION</heading>
+<p id="p-0012" num="0011">The circuit comprises six precision timers connected in a talking ring mode, where the sixth output pin from the timing assembly is connected to the first timer's input. Six special triggers are implemented between the precision timers to produce through six signal diodes a sinchropulse for the pulse width modulator general purpose timer. The two circuits RPM and PWM are combined via &#x201c;master/slave, master/slave . . . &#x201d; as a basic analog format. The starting RPM frequency at pulse rotating assembly is <sup>&#x2dc;</sup>20 Hz for a soft start at rotor rotation. The PWM general purpose timer through a switching transistor controls the upper stage optocouplers drivers for variable duty cycle control. The speed of the motor's rotor is picked up by a variable reluctance magnetic pickup circuit as a rotor attachment and processed by a tachometer circuit which is connected as a &#x2018;F&#x2019; to &#x2018;I&#x2019; converter. A variable current flow in the output transistor in the tachometer circuit through charging diodes regulates the RPM's in the time's assembly.</p>
+<p id="p-0013" num="0012">In this situation the variable reluctance magnetic pickup circuit serves as a rotor attachment and is the feedback regulator for the precision timers assembly. Because the upper stage switchers from the inverter are not connected directly to the ground, optocouplers drivers are situated to drive the upper stage power switching elements with a separate+4V source and three current return diodes are implemented in this situation &#x2212;4V terminal is acting as a separate ground for the upper stage power switching elements in the inverter. The torque produced by the induction motor is directly proportional to induction motors slip. At no load the slip is at minimum level. Slip increases when stiff conditions and resistance increases at the rotors shaft causing the current to increase in the stator coils and the current sense circuit will produce a higher output voltage to the comparator's inverted input in the tachometer circuit. As a result the output transistor at tachometer circuit correspondingly reduces current flow to Ct through a charging diode, slowing down the pulse rotating at the precision timers assembly. As the pulse rotating decelerates then &#x2018;f&#x2019; decreases in stator coils, and correspondingly &#x2018;Ip&#x2019; increases:</p>
+<p id="p-0014" num="0000">
+<maths id="MATH-US-00001" num="00001">
+<math overflow="scroll">
+<mrow>
+  <msub>
+    <mi>I</mi>
+    <mi>p</mi>
+  </msub>
+  <mo>=</mo>
+  <mfrac>
+    <msub>
+      <mi>V</mi>
+      <mi>p</mi>
+    </msub>
+    <mrow>
+      <mn>2</mn>
+      <mo>&#x2062;</mo>
+      <mi>&#x3c0;</mi>
+      <mo>&#x2062;</mo>
+      <mstyle>
+        <mspace width="0.3em" height="0.3ex"/>
+      </mstyle>
+      <mo>&#x2062;</mo>
+      <mi>fL</mi>
+    </mrow>
+  </mfrac>
+</mrow>
+</math>
+</maths>
+</p>
+<p id="p-0015" num="0000">Having a manual PWM control with the rheostat at LM555, the circuit is able to regulate the torque and current consumption by starting at 20 Hz with a current density <sup>&#x2dc;</sup>17%. At 50-60 Hz the current density varies between 40% and 60% depending upon the resistance of the rotor torque.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<us-math idrefs="MATH-US-00001" nb-file="US20220006413A1-20220106-M00001.NB">
+<img id="EMI-M00001" he="6.69mm" wi="76.20mm" file="US20220006413A1-20220106-M00001.TIF" alt="embedded image " img-content="math" img-format="tif"/>
+</us-math>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. I claim for use in a separate ground in the upper stage heavy current switching elements in the DC/AC inverter, heaving a separate+4V voltage source and three diodes for current return to the separate ground.</claim-text>
+</claim>
+<claim id="CLM-00002" num="00002">
+<claim-text><b>2</b>. I claim opto-fets as a gate driver for upper stage switchers in the inverter, where each anode at LED from opto-fet is enabled by a single positive output signal from each LM122 timer's assembly to initiate a variable current revolving in the stator coils of an induction motor.</claim-text>
+</claim>
+<claim id="CLM-00003" num="00003">
+<claim-text><b>3</b>. I claim for use a conventional Texas Instruments LM555 timer as a duty cycle controller for current density control in the stator coils of the induction motor.</claim-text>
+</claim>
+<claim id="CLM-00004" num="00004">
+<claim-text><b>4</b>. (canceled)</claim-text>
+</claim>
+</claims>
+</us-patent-application>

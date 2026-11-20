@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v42-2006-08-23.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.2 2006-08-23" file="USD0534605-20070102.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20070201" date-publ="20070102">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0534605</doc-number>
+<kind>S1</kind>
+<date>20070102</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29252299</doc-number>
+<date>20060116</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>8</edition>
+<main-classification>2102</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D21756</main-classification>
+</classification-national>
+<invention-title id="d0e53">Golf grip</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D295207</doc-number>
+<kind>S</kind>
+<name>Mahaffey</name>
+<date>19880400</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D21756</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D524390</doc-number>
+<kind>S</kind>
+<name>Tuerschmann</name>
+<date>20060700</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D21756</main-classification></classification-national>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D21756</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D21757</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>473300-303</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>2</number-of-drawing-sheets>
+<number-of-figures>5</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Norton</last-name>
+<first-name>Bruce John</first-name>
+<address>
+<city>Laurinburg</city>
+<state>NC</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>omitted</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+<applicant sequence="002" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Devaney</last-name>
+<first-name>Charles Walter</first-name>
+<address>
+<city>Laurinburg</city>
+<state>NC</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>omitted</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<last-name>Kalka</last-name>
+<first-name>Daniel S.</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>Eaton Corporation</orgname>
+<role>02</role>
+<address>
+<city>Cleveland</city>
+<state>OH</state>
+<country>US</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Siegel</last-name>
+<first-name>Mitchell</first-name>
+<department>2912</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="27.37mm" wi="226.38mm" file="USD0534605-20070102-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="267.08mm" wi="173.80mm" orientation="landscape" file="USD0534605-20070102-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="246.38mm" wi="152.08mm" orientation="landscape" file="USD0534605-20070102-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001">FIG. 1 is a front elevational view of the golf grip;</p>
+<p id="p-0002" num="0002">FIG. 2 is a rear elevational view;</p>
+<p id="p-0003" num="0003">FIG. 3 is a side elevational view;</p>
+<p id="p-0004" num="0004">FIG. 4 is a top view; and,</p>
+<p id="p-0005" num="0005">FIG. 5 is a bottom view.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a golf grip, substantially as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v42-2006-08-23.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.2 2006-08-23" file="USD0534620-20070102.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20070201" date-publ="20070102">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0534620</doc-number>
+<kind>S1</kind>
+<date>20070102</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29254715</doc-number>
+<date>20060227</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>8</edition>
+<main-classification>2301</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D23238</main-classification>
+</classification-national>
+<invention-title id="d0e53">Faucet</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D520114</doc-number>
+<kind>S</kind>
+<name>Starck</name>
+<date>20060500</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23238</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D525344</doc-number>
+<kind>S</kind>
+<name>Schaffeld et al.</name>
+<date>20060700</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23238</main-classification></classification-national>
+</citation>
+<citation>
+<nplcit num="00003">
+<othercit>La torre, Rubi, Rubinetteria, p. 20 Tower Tech (Art 12480), Mar, 2003.</othercit>
+</nplcit>
+<category>cited by examiner</category>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D23238-257</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>  4675-678</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>137801</main-classification>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>4</number-of-drawing-sheets>
+<number-of-figures>6</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Zhou</last-name>
+<first-name>Huasong</first-name>
+<address>
+<street>Rm 704, #135, Hubin S. Road, Xiamen</street>
+<city>Fujian</city>
+<country>CN</country>
+</address>
+</addressbook>
+<nationality>
+<country>CN</country>
+</nationality>
+<residence>
+<country>CN</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<last-name>Shia</last-name>
+<first-name>Banger</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<examiners>
+<primary-examiner>
+<last-name>Zarfas</last-name>
+<first-name>Louis S.</first-name>
+<department>2914</department>
+</primary-examiner>
+<assistant-examiner>
+<last-name>Andoll</last-name>
+<first-name>Gregory</first-name>
+</assistant-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="88.71mm" wi="64.39mm" file="USD0534620-20070102-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="142.92mm" wi="98.81mm" file="USD0534620-20070102-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="219.54mm" wi="191.01mm" orientation="landscape" file="USD0534620-20070102-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="278.81mm" wi="216.07mm" orientation="landscape" file="USD0534620-20070102-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="91.36mm" wi="64.94mm" file="USD0534620-20070102-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001">FIG. 1 is a perspective view of the faucet showing my present design,</p>
+<p id="p-0002" num="0002">FIG. 2 is a front view thereof,</p>
+<p id="p-0003" num="0003">FIG. 3 is a rear view thereof,</p>
+<p id="p-0004" num="0004">FIG. 4 is a left plan view thereof,</p>
+<p id="p-0005" num="0005">FIG. 5 is a right plan view thereof; and,</p>
+<p id="p-0006" num="0006">FIG. 6 is a top view thereof.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for the faucet, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>

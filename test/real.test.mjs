@@ -38,3 +38,78 @@ describe("real 1976 week 01", { skip: data ? false : "PATENT_DATA is not set" },
     assert.equal(firstOffset + total, 47364083);
   });
 });
+
+/**
+ * @param {{ zip: string, count: number, first: string, sequences: number }} opts
+ */
+const assertWeek = async ({ zip, count: expected, first, sequences: expectedSequences }) => {
+  let count = 0;
+  let firstId = null;
+  let sequences = 0;
+  let warned = 0;
+
+  for await (const doc of split({ source: await fileSource(join(data ?? "", zip)) })) {
+    if (doc.index === 0) {
+      firstId = doc.id;
+    }
+
+    if (doc.id.includes("-SEQLST")) {
+      sequences++;
+    }
+
+    if (doc.warnings.length > 0) {
+      warned++;
+    }
+
+    count++;
+  }
+
+  assert.equal(count, expected);
+  assert.equal(firstId, first);
+  assert.equal(sequences, expectedSequences);
+  assert.equal(warned, 0);
+};
+
+describe("real pg020101", { skip: data ? false : "PATENT_DATA is not set" }, () => {
+  test("splits into 2,188 documents without warnings", async () => {
+    await assertWeek({
+      zip: "uspto/ptgrxml/2002/pg020101.zip",
+      count: 2188,
+      first: "USD452599S1",
+      sequences: 0,
+    });
+  });
+});
+
+describe("real ipg050104", { skip: data ? false : "PATENT_DATA is not set" }, () => {
+  test("splits into 3,261 documents, 66 of them sequence listings", async () => {
+    await assertWeek({
+      zip: "uspto/ptgrxml/2005/ipg050104.zip",
+      count: 3261,
+      first: "USD500396S1",
+      sequences: 66,
+    });
+  });
+});
+
+describe("real pa010315", { skip: data ? false : "PATENT_DATA is not set" }, () => {
+  test("splits into 47 documents without warnings", async () => {
+    await assertWeek({
+      zip: "uspto/appxml/2001/pa010315.zip",
+      count: 47,
+      first: "US20010000001A1",
+      sequences: 0,
+    });
+  });
+});
+
+describe("real ipa050106", { skip: data ? false : "PATENT_DATA is not set" }, () => {
+  test("splits into 5,586 documents, 254 of them sequence listings", async () => {
+    await assertWeek({
+      zip: "uspto/appxml/2005/ipa050106.zip",
+      count: 5586,
+      first: "US20050000001A1",
+      sequences: 254,
+    });
+  });
+});

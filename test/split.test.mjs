@@ -15,6 +15,15 @@ describe("formatFor", () => {
     assert.equal(formatFor({ member: "dir/PFTAPS19760106_WK01.TXT" })?.name, "aps");
   });
 
+  test("detects the XML formats from the member's basename", () => {
+    assert.equal(formatFor({ member: "pg020101.xml" })?.name, "pg");
+    assert.equal(formatFor({ member: "pg020108.XML" })?.name, "pg");
+    assert.equal(formatFor({ member: "ipg050104.xml" })?.name, "ipg");
+    assert.equal(formatFor({ member: "./PGPUBprod/pa010315.xml" })?.name, "pa");
+    assert.equal(formatFor({ member: "pa020103.xml" })?.name, "pa");
+    assert.equal(formatFor({ member: "ipa050106.xml" })?.name, "ipa");
+  });
+
   test("an override applies to every member", () => {
     assert.equal(formatFor({ member: "download.dat", format: "aps" }), FORMATS.aps);
   });
@@ -22,7 +31,7 @@ describe("formatFor", () => {
   test("an unknown override is a usage error", () => {
     assert.throws(() => formatFor({ member: "a.txt", format: "nope" }), {
       name: "UsageError",
-      message: "--format: unknown format nope (known: aps)",
+      message: "--format: unknown format nope (known: aps, pg, ipg, pa, ipa)",
     });
   });
 
@@ -35,6 +44,7 @@ describe("formatFor", () => {
 
   test("skips .sgm members and directories, even with an override", () => {
     assert.equal(formatFor({ member: "pa010315.sgm" }), null);
+    assert.equal(formatFor({ member: "pg020101.sgm" }), null);
     assert.equal(formatFor({ member: "x/pa010315.SGM", format: "aps" }), null);
     assert.equal(formatFor({ member: "dir/" }), null);
   });
@@ -94,6 +104,7 @@ describe("split", () => {
         offset: 42,
         length: 24068,
         same: true,
+        part: "patent",
         warnings: [],
       },
       {
@@ -110,6 +121,7 @@ describe("split", () => {
         offset: 24110,
         length: 44260,
         same: true,
+        part: "patent",
         warnings: [],
       },
       {
@@ -126,8 +138,35 @@ describe("split", () => {
         offset: 68370,
         length: 11434,
         same: true,
+        part: "patent",
         warnings: [],
       },
+    ]);
+  });
+
+  test("skips a .sgm member and splits its .xml sibling", async () => {
+    const xml = await readFile(join(import.meta.dirname, "fixtures/xml/pg020101-excerpt.xml"));
+    const zip = join(dir, "d.zip");
+    await writeFile(
+      zip,
+      await zipBytes({
+        entries: [
+          { name: "pg020101.sgm", data: "not split" },
+          { name: "pg020101.xml", data: xml, method: 8 },
+        ],
+      }),
+    );
+
+    const docs = [];
+    for await (const { id, member, format, ext, offset } of split({
+      source: await fileSource(zip),
+    })) {
+      docs.push({ id, member, format, ext, offset });
+    }
+
+    assert.deepEqual(docs, [
+      { id: "USD452743S1", member: "pg020101.xml", format: "pg", ext: "xml", offset: 0 },
+      { id: "USD452744S1", member: "pg020101.xml", format: "pg", ext: "xml", offset: 3840 },
     ]);
   });
 

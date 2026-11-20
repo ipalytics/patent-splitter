@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v40-2004-12-02.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v40 2004-12-02" file="USD0500561-20050104.XML" status="SAMPLE-DATA" id="us-patent-grant" country="US" date-produced="20041221" date-publ="20050104">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0500561</doc-number>
+<kind>S1</kind>
+<date>20050104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29196023</doc-number>
+<date>20031219</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>7</edition>
+<main-classification>2501</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D25124</main-classification>
+</classification-national>
+<invention-title id="d0e53">Window component extrusion</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D394509</doc-number>
+<kind>S</kind>
+<name>Franson</name>
+<date>19980500</date>
+</document-id>
+</patcit>
+<category>cited by other</category>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D432678</doc-number>
+<kind>S</kind>
+<name>Habeck et al.</name>
+<date>20001000</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D25124</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00003">
+<document-id>
+<country>US</country>
+<doc-number>D448497</doc-number>
+<kind>S</kind>
+<name>Cole</name>
+<date>20010900</date>
+</document-id>
+</patcit>
+<category>cited by other</category>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<field-of-search>
+<classification-national>
+<country>US</country>
+<main-classification>D25124</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D25125</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 522041</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 522045</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 49DIG 2</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 49504</main-classification>
+</classification-national>
+</field-of-search>
+<figures>
+<number-of-drawing-sheets>1</number-of-drawing-sheets>
+<number-of-figures>2</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Franson</last-name>
+<first-name>Jeffrey R.</first-name>
+<address>
+<street>21629 SE. 239th St.</street>
+<city>Maple Valley</city>
+<state>WA</state>
+<postcode>98038</postcode>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>omitted</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<orgname>Black Lowe &#x26; Graham PLLC</orgname>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<examiners>
+<primary-examiner>
+<last-name>Clark</last-name>
+<first-name>Doris</first-name>
+<department>2914</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="121.35mm" wi="157.42mm" file="USD0500561-20050104-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="233.24mm" wi="166.56mm" file="USD0500561-20050104-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="P-00001" num="00001">FIG. 1 is a top right perspective view of the window component extrusion which is broken in the center indicating indefinite length; and,</p>
+<p id="P-00002" num="00002">FIG. 2 is a bottom left perspective view of the window component extrusion shown in FIG. 1.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a window component extrusion, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v40-2004-12-02.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v40 2004-12-02" file="USD0500566-20050104.XML" status="SAMPLE-DATA" id="us-patent-grant" country="US" date-produced="20041221" date-publ="20050104">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0500566</doc-number>
+<kind>S1</kind>
+<date>20050104</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29202045</doc-number>
+<date>20040324</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>7</edition>
+<main-classification>2602</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D26 37</main-classification>
+</classification-national>
+<invention-title id="d0e53">Portions of a flashlight</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D491679</doc-number>
+<kind>S</kind>
+<name>Lau</name>
+<date>20040600</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D26 37</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D495442</doc-number>
+<kind>S</kind>
+<name>Packard</name>
+<date>20040800</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D26 37</main-classification></classification-national>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<field-of-search>
+<classification-national>
+<country>US</country>
+<main-classification>D26 37- 50</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>362157</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>362158</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>362171-174</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>362183-208</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+</field-of-search>
+<figures>
+<number-of-drawing-sheets>1</number-of-drawing-sheets>
+<number-of-figures>5</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Hu</last-name>
+<first-name>Xiang Liang</first-name>
+<address>
+<city>Ningbo</city>
+<country>CN</country>
+</address>
+</addressbook>
+<nationality>
+<country>CN</country>
+</nationality>
+<residence>
+<country>CN</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<orgname>Sheldon &#x26; Mak</orgname>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+<agent sequence="02" rep-type="attorney">
+<addressbook>
+<last-name>Mak</last-name>
+<first-name>Danton K.</first-name>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>Waisun Corporation</orgname>
+<role>02</role>
+<address>
+<city>Bellflower</city>
+<state>CA</state>
+<country>US</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Jackson</last-name>
+<first-name>Marcus A.</first-name>
+<department>2911</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="67.75mm" wi="89.98mm" file="USD0500566-20050104-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="245.79mm" wi="168.40mm" file="USD0500566-20050104-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="P-00001" num="00001">FIG. 1 is a perspective view of the portions of a flashlight of the invention;</p>
+<p id="P-00002" num="00002">FIG. 2 is another perspective view of the portions of a flashlight shown in FIG. 1;</p>
+<p id="P-00003" num="00003">FIG. 3 is a front view of the flashlight of FIG. 1;</p>
+<p id="P-00004" num="00004">FIG. 4 is a side view of the flashlight of FIG. 1; and,</p>
+<p id="P-00005" num="00005">FIG. 5 is a rear view of the flashlight of FIG. 1.</p>
+<p id="P-00006" num="00006">The broken lines shown for the remainder of the flashlight are for illustrative purposes only, and form no part of the claimed design.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for portions of a flashlight, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE sequence-cwu SYSTEM "us-sequence-listing-2004-03-09.dtd" [ ]>
+<sequence-cwu id="SEQLST-1">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>06838439</doc-number>
+<kind>B2</kind>
+<date>20050104</date>
+</document-id>
+</publication-reference>
+<number>1</number>
+<sequence-list-new-rules>
+<s100>
+<s160>1</s160>
+</s100>
+<s200>
+<s210>1</s210>
+<s211>4</s211>
+<s212>PRT</s212>
+<s213>Homo sapiens</s213>
+</s200>
+<s400> 1
+Leu Asp Val Pro
+1
+</s400>
+</sequence-list-new-rules>
+</sequence-cwu>

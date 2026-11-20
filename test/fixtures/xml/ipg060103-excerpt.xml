@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v41-2005-08-25.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.1 2005-08-25" file="USD0513359-20060103.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20051230" date-publ="20060103">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0513359</doc-number>
+<kind>S1</kind>
+<date>20060103</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29196768</doc-number>
+<date>20040106</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>8</edition>
+<main-classification>0299</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D 2962</main-classification>
+</classification-national>
+<invention-title id="d0e53">Footwear cleat</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D372355</doc-number>
+<kind>S</kind>
+<name>Deacon et al.</name>
+<date>19960800</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D 2962</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D375192</doc-number>
+<kind>S</kind>
+<name>Bathum</name>
+<date>19961100</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D 2962</main-classification></classification-national>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D 2906</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D 2962</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 36131</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 36134</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification> 36 62- 65</main-classification>
+<additional-info>unstructured</additional-info>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>2</number-of-drawing-sheets>
+<number-of-figures>4</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>McMullin</last-name>
+<first-name>Faris W.</first-name>
+<address>
+<city>Boise</city>
+<state>ID</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>omitted</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<orgname>Edell, Shapiro &#x26; Finnan</orgname>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>Softspikes LLC</orgname>
+<role>02</role>
+<address>
+<city>Gaithersburg</city>
+<state>MD</state>
+<country>US</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Simone</last-name>
+<first-name>Dominic</first-name>
+<department>2912</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="106.11mm" wi="133.03mm" file="USD0513359-20060103-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="168.32mm" wi="157.14mm" file="USD0513359-20060103-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="241.98mm" wi="105.41mm" file="USD0513359-20060103-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001">FIG. 1 is a bottom perspective view of a footwear cleat showing my new design.</p>
+<p id="p-0002" num="0002">FIG. 2 is a bottom plan view thereof.</p>
+<p id="p-0003" num="0003">FIG. 3 is a top plan view thereof; and,</p>
+<p id="p-0004" num="0004">FIG. 4 is a side elevational view thereof.</p>
+<p id="p-0005" num="0005">The broken lines shown in FIGS. 3 and 4 are for contextual illustrative purposes and form no part of the claimed design.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for a footwear cleat, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-grant SYSTEM "us-patent-grant-v41-2005-08-25.dtd" [ ]>
+<us-patent-grant lang="EN" dtd-version="v4.1 2005-08-25" file="USD0513434-20060103.XML" status="PRODUCTION" id="us-patent-grant" country="US" date-produced="20051230" date-publ="20060103">
+<us-bibliographic-data-grant>
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>D0513434</doc-number>
+<kind>S1</kind>
+<date>20060103</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="design">
+<document-id>
+<country>US</country>
+<doc-number>29204720</doc-number>
+<date>20040503</date>
+</document-id>
+</application-reference>
+<us-application-series-code>29</us-application-series-code>
+<us-term-of-grant>
+<length-of-grant>14</length-of-grant>
+</us-term-of-grant>
+<classification-locarno>
+<edition>8</edition>
+<main-classification>2304</main-classification>
+</classification-locarno>
+<classification-national>
+<country>US</country>
+<main-classification>D23379</main-classification>
+</classification-national>
+<invention-title id="d0e53">Electric fan</invention-title>
+<references-cited>
+<citation>
+<patcit num="00001">
+<document-id>
+<country>US</country>
+<doc-number>D458361</doc-number>
+<kind>S</kind>
+<name>Melwani</name>
+<date>20020600</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23379</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00002">
+<document-id>
+<country>US</country>
+<doc-number>D459460</doc-number>
+<kind>S</kind>
+<name>Melwani</name>
+<date>20020600</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23370</main-classification></classification-national>
+</citation>
+<citation>
+<patcit num="00003">
+<document-id>
+<country>US</country>
+<doc-number>D485895</doc-number>
+<kind>S</kind>
+<name>Melwani</name>
+<date>20040100</date>
+</document-id>
+</patcit>
+<category>cited by examiner</category>
+<classification-national><country>US</country><main-classification>D23370</main-classification></classification-national>
+</citation>
+</references-cited>
+<number-of-claims>1</number-of-claims>
+<us-exemplary-claim>1</us-exemplary-claim>
+<us-field-of-classification-search>
+<classification-national>
+<country>US</country>
+<main-classification>D23382</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23381</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23379</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>D23370</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>416247 R</main-classification>
+</classification-national>
+<classification-national>
+<country>US</country>
+<main-classification>416246</main-classification>
+</classification-national>
+</us-field-of-classification-search>
+<figures>
+<number-of-drawing-sheets>4</number-of-drawing-sheets>
+<number-of-figures>7</number-of-figures>
+</figures>
+<parties>
+<applicants>
+<applicant sequence="001" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Melwani</last-name>
+<first-name>Ravin G.</first-name>
+<address>
+<city>Hong Kong</city>
+<country>CN</country>
+</address>
+</addressbook>
+<nationality>
+<country>CN</country>
+</nationality>
+<residence>
+<country>CN</country>
+</residence>
+</applicant>
+</applicants>
+<agents>
+<agent sequence="01" rep-type="attorney">
+<addressbook>
+<orgname>Alix, Yale &#x26; Rista, LLP</orgname>
+<address>
+<country>unknown</country>
+</address>
+</addressbook>
+</agent>
+</agents>
+</parties>
+<assignees>
+<assignee>
+<addressbook>
+<orgname>B.K. Rekhatex (H.K.) Ltd.</orgname>
+<role>03</role>
+<address>
+<city>Kowloon</city>
+<country>HK</country>
+</address>
+</addressbook>
+</assignee>
+</assignees>
+<examiners>
+<primary-examiner>
+<last-name>Lichtenstein</last-name>
+<first-name>Lisa</first-name>
+<department>2911</department>
+</primary-examiner>
+</examiners>
+</us-bibliographic-data-grant>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="116.01mm" wi="112.78mm" file="USD0513434-20060103-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="137.73mm" wi="120.59mm" file="USD0513434-20060103-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="219.14mm" wi="114.94mm" file="USD0513434-20060103-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="217.68mm" wi="149.73mm" file="USD0513434-20060103-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00004" num="00004">
+<img id="EMI-D00004" he="217.30mm" wi="125.41mm" file="USD0513434-20060103-D00004.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<p id="p-0001" num="0001">FIG. 1 is a front, right side and top perspective view of an electric fan showing my new design;</p>
+<p id="p-0002" num="0002">FIG. 2 is a front elevational view thereof;</p>
+<p id="p-0003" num="0003">FIG. 3 is a top plan view thereof;</p>
+<p id="p-0004" num="0004">FIG. 4 is a right side elevational view thereof;</p>
+<p id="p-0005" num="0005">FIG. 5 is a left side elevational view thereof;</p>
+<p id="p-0006" num="0006">FIG. 6 is a rear elevational view thereof; and,</p>
+<p id="p-0007" num="0007">FIG. 7 is a bottom plan view thereof.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+</description>
+<us-claim-statement>CLAIM</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text>The ornamental design for an electric fan, as shown and described.</claim-text>
+</claim>
+</claims>
+</us-patent-grant>

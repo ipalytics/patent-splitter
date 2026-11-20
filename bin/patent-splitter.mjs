@@ -16,14 +16,17 @@ import { split } from "../lib/split.mjs";
 
 const gzipAsync = promisify(gzip);
 
-const USAGE = `Usage: patent-splitter <zip> --out <dir> [--format NAME]
+const USAGE = `Usage: patent-splitter <zip> --out <dir> [--format NAME] [--skip-sequences]
 
 Split a bulk patent zip into individual documents, byte for byte. Writes
 <dir>/<member>/<id>.<ext>.gz for each document and <dir>/manifest.jsonl.
 
 Options:
   --out <dir>      Output directory (required)
-  --format <name>  Document format, overriding detection from member names (known: aps)
+  --format <name>  Document format, overriding detection from member names
+                   (known: aps, pg, ipg, pa, ipa)
+  --skip-sequences Don't write sequence listings (ipg, ipa); the manifest
+                   still lists them, with a null path
   -h, --help       Show this help`;
 
 /**
@@ -57,10 +60,10 @@ const memberStem = (member) => {
 };
 
 /**
- * @param {{ zip: string, out: string, format?: string }} opts
+ * @param {{ zip: string, out: string, format?: string, skipSequences?: boolean }} opts
  * @returns {Promise<string>} the summary line
  */
-const run = async ({ zip, out, format }) => {
+const run = async ({ zip, out, format, skipSequences = false }) => {
   const source = await fileSource(zip);
   const sha = await sourceSha256({ path: zip });
   await mkdir(out, { recursive: true });
@@ -71,6 +74,7 @@ const run = async ({ zip, out, format }) => {
   const members = new Set();
   let documents = 0;
   let warned = 0;
+  let skipped = 0;
 
   try {
     for await (const doc of split({ source, format })) {
@@ -88,14 +92,20 @@ const run = async ({ zip, out, format }) => {
         await writeLine({ stream: manifest, line: JSON.stringify(line) });
       }
 
-      const used = names.get(stem) ?? new Set();
-      names.set(stem, used);
-      const name = used.has(doc.id) ? `${doc.id}-${doc.index}` : doc.id;
-      used.add(name);
+      /** @type {string | null} */
+      let path = null;
+      if (skipSequences && doc.part === "sequence") {
+        skipped++;
+      } else {
+        const used = names.get(stem) ?? new Set();
+        names.set(stem, used);
+        const name = used.has(doc.id) ? `${doc.id}-${doc.index}` : doc.id;
+        used.add(name);
 
-      const path = `${stem}/${name}.${doc.ext}.gz`;
-      await mkdir(join(out, stem), { recursive: true });
-      await writeFile(join(out, path), await gzipAsync(doc.bytes));
+        path = `${stem}/${name}.${doc.ext}.gz`;
+        await mkdir(join(out, stem), { recursive: true });
+        await writeFile(join(out, path), await gzipAsync(doc.bytes));
+      }
 
       const line = {
         source: zip,
@@ -111,6 +121,7 @@ const run = async ({ zip, out, format }) => {
         kind: doc.kind,
         date: doc.date,
         id: doc.id,
+        part: doc.part,
         path,
         ...(doc.warnings.length > 0 && { warnings: doc.warnings }),
       };
@@ -125,7 +136,12 @@ const run = async ({ zip, out, format }) => {
     await closeStream({ stream: manifest });
   }
 
-  return `${documents} documents from ${members.size} members to ${out}${warned > 0 ? `, ${warned} with warnings` : ""}`;
+  const notes = [
+    ...(warned > 0 ? [`${warned} with warnings`] : []),
+    ...(skipped > 0 ? [`${skipped} sequence listings skipped`] : []),
+  ];
+
+  return [`${documents} documents from ${members.size} members to ${out}`, ...notes].join(", ");
 };
 
 /**
@@ -147,6 +163,7 @@ const main = async ({ argv }) => {
         help: { type: "boolean", short: "h" },
         out: { type: "string" },
         format: { type: "string" },
+        "skip-sequences": { type: "boolean" },
       },
       allowPositionals: true,
       strict: true,
@@ -174,7 +191,14 @@ const main = async ({ argv }) => {
       throw new UsageError("--out: required");
     }
 
-    console.log(await run({ zip, out: values.out, format: values.format }));
+    console.log(
+      await run({
+        zip,
+        out: values.out,
+        format: values.format,
+        skipSequences: values["skip-sequences"],
+      }),
+    );
     return 0;
   } catch (err) {
     return printError({ err });

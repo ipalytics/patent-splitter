@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v41-2005-08-25.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.1 2005-08-25" file="US20060000730A1-20060105.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20051221" date-publ="20060105">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20060000730</doc-number>
+<kind>A1</kind>
+<date>20060105</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>10876836</doc-number>
+<date>20040611</date>
+</document-id>
+</application-reference>
+<us-application-series-code>10</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>B</section>
+<class>65</class>
+<subclass>D</subclass>
+<main-group>83</main-group>
+<subgroup>10</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20060105</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>206362400</main-classification>
+<further-classification>206361000</further-classification>
+</classification-national>
+<invention-title id="d0e113">Paint brush cover description</invention-title>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Llano</last-name>
+<first-name>Shaun</first-name>
+<middle-name>Gregory</middle-name>
+<address>
+<city>Columbus</city>
+<state>GA</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>SHAUN GREGORY LLANO</name>
+<address>
+<address-1>1811 13th AVE.</address-1>
+<city>COLUMBUS</city>
+<state>GA</state>
+<postcode>31901</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The &#x201c;Paint Brush Cover&#x201d; is adapted around the &#x201c;Paint Brush&#x201d; made of Durable waterproof glossy plastic with Velcro fasteners. It covers the entire &#x201c;Paint Brush Bristles&#x201d; to protect and hold the shape. It will extend through the life and use of the brush. It is shaped like a normal &#x201c;Paint Brush.&#x201d;It is shaped like a normal &#x201c;Paint Brush.&#x201d; It is more durable, than the Normal cardboard, &#x201c;Paint Brush Cover. Paint will wash off after use. The &#x201c;Paint Brush Cover&#x201d; will be designed to fit any size paintbrush. </p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="figure-D00000" num="00000">
+<img id="EMI-D00000" he="175.45mm" wi="135.00mm" file="US20060000730A1-20060105-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="figure-D00001" num="00001">
+<img id="EMI-D00001" he="232.33mm" wi="178.22mm" file="US20060000730A1-20060105-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="figure-D00002" num="00002">
+<img id="EMI-D00002" he="234.27mm" wi="174.58mm" file="US20060000730A1-20060105-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?detailed-description description="Detailed Description" end="lead"?>
+<p id="p-0002" num="0001"> 1) Made out of glossy plastic poster board </p>
+<p id="p-0003" num="0002"> 2) More durable than a card board paint brush cover </p>
+<p id="p-0004" num="0003"> 3) Shaped like a normal paint brush </p>
+<p id="p-0005" num="0004"> 4) Paint will wash off </p>
+<p id="p-0006" num="0005"> 5) It is water proof </p>
+<p id="p-0007" num="0006"> 6) It closes with a velcro fastener </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. The &#x201c;Paint Brush Cover&#x201d; is designed for a paintbrush. This is a flat piece Made of material adapted, to fold, around a paintbrush. The &#x201c;Paint Brush Cover&#x201d; is made from a glossy plastic material. 
+<claim-text>I have designed the only durable, plastic, waterproof &#x201c;paint brush cover&#x201d; available. </claim-text>
+<claim-text>A Paintbrush comes with its own flimsy, wax paper cover. This cover Wears out before the full use of the Paintbrush. </claim-text>
+<claim-text>My Unique Paint Brush Cover will extend the life, of any Paintbrush. It comes in all sizes. This is a necessary product because without it, Your Paintbrush bristles are not properly protected. </claim-text>
+<claim-text>This Paint Brush Cover holds the shape of the Paintbrush.</claim-text>
+</claim-text>
+ </claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v41-2005-08-25.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.1 2005-08-25" file="US20060003665A1-20060105.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20051221" date-publ="20060105">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20060003665</doc-number>
+<kind>A1</kind>
+<date>20060105</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>10782005</doc-number>
+<date>20040220</date>
+</document-id>
+</application-reference>
+<us-application-series-code>10</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>63</class>
+<subclass>H</subclass>
+<main-group>33</main-group>
+<subgroup>40</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20060105</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classification-national>
+<country>US</country>
+<main-classification>446180000</main-classification>
+</classification-national>
+<invention-title id="d0e102">G-Ball</invention-title>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Thiele</last-name>
+<first-name>Herman</first-name>
+<middle-name>John</middle-name>
+<suffix>II</suffix>
+<address>
+<city>Burbank</city>
+<state>OH</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>Herman J. Thiele II</name>
+<address>
+<address-1>9918 Overton Road</address-1>
+<city>Burbank</city>
+<state>OH</state>
+<postcode>44214</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The G-ball is a scientifically designed ball of weights and mesures. Made of plastic and filled with helium, this ball will defy gravity. </p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="figure-D00000" num="00000">
+<img id="EMI-D00000" he="125.92mm" wi="120.33mm" file="US20060003665A1-20060105-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="figure-D00001" num="00001">
+<img id="EMI-D00001" he="168.32mm" wi="161.04mm" file="US20060003665A1-20060105-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="p-0002" num="0001"> The G-BALL is to be blow molded in the shape of a sphere, injected with helium and sealed to the following calculations. </p>
+<p id="p-0003" num="0002"> The G-BALL will be made of LP5100 polyethylene a non-porous polymer with a density of 0.950. </p>
+<p id="p-0004" num="0003"> The G-BALL outside radius will be 4.531 inches. The inside radius will be 4.500 inches. </p>
+<p id="p-0005" num="0004"> The G-BALL surface area will equal 1.791773980882 square feet. </p>
+<p id="p-0006" num="0005"> The G-BALL weight will be 0.14375 lbs. or approximately 2.1875 ounces. </p>
+<p id="p-0007" num="0006"> The volume of the G-BALL will equal 0.22009282407 cubic feet. </p>
+<p id="p-0008" num="0007"> The volume gas capacity rule dictates that 10 times the amount of gas can be compressed into the volume of the G-BALL. </p>
+<p id="p-0009" num="0008"> The G-BALL counterbalancing calculation equals 2.165625 cubic feet of helium gas injected into the G-BALL. </p>
+<p id="p-0010" num="0009"> The formula used to arrive at this calculation is 
+<br/>
+<?in-line-formulae description="In-line Formulae" end="lead"?><i>V=mRT</i>/(<i>P</i>(<i>M</i>_air&#x2212;<i>M</i>_helium.<?in-line-formulae description="In-line Formulae" end="tail"?>
+</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading level="2" id="h-0001">SUMMARY </heading>
+<p id="p-0011" num="0010"> The G-BALL is to be blow molded, injected with helium and sealed to the calculations above. I the inventor may alter any calculations depending on any weight,volume, surface area, shape, material or gas to arrive at the same ends. I claim the right to alter the molding process at any time. A valve may be used to regulate helium or whatever gas I choose. </p>
+<p id="p-0012" num="0011"> All rights and calculations are reserved by Herman Thiele for any plastics or vessels capable of meeting calculation criteria. </p>
+<p id="p-0013" num="0012"> Too any advanced uses are the sole property of Herman Thiele. </p>
+<p id="p-0014" num="0013"> I.e. luminous induction, be it white or colored of the G-BALL, electrical induction be it static or other of the G-BALL, any medical or aerospace applications, etc. of the G-BALL or advancements from, will be solely by permission of and with compensation to Herman Thiele </p>
+<heading level="2" id="h-0002">Patent Search Information </heading>
+<p id="p-0015" num="0014"> In my search for any patents similar to the G-Ball I have found nothing in the patent databases. </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. The G-Ball in its' basic state will float in mid-air, perfectly counterbalanced against the earths' gravity.</claim-text>
+ </claim>
+</claims>
+</us-patent-application>

@@ -66,6 +66,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1976-01-06",
             id: "USRE28671",
+            part: "patent",
             warnings: [],
           },
         },
@@ -77,6 +78,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1976-01-06",
             id: "USRE28672",
+            part: "patent",
             warnings: [],
           },
         },
@@ -88,6 +90,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1976-01-06",
             id: "USRE28673",
+            part: "patent",
             warnings: [],
           },
         },
@@ -107,6 +110,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1985-01-15",
             id: "USD277158",
+            part: "patent",
             warnings: [],
           },
         },
@@ -118,6 +122,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1985-01-15",
             id: "USRE31799",
+            part: "patent",
             warnings: [],
           },
         },
@@ -129,6 +134,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "1985-01-15",
             id: "US4493285",
+            part: "patent",
             warnings: [],
           },
         },
@@ -148,6 +154,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "2001-01-02",
             id: "USD435713",
+            part: "patent",
             warnings: [],
           },
         },
@@ -159,6 +166,7 @@ describe("aps fixtures", () => {
             kind: null,
             date: "2001-01-02",
             id: "USD435714",
+            part: "patent",
             warnings: [],
           },
         },
@@ -177,6 +185,7 @@ describe("aps identify", () => {
       kind: null,
       date: "1976-01-06",
       id: null,
+      part: "patent",
       warnings: ["WKU missing"],
     });
   });
@@ -188,6 +197,7 @@ describe("aps identify", () => {
       kind: null,
       date: null,
       id: "USRE28671",
+      part: "patent",
       warnings: ["ISD missing"],
     });
   });
@@ -214,6 +224,7 @@ describe("aps identify", () => {
       kind: null,
       date: "1976-01-06",
       id: null,
+      part: "patent",
       warnings: ['WKU invalid: "garbage!!"'],
     });
   });

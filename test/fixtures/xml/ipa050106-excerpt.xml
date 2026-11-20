@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v40-2004-12-02.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.0 2004-12-02" file="US20050002872A1-20050106.XML" status="PARALLEL-RUN" id="us-patent-application" country="US" date-produced="20041222" date-publ="20050106">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20050002872</doc-number>
+<kind>A1</kind>
+<date>20050106</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>10609718</doc-number>
+<date>20030701</date>
+</document-id>
+</application-reference>
+<us-application-series-code>10</us-application-series-code>
+<us-publication-filing-type>
+<us-original-publication-voluntary/>
+</us-publication-filing-type>
+<classification-ipc>
+<edition>07</edition>
+<main-classification>A61K035/78</main-classification>
+<further-classification>A61K007/00</further-classification>
+<further-classification>A61K007/32</further-classification>
+</classification-ipc>
+<classification-national>
+<country>US</country>
+<main-classification>424047000</main-classification>
+<further-classification>424065000</further-classification>
+<further-classification>424773000</further-classification>
+</classification-national>
+<invention-title id="d0e100">No sweat</invention-title>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Katz</last-name>
+<first-name>Samuel Elliott</first-name>
+<address>
+<city>Atlanta</city>
+<state>GA</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>Sam Katz</name>
+<address>
+<address-1>Suite 106</address-1>
+<address-2>333 Sandy Springs Circle</address-2>
+<city>Atlanta</city>
+<state>GA</state>
+<postcode>30328</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="A-0001" num="none">Aerosol antiperspirant deodorant spray comprising of: A.) corn starch, arrowroot powder, baking soda and/or at least a propellant and B.) a carrying agent Formula Combination: Currently, the combination of Corn Starch, Arrowroot, and Baking Soda are milled down to a micron level around 5, where the powders are then blended together and placed in a can with a combination of a propellant and a carrying agent such as alcohol. Combine the above ingredients together in a 100 Gram can with a 3.5 oz weight and having a 6.02 weight in liquid volume. </p>
+</abstract>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="P-0001" num="0001"> The product is comprised of the following specifications: 
+<ul id="ul9-d0e19000001" list-style="none">
+    <li id="ul9-d0e19000002-li00002">
+    <ul id="ul9-d0e19000002" list-style="none">
+        <li id="ul9-d0e19000002-p00002" num="00002"> 1.) 100 Gram Can </li>
+        <li id="ul9-d0e19000002-p00003" num="00003"> 2.) 3.5 Oz weight </li>
+        <li id="ul9-d0e19000002-p00004" num="00004"> 3.) 6.02 Weight in Liquid Volume </li>
+        <li id="ul9-d0e19000002-p00005" num="00005"> 4.) 69.25% Propellant </li>
+        <li id="ul9-d0e19000002-p00006" num="00006"> 5.) 14.25% of SDA-40 190 </li>
+        <li id="ul9-d0e19000002-p00007" num="00007"> 6.) 5% Corn Starch </li>
+        <li id="ul9-d0e19000002-p00008" num="00008"> 7.) 5% Arrowroot Powder </li>
+        <li id="ul9-d0e19000002-p00009" num="00009"> 8.) 5% Baking Soda </li>
+        <li id="ul9-d0e19000002-p00010" num="00010"> 9.).5% of Propylene Glycol</li>
+    </ul>
+    </li>
+</ul>
+</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading level="2" id="d0e247">BREIF SUMMARY OF THE INVENTION: </heading>
+<p id="P-0011" num="0011"> &#x201c;No Sweat&#x201d; is an antiperspirant type powder, similar to Baby Powder, however concentrated in a spray. Baby Powder and Talcum powder end up all over the floor and on clothes. No Sweat was designed with eliminating those two common problems associated with the above mentioned products. No Sweat allows one to spray the product on areas associated with the use of Baby Powder and talcum powder. After the product is shaken well, and sprayed from a safe distance of at least a 12 inches, the alcohol will evaporate in 5 seconds from the skin leaving the powder in the exact area the spray was directed; leaving no mess. </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. I claim that this is an Aerosol antiperspirant deodorant spray comprising of: 
+<claim-text>C.) corn starch, arrowroot powder, baking soda and/or at least a propellant and </claim-text>
+<claim-text>D.) a carrying agent </claim-text>
+<claim-text>Formula Combination: </claim-text>
+<claim-text>Currently, the combination of Corn Starch, Arrowroot, and Baking Soda are milled down to a micron level around 5, where the powders are then blended together and placed in a can with a combination of a propellant and a carrying agent such as alcohol. Combine the above ingredients together in a 100 Gram can with a 3.5 oz weight and having a 6.02 weight in liquid volume.</claim-text>
+</claim-text>
+ </claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE sequence-cwu SYSTEM "us-sequence-listing.dtd" [ ]>
+<sequence-cwu id="SEQLST-1">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20050003505</doc-number>
+<kind>A1</kind>
+<date>20050106</date>
+</document-id>
+</publication-reference>
+<number>1</number>
+<sequence-list-new-rules>
+<s100>
+<s160>1 </s160>
+</s100>
+<s200>
+<s210>1 </s210>
+<s211>24 </s211>
+<s212>DNA </s212>
+<s213>Simian virus </s213>
+</s200>
+<s400> 1 
+gatccaaaaa agaagagaaa ggta                                            24
+</s400>
+</sequence-list-new-rules>
+</sequence-cwu>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v40-2004-12-02.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.0 2004-12-02" file="US20050003714A1-20050106.XML" status="PARALLEL-RUN" id="us-patent-application" country="US" date-produced="20041222" date-publ="20050106">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20050003714</doc-number>
+<kind>A1</kind>
+<date>20050106</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>10427822</doc-number>
+<date>20030501</date>
+</document-id>
+</application-reference>
+<us-application-series-code>10</us-application-series-code>
+<us-publication-filing-type>
+<us-original-publication-voluntary/>
+</us-publication-filing-type>
+<classification-ipc>
+<edition>07</edition>
+<main-classification>H01R009/22</main-classification>
+</classification-ipc>
+<classification-national>
+<country>US</country>
+<main-classification>439894000</main-classification>
+</classification-national>
+<invention-title id="d0e64">Printed self illuminating color pixel circuit</invention-title>
+<parties>
+<applicants>
+<applicant sequence="00" app-type="applicant-inventor" designation="us-only">
+<addressbook>
+<last-name>Padilla</last-name>
+<first-name>Patrick</first-name>
+<middle-name>Thomas</middle-name>
+<address>
+<city>Tamaract</city>
+<state>FL</state>
+<country>US</country>
+</address>
+</addressbook>
+<nationality>
+<country>US</country>
+</nationality>
+<residence>
+<country>US</country>
+</residence>
+</applicant>
+</applicants>
+<correspondence-address>
+<addressbook>
+<name>Patrick Thomas Padilla</name>
+<address>
+<address-1>7805 N.W. 73 AVE</address-1>
+<city>Tamarac</city>
+<state>FL</state>
+<postcode>33321</postcode>
+<country>US</country>
+</address>
+</addressbook>
+</correspondence-address>
+</parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="A-0001" num="none">Printed self illuminating color pixel circuit is printed micro wiring forming a circuit that in essence lights up and turns off to form different forms of display especially &#x201c;High Definition Television&#x201d; screens. Making printed screens affordable to the world population. </p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="figure-D00000" num="00000">
+<img id="EMI-D00000" he="74.68mm" wi="150.69mm" file="US20050003714A1-20050106-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="figure-D00001" num="00001">
+<img id="EMI-D00001" he="204.30mm" wi="210.31mm" file="US20050003714A1-20050106-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading level="2" id="d0e146">BACKGROUND OF INVENTION </heading>
+<p id="P-0001" num="0001"> Printed micro wiring is the basis for a printed self illuminating color pixel circuit making a printed circuit that lights on and off in three different colors. </p>
+<heading level="2" id="d0e157">SUMMARY OF INVENTION </heading>
+<p id="P-0002" num="0002"> Printed self illuminating color pixel circuit is a printed micro wiring into a circuit that Lights up and turns off in a millisecond. When printed in the order of pixels of a &#x201c;High Definition Television&#x201d; screen it replaces the screen with only true flat screen and making &#x201c;High Definition Television&#x201d; and other forms of &#x201c;Display Monitors LCD's&#x201d; available to the masses at a fraction of the cost.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<heading level="2" id="d0e171">BRIEF DESCRIPTION OF DRAWINGS </heading>
+<p id="P-0003" num="0003"> e.g. <figref idref="DRAWINGS">FIG. 1</figref> overview looking down on a single printed self illuminating color pixel circuit. </p>
+<p id="P-0004" num="0004"> e.g. <figref idref="DRAWINGS">FIG. 2</figref> sectional view showing layers of micro printed wiring showing printed self illuminating color pixel circuit.</p>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading level="2" id="d0e196">DETAILED DESCRIPTION </heading>
+<p id="P-0005" num="0005"> Printed self illuminating color pixel circuit is printed micro wiring on a silicone surface with three separate positive and three separate negative ports, opposite of each other and a connecting bridge of a high carbon fiber filament then each connection is covered over by a clear colored gel printed in one each color red, blue and yellow and covered completely by a clear silicone coat. The micro wiring connecting each pixel can be from the underside of the silicone surface or on the top by a printed matrix or a combination of both. </p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. Printed self illuminating color pixel circuit is printed micro wiring made into a circuit. This printed circuit is in essence a printed &#x201c;High Definition Television&#x201d; screen. The firing mechanisms replacing ions cannons have already been established as well as the high carbon filament ink. Printing pixels in this form either on a hard or flexible surface such as plastic or paper will make most forms of displays especially &#x201c;High Definition Television so inexpensive making televisions available for the total population anywhere in the world.</claim-text>
+ </claim>
+</claims>
+</us-patent-application>

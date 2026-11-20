@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v46-2022-02-17.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.6 2022-02-17" file="US20220215976A1-20220707.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20220622" date-publ="20220707">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20220215976</doc-number>
+<kind>A1</kind>
+<date>20220707</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>17565764</doc-number>
+<date>20211230</date>
+</document-id>
+</application-reference>
+<us-application-series-code>17</us-application-series-code>
+<priority-claims>
+<priority-claim sequence="01" kind="national">
+<country>JP</country>
+<doc-number>2021-017802</doc-number>
+<date>20210104</date>
+</priority-claim>
+</priority-claims>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>G</section>
+<class>21</class>
+<subclass>C</subclass>
+<main-group>19</main-group>
+<subgroup>18</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>G</section>
+<class>21</class>
+<subclass>C</subclass>
+<main-group>19</main-group>
+<subgroup>18</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+</classifications-cpc>
+<invention-title id="d2e61">NUCLEAR POWER STATION USING SPENT NUCLEAR FUEL RODS AS NEUTRON SOURCE AND USING THORIUM (Th) AS NUCLEAR FUEL</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>TAKAHASHI</last-name>
+<first-name>Kozo</first-name>
+<address>
+<city>Tokyo</city>
+<country>JP</country>
+</address>
+</addressbook>
+<residence>
+<country>JP</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>TAKAHASHI</last-name>
+<first-name>Kozo</first-name>
+<address>
+<city>Tokyo</city>
+<country>JP</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">In the present invention, a nuclear power plant using U235 as nuclear fuel is converted into a nuclear power plant that uses spent nuclear fuel rods as the Nt source and that uses Th as nuclear fuel. The nuclear power plant using U235 as nuclear fuel is converted into a nuclear power plant using Th as nuclear fuel.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="95.59mm" wi="43.60mm" orientation="landscape" file="US20220215976A1-20220707-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading id="h-0001" level="1">BACKGROUND OF THE INVENTION</heading>
+<heading id="h-0002" level="1">1. Field of the Invention</heading>
+<p id="p-0002" num="0001">The present invention relates to using an existing nuclear power station (nuclear power plant) that is being shut down or to be shut down and that uses uranium (U235) as nuclear fuel, to provide a nuclear power plant newly using Th as nuclear fuel.</p>
+<p id="p-0003" num="0002">Conventionally, major nuclear power plants mainly use chain reactions of U235.</p>
+<heading id="h-0003" level="1">2. Description of the Related Art</heading>
+<p id="p-0004" num="0000">
+<ul id="ul0001" list-style="none">
+    <li id="ul0001-0001" num="0003">[NPL]</li>
+    <li id="ul0001-0002" num="0004">Kazuo Furukawa, The Revolution of Safety in Nuclear Power Plants, 2011, BUNGEISHUNJU LTD.</li>
+</ul>
+</p>
+<heading id="h-0004" level="1">SUMMARY OF THE INVENTION</heading>
+<p id="p-0005" num="0005">Existing nuclear power plants have the following drawbacks.
+<ul id="ul0002" list-style="none">
+    <li id="ul0002-0001" num="0006">(i) The construction costs of existing nuclear power plants have been high.</li>
+    <li id="ul0002-0002" num="0007">(ii) Large amounts of U235 serving as the main fuel are loaded; U355, which is a radioactive substance that naturally decays, brings about a very dangerous situation in the event of an accident.</li>
+</ul>
+</p>
+<p id="p-0006" num="0008">The present invention is provided in order to overcome these drawbacks.</p>
+<p id="p-0007" num="0009">A method for replacing fuel rods of a nuclear power station according to the present invention includes, in a nuclear power plant being shut down or a nuclear power plant to be shut down, unloading about a half of or a portion of the existing nuclear fuel rods using U235 as nuclear fuel, and newly loading nuclear fuel rods containing Th as nuclear fuel.</p>
+<p id="p-0008" num="0010">Since 50 or more years ago, it has been said that the major energy source of humans over the next several thousand years will be Th; however, this is not realized at all. The reason for this is as follows.
+<ul id="ul0003" list-style="none">
+    <li id="ul0003-0001" num="0011">(i) Th does not spontaneously cause chain reactions and hence the Th atomic nucleus needs to be caused to absorb a neutron (Nt) twice, to be converted into U235. Thus, mixing Th with U235 has been proposed.</li>
+    <li id="ul0003-0002" num="0012">(ii) In the case of the former method of mixing with U235, significant differences are not made in costs and safety from existing nuclear power plants.</li>
+    <li id="ul0003-0003" num="0013">(iii) In the case of the latter method of incorporating a Nt generation device into a nuclear reactor, the system becomes complicated and causes problems in terms of costs, safety, reliability, and operability.</li>
+    <li id="ul0003-0004" num="0014">(iv) In the case of unloading a large portion of existing fuel rods using U235 as the main fuel, and using markedly stable Th as the fuel, the system becomes markedly safe.</li>
+</ul>
+</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="lead"?>
+<description-of-drawings>
+<heading id="h-0005" level="1">BRIEF DESCRIPTION OF THE DRAWING</heading>
+<p id="p-0009" num="0015">[FIGURE]</p>
+<p id="p-0010" num="0016">A sectional view of the present invention is the same as in the boiling or pressurized nuclear power plant.</p>
+</description-of-drawings>
+<?brief-description-of-drawings description="Brief Description of Drawings" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0006" level="1">DESCRIPTION OF PREFERRED EMBODIMENT</heading>
+<p id="p-0011" num="0017">Hereinafter, embodiments according to the invention will be described.
+<ul id="ul0004" list-style="none">
+    <li id="ul0004-0001" num="0018">(i) In a case of a nuclear power plant to be shut down, the nuclear power plant is firstly shut down. Subsequently, about a half of or a portion of the nuclear fuel rods are unloaded.</li>
+    <li id="ul0004-0002" num="0019">(ii) To the positions from which the fuel rods have been unloaded, fuel rods containing Th as nuclear fuel are loaded.</li>
+    <li id="ul0004-0003" num="0020">(iii) In a case of a nuclear power plant being shut down, refueling is performed so as to correspond to about a half of or a portion of the spent nuclear fuel having been unloaded.</li>
+    <li id="ul0004-0004" num="0021">(iv) To the vacant loading positions for fuel rods, fuel rods containing Th as nuclear fuel are loaded.</li>
+    <li id="ul0004-0005" num="0022">(v) To the vacant loading positions for fuel rods, fuel rods containing Th as nuclear fuel are loaded.</li>
+    <li id="ul0004-0006" num="0023">(vi) In both of the case of (i) and (ii) and the case of (iii) and (iv), operation is started as in the ordinary nuclear power plants using U235 as nuclear fuel.</li>
+</ul>
+</p>
+<p id="p-0012" num="0024">This application claims priority based on Japanese Patent Application No. 2021-017802 filed Jan. 4, 2021, the contents of which are incorporated herein by reference in their entirety.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<us-claim-statement>What is claimed is:</us-claim-statement>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. A method for replacing fuel rods in a nuclear power station, the method comprising shutting down a nuclear power station being operated, replacing about a half of or a portion of fuel rods used in the nuclear power station by fuel rods containing Th as nuclear fuel, and operating the nuclear power station.</claim-text>
+</claim>
+<claim id="CLM-00002" num="00002">
+<claim-text><b>2</b>. A method for replacing fuel rods in a nuclear power station, the method comprising, in a nuclear power station being shut down, refueling about a half of or a portion of fuel rods being used, loading, to remaining loading positions, fuel rods containing Th as nuclear fuel, and starting operation of the nuclear power station.</claim-text>
+</claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v46-2022-02-17.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.6 2022-02-17" file="US20220216485A1-20220707.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20220622" date-publ="20220707">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20220216485</doc-number>
+<kind>A1</kind>
+<date>20220707</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>17142201</doc-number>
+<date>20210105</date>
+</document-id>
+</application-reference>
+<us-application-series-code>17</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>H</section>
+<class>01</class>
+<subclass>M</subclass>
+<main-group>6</main-group>
+<subgroup>36</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>F</section>
+<class>28</class>
+<subclass>D</subclass>
+<main-group>20</main-group>
+<subgroup>00</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>H</section>
+<class>01</class>
+<subclass>M</subclass>
+<main-group>6</main-group>
+<subgroup>36</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+<further-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>B</section>
+<class>60</class>
+<subclass>H</subclass>
+<main-group>2001</main-group>
+<subgroup>2275</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>A</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>F</section>
+<class>28</class>
+<subclass>D</subclass>
+<main-group>20</main-group>
+<subgroup>003</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20220707</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</further-cpc>
+</classifications-cpc>
+<invention-title id="d2e43">Power generation and energy storage in thermal batteries</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>Kurple</last-name>
+<first-name>Alexander Charles</first-name>
+<address>
+<city>Casco</city>
+<state>MI</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>Kurple</last-name>
+<first-name>Alexander Charles</first-name>
+<address>
+<city>Casco</city>
+<state>MI</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The thermal batteries improves the operation of electrical equipment by storing energy in thermal materials and changing it to power instead of storing it in chemical energy and having to change the chemical energy to power the machine. The battery can use internal storage on one or both sides of the generator to power the the machine or can use the thermal energy in the environment to power the generator. The battery takes the energy from the high temperature storage on one side and moves it through the generator and sends the excess heat to the low temperature side. The high temperature sides can change to the low temperature side by moving the battery or changes to the operating environment of the machine. The battery extends its operation because it does not have energy limited by the size of the plates and can continue its operation and is charged by sending in new material at the necessary temperature or by increasing the temperature of the material in the battery to power the machine.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="75.69mm" wi="53.34mm" file="US20220216485A1-20220707-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="77.72mm" wi="55.37mm" file="US20220216485A1-20220707-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<heading id="h-0001" level="1">BACKGROUND OF THE INVENTION</heading>
+<p id="p-0002" num="0001">The invention seeks to improve the operation of electrical equipment by providing a power source utilizing excess heat from operation of an heat engine or the environment or energy sent in to avoid the use of expensive batteries and charging and increase the operation of the equipment.</p>
+<heading id="h-0002" level="1">SUMMARY OF THE INVENTION</heading>
+<p id="p-0003" num="0002">The process of generation power from a chemical energy source produces power to do the necessary work and excess heat that must be moved way from the generator to allow the process to continue. This invention takes the excess heat directly from the heat source or indirectly through heat in the environment to produce electrical power necessary for the operation on machines. The invention produces thermal batteries to generate power and store the energy to continue the operation.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<heading id="h-0003" level="1">DESCRIPTION</heading>
+<p id="p-0004" num="0003">The invention consists of an electrical connector shown in label <b>1</b> in drawing <b>1</b> and outer case in <b>2</b>, the electricity generator <b>3</b>, conductor storage <b>1</b> in <b>4</b>, and conductor storage <b>2</b> in <b>5</b>. The machine takes energy from one side to the other through the case and converts it to electricity in the electrical generator using thermoelectric plates, piezoelectric material, heat engine with generator attached, or turbogenerator powered by the difference in temperatures.</p>
+<p id="p-0005" num="0004">An example is taking the place of the battery in a telephone. The heat from the person moves through the temperature gradient between them and the outside environment do produce electricity in the thermoelectric plates or generator and power the telephone. The second claim would add storage like an ice pack to one side to increase the production. In the third claim circulating water or external higher voltage power would connected to change the battery to a plug to allow for continuous operation. The mode could be used to power portable equipment in continuous operation without having to change batteries.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. A machine that takes heat energy from the higher temperature side moves it through a electrical generator to power the operation of a second machine or equipment and sends the excess heat to the colder side of the machine.</claim-text>
+</claim>
+<claim id="CLM-00002" num="00002">
+<claim-text><b>2</b>. The machine in <claim-ref idref="CLM-00001">claim 1</claim-ref> and adds in an energy storage on one or both sides to control the transfer of energy from on side to the other. The energy storage can be done with high heat capacity solids, liquids, or gases, chemical reaction, pressure change, or phase change.</claim-text>
+</claim>
+<claim id="CLM-00003" num="00003">
+<claim-text><b>3</b>. The machine in <claim-ref idref="CLM-00001">claim 1</claim-ref> with energy storage added an direct connections to a second energy source to increase the power output of the electrical generator when necessary by increasing the moving of energy carrying material, by electrical current, light, or other energy movement.</claim-text>
+</claim>
+</claims>
+</us-patent-application>

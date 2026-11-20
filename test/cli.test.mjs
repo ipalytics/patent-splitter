@@ -119,6 +119,7 @@ describe("cli: split", () => {
       type: "grant",
       kind: null,
       date: "1976-01-06",
+      part: "patent",
     });
     const lines = (await readFile(join(out, "manifest.jsonl"), "utf8")).trimEnd().split("\n");
     assert.deepEqual(
@@ -176,6 +177,7 @@ describe("cli: split", () => {
       "kind",
       "date",
       "id",
+      "part",
       "path",
     ]);
 
@@ -234,7 +236,7 @@ describe("cli: split", () => {
     assert.deepEqual(await cli(zip, "--out", out, "--format", "nope"), {
       code: 1,
       stdout: "",
-      stderr: "patent-splitter: --format: unknown format nope (known: aps)\n",
+      stderr: "patent-splitter: --format: unknown format nope (known: aps, pg, ipg, pa, ipa)\n",
     });
   });
 
@@ -243,5 +245,66 @@ describe("cli: split", () => {
     assert.equal(code, 1);
     assert.equal(stdout, "");
     assert.match(stderr, /^patent-splitter: unexpected error: ENOENT/);
+  });
+});
+
+describe("cli: sequence listings", () => {
+  /** @type {string} */
+  let dir;
+  /** @type {string} */
+  let zip;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "cli-seq-test-"));
+    // Two design patents, then a sequence listing.
+    const xml = await readFile(join(import.meta.dirname, "fixtures/xml/ipg050104-excerpt.xml"));
+    zip = join(dir, "ipg.zip");
+    await writeFile(zip, await zipBytes({ entries: [{ name: "ipg050104.xml", data: xml }] }));
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  /**
+   * @param {string} out
+   * @returns {Promise<{ id: string, part: string, path: string | null }[]>}
+   */
+  const manifest = async (out) =>
+    (await readFile(join(out, "manifest.jsonl"), "utf8"))
+      .trimEnd()
+      .split("\n")
+      .map((line) => JSON.parse(line))
+      .map(({ id, part, path }) => ({ id, part, path }));
+
+  test("writes them by default, with part sequence", async () => {
+    const out = join(dir, "all");
+    const { code, stdout } = await cli(zip, "--out", out);
+    assert.equal(code, 0);
+    assert.equal(stdout, `3 documents from 1 members to ${out}\n`);
+    assert.deepEqual(await manifest(out), [
+      { id: "USD500561S1", part: "patent", path: "ipg050104/USD500561S1.xml.gz" },
+      { id: "USD500566S1", part: "patent", path: "ipg050104/USD500566S1.xml.gz" },
+      {
+        id: "US6838439B2-SEQLST-1",
+        part: "sequence",
+        path: "ipg050104/US6838439B2-SEQLST-1.xml.gz",
+      },
+    ]);
+  });
+
+  test("--skip-sequences lists them with a null path and writes no file", async () => {
+    const out = join(dir, "skip");
+    const { code, stdout } = await cli(zip, "--out", out, "--skip-sequences");
+    assert.equal(code, 0);
+    assert.equal(stdout, `3 documents from 1 members to ${out}, 1 sequence listings skipped\n`);
+    assert.deepEqual(await manifest(out), [
+      { id: "USD500561S1", part: "patent", path: "ipg050104/USD500561S1.xml.gz" },
+      { id: "USD500566S1", part: "patent", path: "ipg050104/USD500566S1.xml.gz" },
+      { id: "US6838439B2-SEQLST-1", part: "sequence", path: null },
+    ]);
+    await assert.rejects(readFile(join(out, "ipg050104/US6838439B2-SEQLST-1.xml.gz")), {
+      code: "ENOENT",
+    });
   });
 });

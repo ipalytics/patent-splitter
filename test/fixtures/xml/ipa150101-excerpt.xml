@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v44-2014-04-03.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.4 2014-04-03" file="US20150002282A1-20150101.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20141216" date-publ="20150101">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20150002282</doc-number>
+<kind>A1</kind>
+<date>20150101</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>13929504</doc-number>
+<date>20130627</date>
+</document-id>
+</application-reference>
+<us-application-series-code>13</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>B</section>
+<class>60</class>
+<subclass>R</subclass>
+<main-group>25</main-group>
+<subgroup>104</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>B</section>
+<class>60</class>
+<subclass>R</subclass>
+<main-group>25</main-group>
+<subgroup>104</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+</classifications-cpc>
+<classification-national>
+<country>US</country>
+<main-classification>34042622</main-classification>
+</classification-national>
+<invention-title id="d0e43">Sparks Theft Deterrent</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>Schnidrig</last-name>
+<first-name>Eric Francis</first-name>
+<address>
+<city>Clackamas</city>
+<state>OR</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>Schnidrig</last-name>
+<first-name>Eric Francis</first-name>
+<address>
+<city>Clackamas</city>
+<state>OR</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">The purpose of this invention is to prevent theft of items inside a vehicle or other devices that a thief would steal. A flashing light emitting diode (LED) is to be mounted in a prominent area inside the vehicle with double sided tape or by a hook and loop means, commonly known as Velcro&#x2122; or Scotchmate&#x2122;. No drilling is needed. The LED flashes between the colors of red and blue or just red. It is NOT powered by an alarm system, it is a stand alone device.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00000" num="00000">
+<img id="EMI-D00000" he="26.50mm" wi="67.48mm" file="US20150002282A1-20150101-D00000.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="93.47mm" wi="162.64mm" file="US20150002282A1-20150101-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00002" num="00002">
+<img id="EMI-D00002" he="62.31mm" wi="132.08mm" file="US20150002282A1-20150101-D00002.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+<figure id="Fig-EMI-D00003" num="00003">
+<img id="EMI-D00003" he="78.74mm" wi="135.97mm" file="US20150002282A1-20150101-D00003.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="p-0002" num="0001">The power source for <figref idref="DRAWINGS">FIGS. 1</figref>, <b>2</b>, <b>3</b>, <b>4</b>, <b>5</b>, <b>6</b>, is Universal Serial Bus. USB Adapters from a cigarette lighter socket or power port to USB are readily available at very low prices. (Most new vehicles have a USB port as factory equipment.)</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<p id="p-0003" num="0002">The power source for <figref idref="DRAWINGS">FIG. 7</figref> is a 3 volt, CR2032 &#x201c;Coin&#x201d; battery.</p>
+<p id="p-0004" num="0003">The consumer simply plugs it in and pushes the switch to activate it. It <figref idref="DRAWINGS">FIG. 7</figref> there is no switch. It is simply plug and play.</p>
+<p id="p-0005" num="0004">In essence . . . It is a Fake Car Alarm. A thief would think twice about going near a vehicle with this device turned on because it is extremely bright and thieves are not.</p>
+<p id="p-0006" num="0005">The <figref idref="DRAWINGS">FIG. 7</figref> device can be put on anything, i.e. a laptop in a coffee shop, a gym bag, etc.</p>
+<p id="p-0007" num="0006">The uses are enormous. The benefits are obvious, yet the financial benefit to law enforcement is tremendous!</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. The power source for <figref idref="DRAWINGS">FIGS. 1</figref>, <b>2</b>, <b>3</b>, <b>4</b>, <b>5</b>, <b>6</b>, is Universal Serial Bus. USB Adapters from a cigarette lighter socket or power port to USB are readily available at very low prices. (Most new vehicles have a USB port as factory equipment.)
+<claim-text>The power source for <figref idref="DRAWINGS">FIG. 7</figref> is a 3 volt, CR2032 &#x201c;Coin&#x201d; battery.</claim-text>
+<claim-text>The consumer simply plugs it in and pushes the switch to activate it. It <figref idref="DRAWINGS">FIG. 7</figref> there is no switch. It is simply plug and play.</claim-text>
+<claim-text>In essence . . . It is a Fake Car Alarm. A thief would think twice about going near a vehicle with this device turned on because it is extremely bright and thieves are not.</claim-text>
+<claim-text>The <figref idref="DRAWINGS">FIG. 7</figref> device can be put on anything, i.e. a laptop in a coffee shop, a gym bag, etc.</claim-text>
+</claim-text>
+</claim>
+</claims>
+</us-patent-application>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE us-patent-application SYSTEM "us-patent-application-v44-2014-04-03.dtd" [ ]>
+<us-patent-application lang="EN" dtd-version="v4.4 2014-04-03" file="US20150005787A1-20150101.XML" status="PRODUCTION" id="us-patent-application" country="US" date-produced="20141216" date-publ="20150101">
+<us-bibliographic-data-application lang="EN" country="US">
+<publication-reference>
+<document-id>
+<country>US</country>
+<doc-number>20150005787</doc-number>
+<kind>A1</kind>
+<date>20150101</date>
+</document-id>
+</publication-reference>
+<application-reference appl-type="utility">
+<document-id>
+<country>US</country>
+<doc-number>13895293</doc-number>
+<date>20130701</date>
+</document-id>
+</application-reference>
+<us-application-series-code>13</us-application-series-code>
+<classifications-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>61</class>
+<subclass>B</subclass>
+<main-group>17</main-group>
+<subgroup>50</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+<classification-ipcr>
+<ipc-version-indicator><date>20060101</date></ipc-version-indicator>
+<classification-level>A</classification-level>
+<section>A</section>
+<class>61</class>
+<subclass>M</subclass>
+<main-group>1</main-group>
+<subgroup>08</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+</classification-ipcr>
+</classifications-ipcr>
+<classifications-cpc>
+<main-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>A</section>
+<class>61</class>
+<subclass>B</subclass>
+<main-group>17</main-group>
+<subgroup>50</subgroup>
+<symbol-position>F</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</main-cpc>
+<further-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>A</section>
+<class>61</class>
+<subclass>M</subclass>
+<main-group>1</main-group>
+<subgroup>08</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>I</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+<classification-cpc>
+<cpc-version-indicator><date>20130101</date></cpc-version-indicator>
+<section>A</section>
+<class>61</class>
+<subclass>B</subclass>
+<main-group>2017</main-group>
+<subgroup>00747</subgroup>
+<symbol-position>L</symbol-position>
+<classification-value>A</classification-value>
+<action-date><date>20150101</date></action-date>
+<generating-office><country>US</country></generating-office>
+<classification-status>B</classification-status>
+<classification-data-source>H</classification-data-source>
+<scheme-origination-code>C</scheme-origination-code>
+</classification-cpc>
+</further-cpc>
+</classifications-cpc>
+<classification-national>
+<country>US</country>
+<main-classification>606131</main-classification>
+</classification-national>
+<invention-title id="d0e43">SLICK EXTRACTOR</invention-title>
+<us-parties>
+<us-applicants>
+<us-applicant sequence="00" app-type="applicant" designation="us-only">
+<addressbook>
+<last-name>MOHAMMED-HARLAND</last-name>
+<first-name>WINNIFRED AHMED</first-name>
+<address>
+<city>Lilburn</city>
+<state>GA</state>
+<country>US</country>
+</address>
+</addressbook>
+<residence>
+<country>US</country>
+</residence>
+</us-applicant>
+</us-applicants>
+<inventors>
+<inventor sequence="00" designation="us-only">
+<addressbook>
+<last-name>MOHAMMED-HARLAND</last-name>
+<first-name>WINNIFRED AHMED</first-name>
+<address>
+<city>Lilburn</city>
+<state>GA</state>
+<country>US</country>
+</address>
+</addressbook>
+</inventor>
+</inventors>
+</us-parties>
+</us-bibliographic-data-application>
+<abstract id="abstract">
+<p id="p-0001" num="0000">Slick Extractor is a hand held rechargeable extractor with a suction power designed to extract oil and other impurities like dirt and dust from the pores of the face and skin. This innovation, use the power of a mini motto to practically suck out dirt and oil from the pores of the skin without chemical and, without leaving it dry. Slick Extractor runs on a power rechargeable mini motto, powerful enough for suction, yet gentle enough to be used on the surface of the facial skin. Its mini size makes it easy to use on all part of the skin.</p>
+</abstract>
+<drawings id="DRAWINGS">
+<figure id="Fig-EMI-D00001" num="00001">
+<img id="EMI-D00001" he="209.97mm" wi="197.36mm" file="US20150005787A1-20150101-D00001.TIF" alt="embedded image" img-content="drawing" img-format="tif"/>
+</figure>
+</drawings>
+<description id="description">
+<?summary-of-invention description="Summary of Invention" end="lead"?>
+<p id="p-0002" num="0001">Slick Extractor by Slick Novations is a hand-held rechargeable extractor designed to extract oil and other impurities from facial pores or any part of the body.</p>
+<?summary-of-invention description="Summary of Invention" end="tail"?>
+<?detailed-description description="Detailed Description" end="lead"?>
+<p id="p-0003" num="0002">With the power of a hand-held vacuum designed to practically vacuum or suck oil and other impurities from the surface of the skin by a flick of a button.</p>
+<?detailed-description description="Detailed Description" end="tail"?>
+</description>
+<claims id="claims">
+<claim id="CLM-00001" num="00001">
+<claim-text><b>1</b>. The innovative claim of Slick Extractor is its suction cup and its hand held mini running motto that is powerful enough for suction but, gentle enough to be used on the surface of the facial skin. Slick Extractor is power rechargeable hand held mini motto extractor, designed to extract oil, dirt and dust from the pores of the skin. Slick Extractor is the only known process which uses a hand held mini suction motto to extract oil and impurities from the pores of the surface of the facial skin without the application of chemicals. The use of this mini device will help minimize facial pores by keeping them free from the accumulation of oil, dust and other impurities. This will help keep the pores free from bacteria, thereby; preventing the formation of pimples, blackheads and other skin irritation caused by excessive facial oil.</claim-text>
+</claim>
+</claims>
+</us-patent-application>
