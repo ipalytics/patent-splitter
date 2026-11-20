@@ -1,0 +1,20 @@
+.DS_Store
+.vscode
+
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Test
+coverage
+
+# Temporary stuff
+tmp-*
+
+# Config
+.env
+.env.*
+!.env.example
+
+# AI
+.claude/settings.local.json
