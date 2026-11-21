@@ -63,11 +63,11 @@ const memberStem = (member) => {
 };
 
 /**
- * @param {{ out: string }} opts
+ * @param {{ out: string, force: boolean }} opts `force` allows a directory with things in it
  * @returns {Promise<void>}
- * @throws {UsageError} when `out` is a file or a directory with anything in it
+ * @throws {UsageError} when `out` is a file, or a directory with anything in it without `force`
  */
-const checkOut = async ({ out }) => {
+const checkOut = async ({ out, force }) => {
   /** @type {import("node:fs").Stats} */
   let info;
   try {
@@ -84,7 +84,7 @@ const checkOut = async ({ out }) => {
     throw new UsageError(`--out: ${out} is not a directory`);
   }
 
-  if ((await readdir(out)).length > 0) {
+  if (!force && (await readdir(out)).length > 0) {
     throw new UsageError(`--out: ${out} is not empty; pass --force to write into it`);
   }
 };
@@ -94,9 +94,7 @@ const checkOut = async ({ out }) => {
  * @returns {Promise<string>} the summary line
  */
 const run = async ({ zip, out, format, skipSequences = false, force = false }) => {
-  if (!force) {
-    await checkOut({ out });
-  }
+  await checkOut({ out, force });
 
   const source = await fileSource(zip);
   // Members split will read, in order; one with bytes but no documents is all header.
@@ -114,7 +112,6 @@ const run = async ({ zip, out, format, skipSequences = false, force = false }) =
   let warned = 0;
   let skipped = 0;
   let next = 0;
-  let current = "";
 
   /**
    * Write header lines for members with no documents, up to `stop` (or all that remain).
@@ -146,9 +143,9 @@ const run = async ({ zip, out, format, skipSequences = false, force = false }) =
       const stem = memberStem(doc.member);
       members.add(doc.member);
 
-      if (doc.member !== current) {
+      // Index 0 starts a member, even one whose name repeats an earlier member's.
+      if (doc.index === 0) {
         await headerOnly({ stop: doc.member });
-        current = doc.member;
       }
 
       if (doc.index === 0 && doc.offset > 0) {

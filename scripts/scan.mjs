@@ -15,11 +15,15 @@ import { listEntries } from "../lib/zip.mjs";
 const USAGE = `Usage: node scripts/scan.mjs [--root DIR] [--report FILE] [--shard K/N]
 
 Split every zip under --root without writing documents, and append one JSON
-line per finding and per zip to --report. Reruns skip zips already reported.
+line per finding and per zip to --report. Reruns skip zips already reported,
+including ones that failed; to rescan everything, start a new report. A system
+error (a missing file, a disk I/O error) stops the run, and a rerun redoes it.
 
 Options:
   --root DIR      Corpus root (default ../patent-data/uspto)
-  --report FILE   Report file (default tmp-scan/report.jsonl)
+  --report FILE   Report file (default tmp-scan/report.jsonl, or
+                  tmp-scan/report-K-of-N.jsonl with --shard). Shards run at
+                  the same time each need their own report.
   --shard K/N     Scan every Nth zip, starting at the Kth (1 <= K <= N)
   -h, --help      Show this help`;
 
@@ -39,10 +43,12 @@ Options:
  */
 
 /**
- * Scan one zip with the library, writing nothing. Never throws: a failure lands in the zip line.
+ * Scan one zip with the library, writing nothing. A failure in the zip's content lands in the zip
+ * line; a system error is thrown, so no zip line records a zip that was never read.
  *
  * @param {{ path: string, zip: string }} opts `path` is what to open, `zip` the name to record
  * @returns {Promise<{ lines: ReportLine[] }>} the report lines, the `zip` line last
+ * @throws {Error} a system error (one with a `syscall`, such as ENOENT or EIO)
  */
 export const scanZip = async ({ path, zip }) => {
   const started = performance.now();
@@ -92,6 +98,10 @@ export const scanZip = async ({ path, zip }) => {
       bytes += doc.bytes.length;
     }
   } catch (err) {
+    if (err instanceof Error && "syscall" in err) {
+      throw err;
+    }
+
     if (err instanceof IdentityError) {
       const { member, index, offset, warnings, message } = err;
       lines.push({ kind: "identity-error", zip, member, index, offset, warnings, message });
@@ -242,7 +252,7 @@ const main = async (argv) => {
     args: argv,
     options: {
       root: { type: "string", default: "../patent-data/uspto" },
-      report: { type: "string", default: "tmp-scan/report.jsonl" },
+      report: { type: "string" },
       shard: { type: "string", default: "1/1" },
       help: { type: "boolean", short: "h" },
     },
@@ -256,7 +266,11 @@ const main = async (argv) => {
 
   const { k, n } = parseShard(values.shard);
   const root = resolve(values.root);
-  const report = resolve(values.report);
+  // A shard gets its own default report: doneZips cuts the report back, which would tear another
+  // shard's write.
+  const report = resolve(
+    values.report ?? (n === 1 ? "tmp-scan/report.jsonl" : `tmp-scan/report-${k}-of-${n}.jsonl`),
+  );
 
   const found = (await readdir(root, { recursive: true }))
     .filter((name) => name.toLowerCase().endsWith(".zip"))

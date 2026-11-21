@@ -380,6 +380,30 @@ describe("cli: header-only members", () => {
       { member: "pftaps_d.txt", headerLength: 42, index: undefined },
     ]);
   });
+
+  test("a repeated member name gets no false header-only line", async () => {
+    const zip = join(dir, "repeat.zip");
+    const doc = fixture.subarray(0, 24110);
+    await writeFile(
+      zip,
+      await zipBytes({
+        entries: [
+          { name: "pftaps_a.txt", data: doc },
+          { name: "pftaps_a.txt", data: doc },
+        ],
+      }),
+    );
+    const out = join(dir, "repeat-out");
+    const { code, stdout } = await cli(zip, "--out", out);
+    assert.equal(code, 0);
+    assert.equal(stdout, `2 documents from 1 members to ${out}\n`);
+    assert.deepEqual(await manifest(out), [
+      { member: "pftaps_a.txt", headerLength: 42, index: undefined },
+      { member: "pftaps_a.txt", headerLength: undefined, index: 0 },
+      { member: "pftaps_a.txt", headerLength: 42, index: undefined },
+      { member: "pftaps_a.txt", headerLength: undefined, index: 0 },
+    ]);
+  });
 });
 
 describe("cli: --out must be empty", () => {
@@ -438,6 +462,16 @@ describe("cli: --out must be empty", () => {
     const out = join(dir, "file");
     await writeFile(out, "x");
     assert.deepEqual(await cli(zip, "--out", out), {
+      code: 1,
+      stdout: "",
+      stderr: `patent-splitter: --out: ${out} is not a directory\n`,
+    });
+  });
+
+  test("a file fails with --force too", async () => {
+    const out = join(dir, "forced-file");
+    await writeFile(out, "x");
+    assert.deepEqual(await cli(zip, "--out", out, "--force"), {
       code: 1,
       stdout: "",
       stderr: `patent-splitter: --out: ${out} is not a directory\n`,
