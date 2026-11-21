@@ -2,10 +2,8 @@
 
 /* oxlint-disable no-console -- the script writes progress to stdout and errors to stderr */
 
-import { createReadStream } from "node:fs";
-import { access, appendFile, mkdir, readdir } from "node:fs/promises";
+import { appendFile, mkdir, readdir, readFile, truncate } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
-import { createInterface } from "node:readline";
 import { parseArgs } from "node:util";
 
 import { UsageError } from "../lib/errors.mjs";
@@ -33,7 +31,8 @@ Options:
  * @typedef {{ kind: "identity-error", zip: string, member: string, index: number, offset: number,
  *   warnings: string[], message: string }} IdentityErrorLine
  * @typedef {{ kind: "zip", zip: string, formats: string[], members: number, documents: number,
- *   sequences: number, warned: number, duplicateIds: number, emptyMembers: number,
+ *   sequences: number, warned: number, duplicateIds: number,
+ *   emptyMembers: { member: string, size: number }[],
  *   gaps: { member: string, expected: number, got: number }[], bytes: number, seconds: number,
  *   error: string | null, unscanned: boolean }} ZipLine
  * @typedef {WarningLine | DuplicateLine | IdentityErrorLine | ZipLine} ReportLine
@@ -104,7 +103,8 @@ export const scanZip = async ({ path, zip }) => {
     }
   }
 
-  let emptyMembers = 0;
+  /** @type {{ member: string, size: number }[]} members with no documents: all header */
+  const emptyMembers = [];
   /** @type {{ member: string, expected: number, got: number }[]} */
   const gaps = [];
 
@@ -123,7 +123,7 @@ export const scanZip = async ({ path, zip }) => {
 
       const seen = members.get(entry.name);
       if (!seen) {
-        emptyMembers++;
+        emptyMembers.push({ member: entry.name, size: entry.size });
         continue;
       }
 
@@ -171,28 +171,63 @@ const parseShard = (value) => {
 };
 
 /**
+ * Read the zips already done, and cut the report back to its last `zip` line. A zip's lines are
+ * appended in one write, so anything after that line is an interrupted zip (possibly a torn
+ * line) that a rerun redoes.
+ *
  * @param {string} report
  * @returns {Promise<Set<string>>} zips with a `zip` line; empty when the report doesn't exist
+ * @throws {Error} for a malformed line before the last `zip` line
  */
 const doneZips = async (report) => {
   const done = new Set();
-
+  /** @type {Buffer} */
+  let bytes;
   try {
-    await access(report);
-  } catch {
-    return done;
+    bytes = await readFile(report);
+  } catch (err) {
+    if (err instanceof Error && "code" in err && err.code === "ENOENT") {
+      return done;
+    }
+
+    throw err;
   }
 
-  const lines = createInterface({ input: createReadStream(report), crlfDelay: Infinity });
-  for await (const line of lines) {
-    if (line.trim() === "") {
+  let keep = 0;
+  /** @type {number | null} 1-based number of the first malformed line */
+  let malformed = null;
+  for (let start = 0, number = 1; start < bytes.length; number++) {
+    const newline = bytes.indexOf(0x0a, start);
+    const end = newline === -1 ? bytes.length : newline + 1;
+    const text = bytes.subarray(start, end).toString("utf8").trim();
+    start = end;
+    if (text === "") {
       continue;
     }
 
-    const parsed = JSON.parse(line);
-    if (parsed?.kind === "zip" && typeof parsed.zip === "string") {
-      done.add(parsed.zip);
+    /** @type {unknown} */
+    let parsed;
+    try {
+      parsed = JSON.parse(text);
+    } catch {
+      malformed ??= number;
+      continue;
     }
+
+    const line = /** @type {{ kind?: unknown, zip?: unknown } | null} */ (parsed);
+    if (newline !== -1 && line?.kind === "zip" && typeof line.zip === "string") {
+      if (malformed !== null) {
+        throw new Error(`${report}: line ${malformed} is not JSON`);
+      }
+
+      done.add(line.zip);
+      keep = end;
+    }
+  }
+
+  if (keep < bytes.length) {
+    await truncate(report, keep);
+    console.log(`dropped ${bytes.length - keep} bytes of an interrupted zip from ${report}`);
   }
 
   return done;
@@ -254,6 +289,7 @@ const main = async (argv) => {
     const extra =
       (last.warned > 0 ? ` warned=${last.warned}` : "") +
       (last.duplicateIds > 0 ? ` dup=${last.duplicateIds}` : "") +
+      (last.emptyMembers.length > 0 ? ` empty=${last.emptyMembers.length}` : "") +
       (last.error !== null ? ` ERROR ${last.error}` : "");
     console.log(`[${i + 1}/${todo.length}] ${zip} ${last.documents} docs ${last.seconds}s${extra}`);
   }

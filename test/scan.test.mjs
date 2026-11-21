@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, before, describe, test } from "node:test";
@@ -61,15 +61,29 @@ describe("scanZip", () => {
           sequences: 0,
           warned: 0,
           duplicateIds: 0,
-          emptyMembers: 0,
+          emptyMembers: [],
           gaps: [],
-          bytes: data.length - HEADER.length,
+          bytes: 74,
           seconds: 0,
           error: null,
           unscanned: false,
         },
       ],
     );
+  });
+
+  test("a member with no documents is listed with its size", async () => {
+    const { lines } = await scan("empty.zip", [
+      { name: MEMBER, data: HEADER + doc("RE0286710") },
+      { name: "pftaps19760113_wk02.txt", data: HEADER },
+    ]);
+    const last = lines.at(-1);
+
+    assert.equal(last?.kind, "zip");
+    assert.deepEqual(last?.kind === "zip" && last.emptyMembers, [
+      { member: "pftaps19760113_wk02.txt", size: 42 },
+    ]);
+    assert.deepEqual(last?.kind === "zip" && last.gaps, []);
   });
 
   test("a document with a warning gets a warning line", async () => {
@@ -176,7 +190,11 @@ describe("scan CLI", () => {
 
       return { stdout, stderr, code: 0 };
     } catch (err) {
-      const { stdout = "", stderr = "", code = 1 } = /** @type {any} */ (err);
+      const {
+        stdout = "",
+        stderr = "",
+        code = 1,
+      } = /** @type {{ stdout?: string, stderr?: string, code?: number }} */ (err);
 
       return { stdout, stderr, code };
     }
@@ -203,6 +221,34 @@ describe("scan CLI", () => {
 
     assert.equal(second.stdout, "scanned 0 zips, 0 documents, 0 zips with errors\n");
     assert.deepEqual(await reported(), ["a.zip", "b.zip"]);
+  });
+
+  test("a rerun drops an interrupted zip's lines and redoes it", async () => {
+    const torn = join(dir, "torn", "report.jsonl");
+    await mkdir(join(dir, "torn"));
+    const zipA = JSON.stringify({ kind: "zip", zip: "a.zip" });
+    const warning = JSON.stringify({ kind: "warning", zip: "b.zip" });
+    await writeFile(torn, `${zipA}\n${warning}\n{"kind":"zip","zip":"b.z`);
+
+    const { stdout, code } = await scan(["--root", dir, "--report", torn]);
+    const lines = (await readFile(torn, "utf8")).split("\n");
+
+    assert.equal(code, 0);
+    assert.match(stdout, /^dropped 57 bytes of an interrupted zip from .*\n\[1\/1\] b\.zip /);
+    assert.equal(lines[0], zipA);
+    assert.equal(JSON.parse(lines[1] ?? "").zip, "b.zip");
+    assert.equal(JSON.parse(lines[1] ?? "").kind, "zip");
+    assert.deepEqual(lines.slice(2), [""]);
+  });
+
+  test("a malformed line before the last zip line is an error", async () => {
+    const bad = join(dir, "bad.jsonl");
+    await writeFile(bad, `nope\n${JSON.stringify({ kind: "zip", zip: "a.zip" })}\n`);
+
+    const { stderr, code } = await scan(["--root", dir, "--report", bad]);
+
+    assert.equal(code, 1);
+    assert.equal(stderr, `scan: unexpected error: ${bad}: line 1 is not JSON\n`);
   });
 
   test("--shard 2/2 picks the second zip", async () => {
