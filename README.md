@@ -91,4 +91,20 @@ npm run check
 npm run test:real  # opt-in: splits one real week per format from ../patent-data
 ```
 
+### Full-corpus scan
+
+`scripts/scan.mjs` splits every zip under `--root` (default `../patent-data/uspto`) and writes no
+documents. Its JSONL report has a line per warning, repeated id within a zip, and identity error,
+and a closing line per zip. That line checks that each member's header plus its documents add up
+to the member's unzipped size, so nothing is dropped. Reruns skip zips already reported, and
+`--shard K/N` splits the work across processes:
+
+```sh
+for k in 1 2 3; do node scripts/scan.mjs --shard $k/3 --ids tmp-scan/ids & done; wait
+```
+
+`--ids DIR` also writes each document's identity and sha256 to `DIR/<zip path>.jsonl.gz`, for
+finding the same id across zips. The whole corpus (about 4,000 zips, 1.8 TB unzipped) takes about
+half an hour on an M2 in three shards.
+
 [AGENTS.md](AGENTS.md) has the code rules and the full command list.

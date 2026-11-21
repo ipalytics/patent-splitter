@@ -5,11 +5,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, before, describe, test } from "node:test";
 import { promisify } from "node:util";
+import { gunzip } from "node:zlib";
 
 import { scanZip } from "../scripts/scan.mjs";
 import { zipBytes } from "./zips.mjs";
 
 const run = promisify(execFile);
+const gunzipAsync = promisify(gunzip);
 const SCRIPT = join(import.meta.dirname, "../scripts/scan.mjs");
 
 const HEADER = "HHHHHT        APS1        ISSUE - 760106\r\n";
@@ -20,6 +22,30 @@ const MEMBER = "pftaps19760106_wk01.txt";
  * @returns {string} a minimal APS document
  */
 const doc = (wku) => `PATN\r\nWKU  ${wku}\r\nISD  19760106\r\n`;
+
+/**
+ * @param {{ zip: string, index: number, offset: number, number: string, sourceNumber: string,
+ *   sha256: string }} opts
+ * @returns {import("../scripts/scan.mjs").IdLine} the id line for a `doc()` in `MEMBER`
+ */
+const idLine = ({ zip, index, offset, number, sourceNumber, sha256 }) => ({
+  zip,
+  member: MEMBER,
+  index,
+  offset,
+  length: 37,
+  type: "grant",
+  id: `US${number}`,
+  number,
+  sourceNumber,
+  kind: null,
+  date: "1976-01-06",
+  part: "patent",
+  sha256,
+});
+
+const SHA_RE28671 = "6559f397ac43db1b146f6b960f045d60fdfd76b63381cad912022d666e3a6add";
+const SHA_RE28672 = "fa3439c8fae49ef6d3e0c63edb69060caabd302446f01761a355957eea072c38";
 
 describe("scanZip", () => {
   /** @type {string} */
@@ -34,15 +60,46 @@ describe("scanZip", () => {
   });
 
   /**
-   * @param {{ name: string, entries: { name: string, data: string }[] }} opts
-   * @returns {Promise<{ lines: import("../scripts/scan.mjs").ReportLine[] }>}
+   * @param {{ name: string, entries: { name: string, data: string }[], ids?: boolean }} opts
+   * @returns {ReturnType<typeof scanZip>}
    */
-  const scan = async ({ name, entries }) => {
+  const scan = async ({ name, entries, ids }) => {
     const path = join(dir, name);
     await writeFile(path, await zipBytes({ entries }));
 
-    return scanZip({ path, zip: name });
+    return scanZip({ path, zip: name, ids });
   };
+
+  test("ids: one line per document with its sha256", async () => {
+    const data = HEADER + doc("RE0286710") + doc("RE0286729");
+    const { ids } = await scan({ name: "ids.zip", entries: [{ name: MEMBER, data }], ids: true });
+
+    assert.deepEqual(ids, [
+      idLine({
+        zip: "ids.zip",
+        index: 0,
+        offset: 42,
+        number: "RE28671",
+        sourceNumber: "RE0286710",
+        sha256: SHA_RE28671,
+      }),
+      idLine({
+        zip: "ids.zip",
+        index: 1,
+        offset: 79,
+        number: "RE28672",
+        sourceNumber: "RE0286729",
+        sha256: SHA_RE28672,
+      }),
+    ]);
+  });
+
+  test("ids: empty unless asked for", async () => {
+    const data = HEADER + doc("RE0286710");
+    const { ids } = await scan({ name: "no-ids.zip", entries: [{ name: MEMBER, data }] });
+
+    assert.deepEqual(ids, []);
+  });
 
   test("a clean zip has counts, formats, and no gaps", async () => {
     const data = HEADER + doc("RE0286710") + doc("RE0286729");
@@ -290,6 +347,51 @@ describe("scan CLI", () => {
       "report-2-of-2.jsonl",
       "report.jsonl",
     ]);
+  });
+
+  test("--ids writes one gzipped file per zip, under the zip's path", async () => {
+    const idsReport = join(dir, "ids", "report.jsonl");
+    const idsDir = join(dir, "ids", "ids");
+    const { code } = await scan(["--root", dir, "--report", idsReport, "--ids", idsDir]);
+
+    assert.equal(code, 0);
+    assert.deepEqual((await readdir(idsDir)).toSorted(), ["a.jsonl.gz", "b.jsonl.gz"]);
+    const text = (await gunzipAsync(await readFile(join(idsDir, "a.jsonl.gz")))).toString("utf8");
+    assert.deepEqual(
+      text
+        .trimEnd()
+        .split("\n")
+        .map((line) => JSON.parse(line)),
+      [
+        idLine({
+          zip: "a.zip",
+          index: 0,
+          offset: 42,
+          number: "RE28671",
+          sourceNumber: "RE0286710",
+          sha256: SHA_RE28671,
+        }),
+      ],
+    );
+  });
+
+  test("--ids with a report that covers zips with no id file is an error", async () => {
+    const plain = join(dir, "plain.jsonl");
+    await scan(["--root", dir, "--report", plain]);
+    const { stderr, code } = await scan([
+      "--root",
+      dir,
+      "--report",
+      plain,
+      "--ids",
+      join(dir, "x"),
+    ]);
+
+    assert.equal(code, 1);
+    assert.equal(
+      stderr,
+      `scan: --ids: ${plain} already covers 2 zips with no id file; start a new report\n`,
+    );
   });
 
   test("--shard 3/2 is a usage error", async () => {

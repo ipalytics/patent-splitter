@@ -2,9 +2,20 @@
 
 /* oxlint-disable no-console -- the script writes progress to stdout and errors to stderr */
 
-import { appendFile, mkdir, readdir, readFile, truncate } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import {
+  access,
+  appendFile,
+  mkdir,
+  readdir,
+  readFile,
+  rename,
+  truncate,
+  writeFile,
+} from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
-import { parseArgs } from "node:util";
+import { parseArgs, promisify } from "node:util";
+import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
 import { formatFor } from "../lib/formats/index.mjs";
@@ -12,7 +23,9 @@ import { fileSource } from "../lib/source.mjs";
 import { IdentityError, split } from "../lib/split.mjs";
 import { listEntries } from "../lib/zip.mjs";
 
-const USAGE = `Usage: node scripts/scan.mjs [--root DIR] [--report FILE] [--shard K/N]
+const gzipAsync = promisify(gzip);
+
+const USAGE = `Usage: node scripts/scan.mjs [--root DIR] [--report FILE] [--shard K/N] [--ids DIR]
 
 Split every zip under --root without writing documents, and append one JSON
 line per finding and per zip to --report. Reruns skip zips already reported,
@@ -25,6 +38,10 @@ Options:
                   tmp-scan/report-K-of-N.jsonl with --shard). Shards run at
                   the same time each need their own report.
   --shard K/N     Scan every Nth zip, starting at the Kth (1 <= K <= N)
+  --ids DIR       Also write one line per document (id, identity, sha256) to
+                  DIR/<zip path>.jsonl.gz, one gzipped file per zip. Use a new
+                  report: one that already covers zips with no id file is an
+                  error.
   -h, --help      Show this help`;
 
 /**
@@ -43,17 +60,30 @@ Options:
  */
 
 /**
+ * One document's identity, for finding the same id across zips. `sha256` tells identical copies
+ * from different ones.
+ *
+ * @typedef {{ zip: string, member: string, index: number, offset: number, length: number,
+ *   type: "grant" | "application", id: string, number: string, sourceNumber: string | null,
+ *   kind: string | null, date: string | null, part: "patent" | "sequence", sha256: string }} IdLine
+ */
+
+/**
  * Scan one zip with the library, writing nothing. A failure in the zip's content lands in the zip
  * line; a system error is thrown, so no zip line records a zip that was never read.
  *
- * @param {{ path: string, zip: string }} opts `path` is what to open, `zip` the name to record
- * @returns {Promise<{ lines: ReportLine[] }>} the report lines, the `zip` line last
+ * @param {{ path: string, zip: string, ids?: boolean }} opts `path` is what to open, `zip` the
+ *   name to record. `ids` also hashes each document and returns its `IdLine`.
+ * @returns {Promise<{ lines: ReportLine[], ids: IdLine[] }>} the report lines, the `zip` line
+ *   last; `ids` is empty unless asked for, and stops where an error stopped the scan
  * @throws {Error} a system error (one with a `syscall`, such as ENOENT or EIO)
  */
-export const scanZip = async ({ path, zip }) => {
+export const scanZip = async ({ path, zip, ids: withIds = false }) => {
   const started = performance.now();
   /** @type {ReportLine[]} */
   const lines = [];
+  /** @type {IdLine[]} */
+  const idLines = [];
   const formats = new Set();
   const ids = new Set();
   /** @type {Map<string, { header: number, total: number }>} */
@@ -75,6 +105,27 @@ export const scanZip = async ({ path, zip }) => {
     for await (const doc of split({ source })) {
       const { member, index, offset, id, sourceNumber, warnings, part, format } = doc;
       formats.add(format);
+      if (withIds) {
+        const { type, number, kind, date, bytes: body } = doc;
+        const sha256 = createHash("sha256").update(body).digest("hex");
+        const length = body.length;
+        idLines.push({
+          zip,
+          member,
+          index,
+          offset,
+          length,
+          type,
+          id,
+          number,
+          sourceNumber,
+          kind,
+          date,
+          part,
+          sha256,
+        });
+      }
+
       if (part === "patent") {
         documents++;
       } else if (part === "sequence") {
@@ -161,7 +212,7 @@ export const scanZip = async ({ path, zip }) => {
     unscanned: error !== null,
   });
 
-  return { lines };
+  return { lines, ids: idLines };
 };
 
 /**
@@ -244,6 +295,37 @@ const doneZips = async (report) => {
 };
 
 /**
+ * @param {{ idsDir: string, zip: string }} opts
+ * @returns {string} where a zip's id file goes: its path under `idsDir`, ending `.jsonl.gz`
+ */
+const idsPath = ({ idsDir, zip }) => join(idsDir, zip.replace(/\.zip$/i, ".jsonl.gz"));
+
+/**
+ * Write a zip's id lines, gzipped, through a temporary file, so a reader never sees a partial one.
+ *
+ * @param {{ path: string, ids: IdLine[] }} opts
+ */
+const writeIds = async ({ path, ids }) => {
+  await mkdir(dirname(path), { recursive: true });
+  const temp = `${path}.tmp`;
+  await writeFile(temp, await gzipAsync(ids.map((line) => `${JSON.stringify(line)}\n`).join("")));
+  await rename(temp, path);
+};
+
+/**
+ * @param {string} path
+ * @returns {Promise<boolean>}
+ */
+const exists = async (path) => {
+  try {
+    await access(path);
+    return true;
+  } catch {
+    return false;
+  }
+};
+
+/**
  * @param {string[]} argv
  * @returns {Promise<void>}
  */
@@ -254,6 +336,7 @@ const main = async (argv) => {
       root: { type: "string", default: "../patent-data/uspto" },
       report: { type: "string" },
       shard: { type: "string", default: "1/1" },
+      ids: { type: "string" },
       help: { type: "boolean", short: "h" },
     },
     strict: true,
@@ -279,6 +362,22 @@ const main = async (argv) => {
 
   await mkdir(dirname(report), { recursive: true });
   const done = await doneZips(report);
+  const idsDir = values.ids === undefined ? undefined : resolve(values.ids);
+  if (idsDir !== undefined) {
+    let missing = 0;
+    for (const zip of done) {
+      if (!(await exists(idsPath({ idsDir, zip })))) {
+        missing++;
+      }
+    }
+
+    if (missing > 0) {
+      throw new UsageError(
+        `--ids: ${report} already covers ${missing} zips with no id file; start a new report`,
+      );
+    }
+  }
+
   const todo = found.filter((zip) => !done.has(zip));
 
   let scanned = 0;
@@ -286,7 +385,11 @@ const main = async (argv) => {
   let failed = 0;
 
   for (const [i, zip] of todo.entries()) {
-    const { lines } = await scanZip({ path: join(root, zip), zip });
+    const { lines, ids } = await scanZip({ path: join(root, zip), zip, ids: idsDir !== undefined });
+    // Ids first: the report's zip line marks the zip done, so a crash between the two redoes it.
+    if (idsDir !== undefined) {
+      await writeIds({ path: idsPath({ idsDir, zip }), ids });
+    }
     await appendFile(report, lines.map((line) => `${JSON.stringify(line)}\n`).join(""));
 
     const last = lines.at(-1);
