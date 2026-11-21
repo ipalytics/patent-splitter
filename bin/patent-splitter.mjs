@@ -4,25 +4,28 @@
 
 import { createHash } from "node:crypto";
 import { createWriteStream } from "node:fs";
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readdir, stat, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { parseArgs, promisify } from "node:util";
 import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
+import { formatFor } from "../lib/formats/index.mjs";
 import { sourceSha256 } from "../lib/source-hash.mjs";
 import { fileSource } from "../lib/source.mjs";
 import { split } from "../lib/split.mjs";
+import { listEntries } from "../lib/zip.mjs";
 
 const gzipAsync = promisify(gzip);
 
-const USAGE = `Usage: patent-splitter <zip> --out <dir> [--format NAME] [--skip-sequences]
+const USAGE = `Usage: patent-splitter <zip> --out <dir> [--format NAME] [--skip-sequences] [--force]
 
 Split a bulk patent zip into individual documents, byte for byte. Writes
 <dir>/<member>/<id>.<ext>.gz for each document and <dir>/manifest.jsonl.
 
 Options:
-  --out <dir>      Output directory (required)
+  --out <dir>      Output directory (required); must be empty or absent
+  --force          Write into a non-empty --out; files from an earlier run stay
   --format <name>  Document format, overriding detection from member names
                    (known: aps, pg, ipg, pa, ipa)
   --skip-sequences Don't write sequence listings (ipg, ipa); the manifest
@@ -60,11 +63,44 @@ const memberStem = (member) => {
 };
 
 /**
- * @param {{ zip: string, out: string, format?: string, skipSequences?: boolean }} opts
+ * @param {{ out: string, force: boolean }} opts `force` allows a directory with things in it
+ * @returns {Promise<void>}
+ * @throws {UsageError} when `out` is a file, or a directory with anything in it without `force`
+ */
+const checkOut = async ({ out, force }) => {
+  /** @type {import("node:fs").Stats} */
+  let info;
+  try {
+    info = await stat(out);
+  } catch (err) {
+    if (err instanceof Error && "code" in err && err.code === "ENOENT") {
+      return;
+    }
+
+    throw err;
+  }
+
+  if (!info.isDirectory()) {
+    throw new UsageError(`--out: ${out} is not a directory`);
+  }
+
+  if (!force && (await readdir(out)).length > 0) {
+    throw new UsageError(`--out: ${out} is not empty; pass --force to write into it`);
+  }
+};
+
+/**
+ * @param {{ zip: string, out: string, format?: string, skipSequences?: boolean, force?: boolean }} opts
  * @returns {Promise<string>} the summary line
  */
-const run = async ({ zip, out, format, skipSequences = false }) => {
+const run = async ({ zip, out, format, skipSequences = false, force = false }) => {
+  await checkOut({ out, force });
+
   const source = await fileSource(zip);
+  // Members split will read, in order; one with bytes but no documents is all header.
+  const splittable = (await listEntries({ source })).filter(
+    ({ name }) => formatFor({ member: name, format }) !== null,
+  );
   const sha = await sourceSha256({ path: zip });
   await mkdir(out, { recursive: true });
 
@@ -75,13 +111,43 @@ const run = async ({ zip, out, format, skipSequences = false }) => {
   let documents = 0;
   let warned = 0;
   let skipped = 0;
+  let next = 0;
+
+  /**
+   * Write header lines for members with no documents, up to `stop` (or all that remain).
+   *
+   * @param {{ stop?: string }} opts
+   * @returns {Promise<void>}
+   */
+  const headerOnly = async ({ stop }) => {
+    for (let entry = splittable[next]; entry; entry = splittable[next]) {
+      next++;
+      if (entry.name === stop) {
+        return;
+      }
+
+      if (entry.size > 0) {
+        const line = {
+          source: zip,
+          sourceSha256: sha,
+          member: entry.name,
+          headerLength: entry.size,
+        };
+        await writeLine({ stream: manifest, line: JSON.stringify(line) });
+      }
+    }
+  };
 
   try {
     for await (const doc of split({ source, format })) {
       const stem = memberStem(doc.member);
       members.add(doc.member);
 
-      // Known gap: a member with a header but zero documents gets no header line.
+      // Index 0 starts a member, even one whose name repeats an earlier member's.
+      if (doc.index === 0) {
+        await headerOnly({ stop: doc.member });
+      }
+
       if (doc.index === 0 && doc.offset > 0) {
         const line = {
           source: zip,
@@ -135,6 +201,8 @@ const run = async ({ zip, out, format, skipSequences = false }) => {
         warned++;
       }
     }
+
+    await headerOnly({});
   } finally {
     await closeStream({ stream: manifest });
   }
@@ -167,6 +235,7 @@ const main = async ({ argv }) => {
         out: { type: "string" },
         format: { type: "string" },
         "skip-sequences": { type: "boolean" },
+        force: { type: "boolean" },
       },
       allowPositionals: true,
       strict: true,
@@ -200,6 +269,7 @@ const main = async ({ argv }) => {
         out: values.out,
         format: values.format,
         skipSequences: values["skip-sequences"],
+        force: values.force,
       }),
     );
     return 0;

@@ -448,6 +448,52 @@ describe("ipa identify", () => {
     assert.deepEqual(identity.warnings, ['doc-number invalid: "2005000287"']);
   });
 
+  test("splits a kind code glued to the number; the suffix wins", () => {
+    assert.deepEqual(
+      ipa.identify(v4({ root: "us-patent-application", number: "20230088108A1", kind: "P1" })),
+      {
+        number: "20230088108",
+        sourceNumber: "20230088108A1",
+        kind: "A1",
+        date: "2005-01-04",
+        id: "US20230088108A1",
+        part: "patent",
+        warnings: ['doc-number fixed up: "20230088108A1" (kind A1; kind says P1)'],
+      },
+    );
+  });
+
+  test("a glued kind that agrees with the kind field still warns", () => {
+    const identity = ipa.identify(
+      v4({ root: "us-patent-application", number: "20230088108A1", kind: "A1" }),
+    );
+
+    assert.equal(identity.id, "US20230088108A1");
+    assert.deepEqual(identity.warnings, ['doc-number fixed up: "20230088108A1" (kind A1)']);
+  });
+
+  test("a glued kind folds a missing kind field into one warning", () => {
+    const identity = ipa.identify(
+      v4({ root: "us-patent-application", number: "20230088108A1", kind: "" }),
+    );
+
+    assert.equal(identity.id, "US20230088108A1");
+    assert.deepEqual(identity.warnings, [
+      'doc-number fixed up: "20230088108A1" (kind A1; kind missing)',
+    ]);
+  });
+
+  test("a glued kind folds an invalid kind field into one warning", () => {
+    const identity = ipa.identify(
+      v4({ root: "us-patent-application", number: "20230088108A1", kind: "a1" }),
+    );
+
+    assert.equal(identity.id, "US20230088108A1");
+    assert.deepEqual(identity.warnings, [
+      'doc-number fixed up: "20230088108A1" (kind A1; kind invalid: "a1")',
+    ]);
+  });
+
   test("reads a sequence listing", () => {
     const identity = ipa.identify(
       v4({ root: "sequence-cwu", attrs: ' id="SEQLST-1"', number: "20050003505", kind: "A1" }),
