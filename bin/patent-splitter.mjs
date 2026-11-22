@@ -21,7 +21,7 @@ const gzipAsync = promisify(gzip);
 const USAGE = `Usage: patent-splitter <zip> --out <dir> [--format NAME] [--skip-sequences] [--force]
 
 Split a bulk patent zip into individual documents, byte for byte. Writes
-<dir>/<member>/<id>.<ext>.gz for each document and <dir>/manifest.jsonl.
+<dir>/<zip name>/<id>.<ext>.gz for each document and <dir>/manifest.jsonl.
 
 Options:
   --out <dir>      Output directory (required); must be empty or absent
@@ -52,15 +52,14 @@ const closeStream = ({ stream }) =>
   });
 
 /**
- * @param {string} member a zip member name
- * @returns {string} its basename without the extension
+ * The output folder for a zip's documents. It's named for the zip, not its member: a revision
+ * (`ipg230509_r1.zip`) holds a member with the original's name (`ipg230509.xml`), and both must
+ * keep their copies.
+ *
+ * @param {string} zip a zip path
+ * @returns {string} its basename without a `.zip` extension
  */
-const memberStem = (member) => {
-  const name = basename(member);
-  const dot = name.lastIndexOf(".");
-
-  return dot > 0 ? name.slice(0, dot) : name;
-};
+const zipStem = (zip) => basename(zip).replace(/\.zip$/i, "");
 
 /**
  * @param {{ out: string, force: boolean }} opts `force` allows a directory with things in it
@@ -105,8 +104,9 @@ const run = async ({ zip, out, format, skipSequences = false, force = false }) =
   await mkdir(out, { recursive: true });
 
   const manifest = createWriteStream(join(out, "manifest.jsonl"));
-  /** @type {Map<string, Set<string>>} names used so far, per member directory */
-  const names = new Map();
+  const folder = zipStem(zip);
+  /** @type {Set<string>} names used so far in `folder` */
+  const used = new Set();
   const members = new Set();
   let documents = 0;
   let warned = 0;
@@ -140,7 +140,6 @@ const run = async ({ zip, out, format, skipSequences = false, force = false }) =
 
   try {
     for await (const doc of split({ source, format })) {
-      const stem = memberStem(doc.member);
       members.add(doc.member);
 
       // Index 0 starts a member, even one whose name repeats an earlier member's.
@@ -163,13 +162,11 @@ const run = async ({ zip, out, format, skipSequences = false, force = false }) =
       if (skipSequences && doc.part === "sequence") {
         skipped++;
       } else {
-        const used = names.get(stem) ?? new Set();
-        names.set(stem, used);
         const name = used.has(doc.id) ? `${doc.id}-${doc.index}` : doc.id;
         used.add(name);
 
-        path = `${stem}/${name}.${doc.ext}.gz`;
-        await mkdir(join(out, stem), { recursive: true });
+        path = `${folder}/${name}.${doc.ext}.gz`;
+        await mkdir(join(out, folder), { recursive: true });
         await writeFile(join(out, path), await gzipAsync(doc.bytes));
       }
 

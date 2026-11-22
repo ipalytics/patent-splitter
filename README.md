@@ -30,11 +30,31 @@ patent-splitter pftaps19760106_wk01.zip --out split/
 # 1379 documents from 1 members to split/
 ```
 
-This writes one gzipped document per file, `split/<member>/<id>.<ext>.gz`, plus
+This writes one gzipped document per file, `split/<zip name>/<id>.<ext>.gz`, plus
 `split/manifest.jsonl`. A repeated `id` within a run gets `-<index>` appended. A document with no
 readable number stops the run with an error. `--skip-sequences` writes no files for sequence
 listings; the manifest still lists them, with a `null` `path`. `--out` must be empty or absent;
 `--force` writes into a non-empty one (old files stay, the manifest is rewritten).
+
+### Revisions and repeated ids
+
+The output folder is named for the zip, not the member inside it. A revision zip restates its week
+in a member with the original's name, and both copies are kept:
+
+```
+ipg230509.zip     → split/ipg230509/US11641973B2.xml.gz      (sha256 f348935f…)
+ipg230509_r1.zip  → split/ipg230509_r1/US11641973B2.xml.gz   (sha256 00ce6516…)
+```
+
+The splitter keeps every copy and never picks one. Across the corpus (2026-11-21 scan), 415,881
+ids appear in more than one zip:
+
+- **Revisions** (`_r1`, `_r2`): 415,860 ids. 391,754 are byte-identical copies; 24,106 differ
+  (22,917 applications, 1,189 grants).
+- **APS:** 21 grants that a later week reprints with their original issue date, such as
+  `US4703433` in `pftaps19871027_wk43` and `pftaps19871110_wk45`. 18 of the 21 differ.
+
+Kind codes keep A2 and A9 republications distinct, and no zip repeats an id.
 
 ## Library
 

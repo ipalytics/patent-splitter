@@ -78,7 +78,7 @@ describe("cli: split", () => {
       join(import.meta.dirname, "fixtures/aps/pftaps19760106_wk01-excerpt.txt"),
     );
     // Stored (method 0), so the zip's bytes, and so its sha256, are the same on every Node.
-    zip = join(dir, "week.zip");
+    zip = join(dir, "pftaps19760106_wk01.zip");
     await writeFile(
       zip,
       await zipBytes({
@@ -86,7 +86,7 @@ describe("cli: split", () => {
       }),
     );
     // The first document, twice.
-    dupZip = join(dir, "dup.zip");
+    dupZip = join(dir, "pftaps_dup.zip");
     await writeFile(
       dupZip,
       await zipBytes({
@@ -258,7 +258,7 @@ describe("cli: sequence listings", () => {
     dir = await mkdtemp(join(tmpdir(), "cli-seq-test-"));
     // Two design patents, then a sequence listing.
     const xml = await readFile(join(import.meta.dirname, "fixtures/xml/ipg050104-excerpt.xml"));
-    zip = join(dir, "ipg.zip");
+    zip = join(dir, "ipg050104.zip");
     await writeFile(zip, await zipBytes({ entries: [{ name: "ipg050104.xml", data: xml }] }));
   });
 
@@ -447,7 +447,7 @@ describe("cli: --out must be empty", () => {
     const { code, stdout } = await cli(zip, "--out", out, "--force");
     assert.equal(code, 0);
     assert.equal(stdout, `1 documents from 1 members to ${out}\n`);
-    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "old.txt", "pftaps_a"]);
+    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "old.txt", "week"]);
   });
 
   test("an empty directory is fine", async () => {
@@ -455,7 +455,7 @@ describe("cli: --out must be empty", () => {
     await mkdir(out);
     const { code } = await cli(zip, "--out", out);
     assert.equal(code, 0);
-    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "pftaps_a"]);
+    assert.deepEqual((await readdir(out)).sort(), ["manifest.jsonl", "week"]);
   });
 
   test("a file fails", async () => {
@@ -476,5 +476,41 @@ describe("cli: --out must be empty", () => {
       stdout: "",
       stderr: `patent-splitter: --out: ${out} is not a directory\n`,
     });
+  });
+});
+
+describe("cli: output folders", () => {
+  /** @type {string} */
+  let dir;
+
+  before(async () => {
+    dir = await mkdtemp(join(tmpdir(), "cli-folder-test-"));
+  });
+
+  after(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  test("are named for the zip, so a revision keeps its own copies", async () => {
+    // A revision zip holds a member with the original's name.
+    const xml = await readFile(join(import.meta.dirname, "fixtures/xml/ipg050104-excerpt.xml"));
+    const entries = [{ name: "ipg050104.xml", data: xml }];
+    const original = join(dir, "ipg050104.zip");
+    const revision = join(dir, "ipg050104_r1.zip");
+    await writeFile(original, await zipBytes({ entries }));
+    await writeFile(revision, await zipBytes({ entries }));
+
+    const out = join(dir, "out");
+    assert.equal((await cli(original, "--out", out)).code, 0);
+    assert.equal((await cli(revision, "--out", out, "--force")).code, 0);
+
+    assert.deepEqual((await readdir(out)).toSorted(), [
+      "ipg050104",
+      "ipg050104_r1",
+      "manifest.jsonl",
+    ]);
+    const files = ["US6838439B2-SEQLST-1.xml.gz", "USD500561S1.xml.gz", "USD500566S1.xml.gz"];
+    assert.deepEqual((await readdir(join(out, "ipg050104"))).toSorted(), files);
+    assert.deepEqual((await readdir(join(out, "ipg050104_r1"))).toSorted(), files);
   });
 });
