@@ -5,7 +5,8 @@ import { describe, test } from "node:test";
 import { fileSource } from "../lib/source.mjs";
 import { split } from "../lib/split.mjs";
 
-// Opt-in: set PATENT_DATA to a patent-data directory (see `npm run test:real`).
+// Opt-in: set PATENT_DATA to a patent-fetch disk store, which keeps zips at
+// `uspto/<product>/<year>/<zip>` (see `npm run test:real`).
 const data = process.env.PATENT_DATA;
 
 describe("real 1976 week 01", { skip: data ? false : "PATENT_DATA is not set" }, () => {

@@ -25,7 +25,7 @@ import { listEntries } from "../lib/zip.mjs";
 
 const gzipAsync = promisify(gzip);
 
-const USAGE = `Usage: node scripts/scan.mjs [--root DIR] [--report FILE] [--shard K/N] [--ids DIR]
+const USAGE = `Usage: node scripts/scan.mjs --root DIR [--report FILE] [--shard K/N] [--ids DIR]
 
 Split every zip under --root without writing documents, and append one JSON
 line per finding and per zip to --report. Reruns skip zips already reported,
@@ -33,7 +33,8 @@ including ones that failed; to rescan everything, start a new report. A system
 error (a missing file, a disk I/O error) stops the run, and a rerun redoes it.
 
 Options:
-  --root DIR      Corpus root (default ../patent-data/uspto)
+  --root DIR      Corpus root (required): a directory of bulk zips, searched
+                  recursively
   --report FILE   Report file (default tmp-scan/report.jsonl, or
                   tmp-scan/report-K-of-N.jsonl with --shard). Shards run at
                   the same time each need their own report.
@@ -333,7 +334,7 @@ const main = async (argv) => {
   const { values } = parseArgs({
     args: argv,
     options: {
-      root: { type: "string", default: "../patent-data/uspto" },
+      root: { type: "string" },
       report: { type: "string" },
       shard: { type: "string", default: "1/1" },
       ids: { type: "string" },
@@ -345,6 +346,10 @@ const main = async (argv) => {
   if (values.help) {
     console.log(USAGE);
     return;
+  }
+
+  if (values.root === undefined) {
+    throw new UsageError("--root: required");
   }
 
   const { k, n } = parseShard(values.shard);

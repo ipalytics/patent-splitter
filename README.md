@@ -6,6 +6,21 @@ A USPTO weekly full-text zip holds one large file with thousands of patents in i
 `patent-splitter` streams it and emits each document exactly as it appears in the source, byte for
 byte, using memory bounded by the largest document.
 
+## Install
+
+Needs Node.js 22.18 or later.
+
+```sh
+npm install --global patent-splitter
+patent-splitter --help
+
+# Or run it without installing
+npx patent-splitter --help
+
+# Or as a library
+npm install patent-splitter
+```
+
 ## Formats
 
 The format comes from the member name inside the zip, or `--format`.
@@ -108,19 +123,21 @@ so the member can be rebuilt exactly. Lines follow member order.
 nvm use
 npm install
 npm run check
-npm run test:real  # opt-in: splits one real week per format from ../patent-data
+PATENT_DATA=<dir> npm run test:real  # opt-in: splits one real week per format
 ```
+
+`PATENT_DATA` is a [patent-fetch](https://github.com/ipalytics/patent-fetch) disk store, which keeps
+each zip at `uspto/<product>/<year>/<zip>`.
 
 ### Full-corpus scan
 
-`scripts/scan.mjs` splits every zip under `--root` (default `../patent-data/uspto`) and writes no
-documents. Its JSONL report has a line per warning, repeated id within a zip, and identity error,
+`scripts/scan.mjs` splits every zip under `--root` and writes no documents. Its JSONL report has a line per warning, repeated id within a zip, and identity error,
 and a closing line per zip. That line checks that each member's header plus its documents add up
 to the member's unzipped size, so nothing is dropped. Reruns skip zips already reported, and
 `--shard K/N` splits the work across processes:
 
 ```sh
-for k in 1 2 3; do node scripts/scan.mjs --shard $k/3 --ids tmp-scan/ids & done; wait
+for k in 1 2 3; do node scripts/scan.mjs --root <dir> --shard $k/3 --ids tmp-scan/ids & done; wait
 ```
 
 `--ids DIR` also writes each document's identity and sha256 to `DIR/<zip path>.jsonl.gz`, for

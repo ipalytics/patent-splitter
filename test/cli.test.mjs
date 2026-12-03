@@ -7,6 +7,7 @@ import { after, before, describe, test } from "node:test";
 import { promisify } from "node:util";
 import { gunzip } from "node:zlib";
 
+import pkg from "../package.json" with { type: "json" };
 import { zipBytes } from "./zips.mjs";
 
 const run = promisify(execFile);
@@ -52,10 +53,21 @@ describe("cli: help and usage", () => {
     const { code, stdout, stderr } = await cli("--nope");
     assert.equal(code, 1);
     assert.equal(stdout, "");
-    assert.equal(
-      stderr,
-      `patent-splitter: Unknown option '--nope'. To specify a positional argument starting with a '-', place it at the end of the command after '--', as in '-- "--nope"\n`,
-    );
+    assert.equal(stderr, "patent-splitter: --nope: unknown option\n");
+  });
+
+  test("a flag missing its value is one error line naming the flag", async () => {
+    const { code, stdout, stderr } = await cli("x.zip", "--out");
+    assert.equal(code, 1);
+    assert.equal(stdout, "");
+    assert.equal(stderr, "patent-splitter: --out: missing or invalid value\n");
+  });
+
+  test("--version prints the package version to stdout and exits 0", async () => {
+    const { code, stdout, stderr } = await cli("--version");
+    assert.equal(code, 0);
+    assert.equal(stderr, "");
+    assert.equal(stdout, `${pkg.version}\n`);
   });
 });
 

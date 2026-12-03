@@ -16,14 +16,15 @@ extra local context. Work briefs and handoffs also go in gitignored `tmp-*.md` f
 
 `patent-splitter` streams a bulk patent file (a USPTO weekly zip, to start) and emits its individual
 documents, byte for byte. The CLI ([bin/patent-splitter.mjs](bin/patent-splitter.mjs)) and the
-library ([lib/](lib/)) are both products: other tools import the library. Don't build `.d.ts`
+library ([lib/](lib/)) are both products. The README documents `fileSource` and `split`; the
+other exports in [lib/index.mjs](lib/index.mjs) are public but undocumented. Don't build `.d.ts`
 output or `types` exports.
 
 - **Bytes are exact.** No text decoding, no line-ending changes. APS text isn't valid UTF-8.
 - **Memory is bounded** by the largest document, never the bulk file.
 - **Formats are pluggable.** USPTO formats first, with room for others.
-- **No parsing beyond the split:** a document's ID and kind, and nothing else. Field parsing
-  belongs to the canonical parser.
+- **No parsing beyond the split:** a document's ID and kind, and nothing else. Field parsing is
+  out of scope here; it belongs in a separate project.
 
 ## Code style
 

@@ -394,6 +394,13 @@ describe("scan CLI", () => {
     );
   });
 
+  test("no --root is a usage error", async () => {
+    const { stderr, code } = await scan(["--report", report]);
+
+    assert.equal(code, 1);
+    assert.equal(stderr, "scan: --root: required\n");
+  });
+
   test("--shard 3/2 is a usage error", async () => {
     const { stderr, code } = await scan(["--root", dir, "--report", report, "--shard", "3/2"]);
 
