@@ -26,7 +26,7 @@
   ],
   "type": "module",
   "engines": {
-    "node": ">=22.18"
+    "node": "^20.11.0 || >=21.2.0"
   },
   "main": "lib/index.mjs",
   "exports": {
@@ -42,7 +42,7 @@
     "check:fix": "npm run lint:fix && npm run format:fix",
     "dep:check": "npx npm-check-updates",
     "check:types": "tsc",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.mjs",
     "test:real": "node --test test/real.test.mjs"
   },
   "devDependencies": {

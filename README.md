@@ -8,7 +8,7 @@ byte, using memory bounded by the largest document.
 
 ## Install
 
-Needs Node.js 22.18 or later.
+Needs Node.js 20.11+, or 21.2 and later.
 
 ```sh
 npm install --global patent-splitter

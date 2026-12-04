@@ -11,6 +11,7 @@ import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
 import { formatFor } from "../lib/formats/index.mjs";
+import { isMain } from "../lib/is-main.mjs";
 import { sourceSha256 } from "../lib/source-hash.mjs";
 import { fileSource } from "../lib/source.mjs";
 import { split } from "../lib/split.mjs";
@@ -328,7 +329,7 @@ const printError = ({ err }) => {
   return 1;
 };
 
-if (import.meta.main) {
+if (await isMain(import.meta)) {
   main({ argv: process.argv.slice(2) })
     .then((code) => {
       process.exitCode = code;

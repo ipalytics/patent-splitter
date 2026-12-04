@@ -19,6 +19,7 @@ import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
 import { formatFor } from "../lib/formats/index.mjs";
+import { isMain } from "../lib/is-main.mjs";
 import { fileSource } from "../lib/source.mjs";
 import { IdentityError, split } from "../lib/split.mjs";
 import { listEntries } from "../lib/zip.mjs";
@@ -419,7 +420,7 @@ const main = async (argv) => {
   console.log(`scanned ${scanned} zips, ${documents} documents, ${failed} zips with errors`);
 };
 
-if (import.meta.main) {
+if (await isMain(import.meta)) {
   main(process.argv.slice(2))
     .then(() => {})
     .catch((err) => {
