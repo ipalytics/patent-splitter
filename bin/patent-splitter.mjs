@@ -234,14 +234,18 @@ const isParseArgsError = (err) =>
  * @returns {string} such as `--nope: unknown option`
  */
 const parseArgsMessage = (err) => {
-  const flag = /'(--?[^' ]+)/.exec(err.message)?.[1];
+  // Node quotes the option as `--nope`, `--out <value>`, or, with a short alias, `-h, --help`.
+  const quoted = /'([^']+)'/.exec(err.message)?.[1] ?? "";
+  const flag = /--[\w-]+/.exec(quoted)?.[0] ?? /^-\S+/.exec(quoted)?.[0];
   const code = "code" in err ? err.code : undefined;
   const problem =
     code === "ERR_PARSE_ARGS_UNKNOWN_OPTION"
       ? "unknown option"
-      : code === "ERR_PARSE_ARGS_INVALID_OPTION_VALUE"
-        ? "missing or invalid value"
-        : undefined;
+      : code !== "ERR_PARSE_ARGS_INVALID_OPTION_VALUE"
+        ? undefined
+        : err.message.includes("does not take an argument")
+          ? "doesn't take a value"
+          : "missing or invalid value";
 
   return flag && problem ? `${flag}: ${problem}` : err.message;
 };

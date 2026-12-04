@@ -63,6 +63,19 @@ describe("cli: help and usage", () => {
     assert.equal(stderr, "patent-splitter: --out: missing or invalid value\n");
   });
 
+  test("a value on a boolean flag names its long form", async () => {
+    for (const { arg, flag } of [
+      { arg: "--help=1", flag: "--help" },
+      { arg: "--force=1", flag: "--force" },
+      { arg: "--version=1", flag: "--version" },
+    ]) {
+      const { code, stdout, stderr } = await cli("x.zip", arg);
+      assert.equal(code, 1);
+      assert.equal(stdout, "");
+      assert.equal(stderr, `patent-splitter: ${flag}: doesn't take a value\n`);
+    }
+  });
+
   test("--version prints the package version to stdout and exits 0", async () => {
     const { code, stdout, stderr } = await cli("--version");
     assert.equal(code, 0);
