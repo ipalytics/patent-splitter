@@ -9,6 +9,7 @@ import {
   mkdir,
   readdir,
   readFile,
+  realpath,
   rename,
   truncate,
   writeFile,
@@ -19,7 +20,6 @@ import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
 import { formatFor } from "../lib/formats/index.mjs";
-import { isMain } from "../lib/is-main.mjs";
 import { fileSource } from "../lib/source.mjs";
 import { IdentityError, split } from "../lib/split.mjs";
 import { listEntries } from "../lib/zip.mjs";
@@ -420,7 +420,9 @@ const main = async (argv) => {
   console.log(`scanned ${scanned} zips, ${documents} documents, ${failed} zips with errors`);
 };
 
-if (await isMain(import.meta)) {
+// Run only as the script Node started. `argv[1]` is resolved because npm starts bins through a
+// symlink; `import.meta.main` would do this, but needs Node 22.18.
+if (process.argv[1] !== undefined && (await realpath(process.argv[1])) === import.meta.filename) {
   main(process.argv.slice(2))
     .then(() => {})
     .catch((err) => {

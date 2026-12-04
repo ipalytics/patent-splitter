@@ -4,14 +4,13 @@
 
 import { createHash } from "node:crypto";
 import { createWriteStream } from "node:fs";
-import { mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, realpath, stat, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { parseArgs, promisify } from "node:util";
 import { gzip } from "node:zlib";
 
 import { UsageError } from "../lib/errors.mjs";
 import { formatFor } from "../lib/formats/index.mjs";
-import { isMain } from "../lib/is-main.mjs";
 import { sourceSha256 } from "../lib/source-hash.mjs";
 import { fileSource } from "../lib/source.mjs";
 import { split } from "../lib/split.mjs";
@@ -329,7 +328,9 @@ const printError = ({ err }) => {
   return 1;
 };
 
-if (await isMain(import.meta)) {
+// Run only as the script Node started. `argv[1]` is resolved because npm starts bins through a
+// symlink; `import.meta.main` would do this, but needs Node 22.18.
+if (process.argv[1] !== undefined && (await realpath(process.argv[1])) === import.meta.filename) {
   main({ argv: process.argv.slice(2) })
     .then((code) => {
       process.exitCode = code;

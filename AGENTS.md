@@ -45,9 +45,10 @@ Same rules as [patent-fetch](https://github.com/ipalytics/patent-fetch):
 - **Tests** use `node:test` in `describe` suites, one per function or behavior, and assert literal
   expected values.
 - **Paths next to a module:** `join(import.meta.dirname, "...")`.
-- **Entry points** run behind `if (await isMain(import.meta))` ([lib/is-main.mjs](lib/is-main.mjs);
-  `import.meta.main` needs Node 22.18), set `process.exitCode`, and disable
-  `no-console` per file with a reason.
+- **Entry points** run behind `if (process.argv[1] !== undefined && (await realpath(process.argv[1])) ===
+  import.meta.filename)`. Resolving `argv[1]` matches npm's bin symlinks; `import.meta.main` needs
+  Node 22.18. They set `process.exitCode` and disable `no-console` per file with a
+  reason.
 - **CLI errors are one stderr line** starting `patent-splitter: `; unexpected ones add
   `unexpected error: `. `UsageError` messages start with the flag they're about.
 
