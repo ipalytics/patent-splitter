@@ -25,6 +25,9 @@
     "lib"
   ],
   "type": "module",
+  "engines": {
+    "node": "^20.11.0 || >=21.2.0"
+  },
   "main": "lib/index.mjs",
   "exports": {
     ".": "./lib/index.mjs",
@@ -39,8 +42,8 @@
     "check:fix": "npm run lint:fix && npm run format:fix",
     "dep:check": "npx npm-check-updates",
     "check:types": "tsc",
-    "test": "node --test test/",
-    "test:real": "PATENT_DATA=../patent-data node --test test/real.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "test:real": "node --test test/real.test.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

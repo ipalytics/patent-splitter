@@ -9,6 +9,7 @@ import {
   mkdir,
   readdir,
   readFile,
+  realpath,
   rename,
   truncate,
   writeFile,
@@ -25,7 +26,7 @@ import { listEntries } from "../lib/zip.mjs";
 
 const gzipAsync = promisify(gzip);
 
-const USAGE = `Usage: node scripts/scan.mjs [--root DIR] [--report FILE] [--shard K/N] [--ids DIR]
+const USAGE = `Usage: node scripts/scan.mjs --root DIR [--report FILE] [--shard K/N] [--ids DIR]
 
 Split every zip under --root without writing documents, and append one JSON
 line per finding and per zip to --report. Reruns skip zips already reported,
@@ -33,7 +34,8 @@ including ones that failed; to rescan everything, start a new report. A system
 error (a missing file, a disk I/O error) stops the run, and a rerun redoes it.
 
 Options:
-  --root DIR      Corpus root (default ../patent-data/uspto)
+  --root DIR      Corpus root (required): a directory of bulk zips, searched
+                  recursively
   --report FILE   Report file (default tmp-scan/report.jsonl, or
                   tmp-scan/report-K-of-N.jsonl with --shard). Shards run at
                   the same time each need their own report.
@@ -333,7 +335,7 @@ const main = async (argv) => {
   const { values } = parseArgs({
     args: argv,
     options: {
-      root: { type: "string", default: "../patent-data/uspto" },
+      root: { type: "string" },
       report: { type: "string" },
       shard: { type: "string", default: "1/1" },
       ids: { type: "string" },
@@ -345,6 +347,10 @@ const main = async (argv) => {
   if (values.help) {
     console.log(USAGE);
     return;
+  }
+
+  if (values.root === undefined) {
+    throw new UsageError("--root: required");
   }
 
   const { k, n } = parseShard(values.shard);
@@ -414,7 +420,9 @@ const main = async (argv) => {
   console.log(`scanned ${scanned} zips, ${documents} documents, ${failed} zips with errors`);
 };
 
-if (import.meta.main) {
+// Run only as the script Node started. `argv[1]` is resolved because npm starts bins through a
+// symlink; `import.meta.main` would do this, but needs Node 22.18.
+if (process.argv[1] !== undefined && (await realpath(process.argv[1])) === import.meta.filename) {
   main(process.argv.slice(2))
     .then(() => {})
     .catch((err) => {

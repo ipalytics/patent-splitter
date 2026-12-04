@@ -4,7 +4,7 @@
 
 import { createHash } from "node:crypto";
 import { createWriteStream } from "node:fs";
-import { mkdir, readdir, stat, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, realpath, stat, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { parseArgs, promisify } from "node:util";
 import { gzip } from "node:zlib";
@@ -30,7 +30,15 @@ Options:
                    (known: aps, pg, ipg, pa, ipa)
   --skip-sequences Don't write sequence listings (ipg, ipa); the manifest
                    still lists them, with a null path
+  --version        Show the installed version
   -h, --help       Show this help`;
+
+/** @returns {Promise<string>} the version in this package's `package.json` */
+const packageVersion = async () => {
+  const pkg = JSON.parse(await readFile(join(import.meta.dirname, "../package.json"), "utf8"));
+
+  return String(pkg.version);
+};
 
 /**
  * @param {{ stream: import("node:fs").WriteStream, line: string }} opts
@@ -220,6 +228,25 @@ const isParseArgsError = (err) =>
   err instanceof TypeError && "code" in err && String(err.code).startsWith("ERR_PARSE_ARGS_");
 
 /**
+ * Restate a `parseArgs` error so it starts with the flag, as a `UsageError` does.
+ *
+ * @param {TypeError} err
+ * @returns {string} such as `--nope: unknown option`
+ */
+const parseArgsMessage = (err) => {
+  const flag = /'(--?[^' ]+)/.exec(err.message)?.[1];
+  const code = "code" in err ? err.code : undefined;
+  const problem =
+    code === "ERR_PARSE_ARGS_UNKNOWN_OPTION"
+      ? "unknown option"
+      : code === "ERR_PARSE_ARGS_INVALID_OPTION_VALUE"
+        ? "missing or invalid value"
+        : undefined;
+
+  return flag && problem ? `${flag}: ${problem}` : err.message;
+};
+
+/**
  * @param {{ argv: string[] }} opts
  * @returns {Promise<number>} exit code
  */
@@ -229,6 +256,7 @@ const main = async ({ argv }) => {
       args: argv,
       options: {
         help: { type: "boolean", short: "h" },
+        version: { type: "boolean" },
         out: { type: "string" },
         format: { type: "string" },
         "skip-sequences": { type: "boolean" },
@@ -239,6 +267,11 @@ const main = async ({ argv }) => {
     });
     if (values.help) {
       console.log(USAGE);
+      return 0;
+    }
+
+    if (values.version) {
+      console.log(await packageVersion());
       return 0;
     }
 
@@ -283,13 +316,21 @@ const main = async ({ argv }) => {
  */
 const printError = ({ err }) => {
   const usage = err instanceof UsageError || isParseArgsError(err);
-  const message = (err instanceof Error ? err.message : String(err)).split("\n")[0];
+  const text =
+    err instanceof TypeError && isParseArgsError(err)
+      ? parseArgsMessage(err)
+      : err instanceof Error
+        ? err.message
+        : String(err);
+  const message = text.split("\n")[0];
   console.error(`patent-splitter: ${usage ? "" : "unexpected error: "}${message}`);
 
   return 1;
 };
 
-if (import.meta.main) {
+// Run only as the script Node started. `argv[1]` is resolved because npm starts bins through a
+// symlink; `import.meta.main` would do this, but needs Node 22.18.
+if (process.argv[1] !== undefined && (await realpath(process.argv[1])) === import.meta.filename) {
   main({ argv: process.argv.slice(2) })
     .then((code) => {
       process.exitCode = code;

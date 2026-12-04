@@ -16,20 +16,23 @@ extra local context. Work briefs and handoffs also go in gitignored `tmp-*.md` f
 
 `patent-splitter` streams a bulk patent file (a USPTO weekly zip, to start) and emits its individual
 documents, byte for byte. The CLI ([bin/patent-splitter.mjs](bin/patent-splitter.mjs)) and the
-library ([lib/](lib/)) are both products: other tools import the library. Don't build `.d.ts`
+library ([lib/](lib/)) are both products. The README documents `fileSource` and `split`; the
+other exports in [lib/index.mjs](lib/index.mjs) are public but undocumented. Don't build `.d.ts`
 output or `types` exports.
 
 - **Bytes are exact.** No text decoding, no line-ending changes. APS text isn't valid UTF-8.
 - **Memory is bounded** by the largest document, never the bulk file.
 - **Formats are pluggable.** USPTO formats first, with room for others.
-- **No parsing beyond the split:** a document's ID and kind, and nothing else. Field parsing
-  belongs to the canonical parser.
+- **No parsing beyond the split:** a document's ID and kind, and nothing else. Field parsing is
+  out of scope here; it belongs in a separate project.
 
 ## Code style
 
 Same rules as [patent-fetch](https://github.com/ipalytics/patent-fetch):
 
-- **Modern ESM JavaScript** (`.mjs`) on the Node version in [.nvmrc](.nvmrc). Built-ins first.
+- **Modern ESM JavaScript** (`.mjs`), developed on the Node version in [.nvmrc](.nvmrc). `lib/` and
+  `bin/` run on every version in `package.json` `engines`, and CI tests each line: feature-detect
+  newer built-ins, or write the few lines instead. Built-ins first.
   Import them with the `node:` prefix.
 - **Async only.** No `*Sync` APIs, even in the CLI or tests.
 - **Pure JS, JSDoc-typed, strictly checked** by `tsc` (TypeScript 7) with `checkJs` and `strict`.
@@ -42,8 +45,10 @@ Same rules as [patent-fetch](https://github.com/ipalytics/patent-fetch):
 - **Tests** use `node:test` in `describe` suites, one per function or behavior, and assert literal
   expected values.
 - **Paths next to a module:** `join(import.meta.dirname, "...")`.
-- **Entry points** run behind `if (import.meta.main)`, set `process.exitCode`, and disable
-  `no-console` per file with a reason.
+- **Entry points** run behind `if (process.argv[1] !== undefined && (await realpath(process.argv[1])) ===
+  import.meta.filename)`. Resolving `argv[1]` matches npm's bin symlinks; `import.meta.main` needs
+  Node 22.18. They set `process.exitCode` and disable `no-console` per file with a
+  reason.
 - **CLI errors are one stderr line** starting `patent-splitter: `; unexpected ones add
   `unexpected error: `. `UsageError` messages start with the flag they're about.
 
