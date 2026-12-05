@@ -70,7 +70,9 @@ npm run check:fix    # lint + format autofix
 
 ## Git
 
-Don't commit or stage. The user reviews and commits.
+Don't commit or stage. The user reviews and commits. A PR that changes what ships (`bin/`,
+`lib/`, or `package.json` fields users get, such as `dependencies`, `engines`, or `exports`) adds a
+changeset (`npx changeset`). Dev-only tooling doesn't.
 
 ## Tuning these instructions
 

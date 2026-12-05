@@ -129,6 +129,19 @@ PATENT_DATA=<dir> npm run test:real  # opt-in: splits one real week per format
 `PATENT_DATA` is a [patent-fetch](https://github.com/ipalytics/patent-fetch) disk store, which keeps
 each zip at `uspto/<product>/<year>/<zip>`.
 
+### Releasing
+
+Releases use [Changesets](https://github.com/changesets/changesets) and
+[release.yml](.github/workflows/release.yml), which publishes to npm with trusted publishing (no tokens).
+
+1. In any PR that changes what ships, add a changeset with `npx changeset` (needs the Node version in
+   [.nvmrc](.nvmrc)).
+2. Merging to `main` opens or updates the "Version Packages" PR.
+3. Merging that PR publishes. If its CI is waiting, click "Approve and run" first.
+
+For a canary of the unreleased changesets on `main`, run Actions → Release → Run workflow, then
+install with `npm i patent-splitter@canary`.
+
 ### Full-corpus scan
 
 `scripts/scan.mjs` splits every zip under `--root` and writes no documents. Its JSONL report has a line per warning, repeated id within a zip, and identity error,
